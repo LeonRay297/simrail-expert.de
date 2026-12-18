@@ -156,7 +156,7 @@ export function ServerPanel({
                         className={styles.catHero}
                         onClick={() => { setAdditionalExpanded(prev => !prev) }}
                     >
-                        <div className={styles.heroRegion}>Additional Server · 5 Server · Europe</div>
+                        <div className={styles.heroRegion}>Additional Server · 6 Server · Europe</div>
                         <div>
                             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"></path></svg>
                         </div>
