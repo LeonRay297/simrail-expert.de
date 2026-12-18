@@ -1,5 +1,9 @@
 # Welcome to SimRail Track Overview (SRTO)
 
+> **Note about this branch**
+>
+> This branch has been modified and developed with the developer's permission. The related modifications and development work are carried out under the developer's authorization, and this is stated here for clarification.
+
 SRTO is a tool for dispatchers and train drivers. It shows trains on the track and signals on a visual track map.
 
 This project is still under active development, so not all tracks are available yet. More tracks will be added with future updates. The goal is to publish updates weekly to keep everything current.
