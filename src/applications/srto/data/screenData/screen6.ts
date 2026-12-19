@@ -42,27 +42,27 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             // },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 515, y: 300 },
+                nodePos: { x: 515, y: 305 },
                 text: 'LK142 - Katowice Ligota'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 300, y: 250 },
+                nodePos: { x: 300, y: 245 },
                 text: 'LK142 - Tychy'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1450, y: 170 },
+                nodePos: { x: 1450, y: 165 },
                 text: 'LK161 - Chorzów Stary'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1615, y: 40 },
+                nodePos: { x: 1615, y: 35 },
                 text: 'LK161 - Chorzów Stary'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1920, y: 270 },
+                nodePos: { x: 1920, y: 265 },
                 text: 'LK138 - Katowice Zawodzie'
             },
             {
@@ -72,7 +72,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1920, y: 190 },
+                nodePos: { x: 1920, y: 185 },
                 text: 'LK62 - Sosnowiec Główny'
             },
             {
@@ -122,7 +122,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1940, y: 1200 },
+                nodePos: { x: 1940, y: 1165 },
                 text: 'LK65 - Sędziszów'
             },
             {
@@ -248,7 +248,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Katowice Muchowiec Staszic',
                     prefix: 'StA',
                     pos: { x: 160, y: 30 },
-                    posFlipped: { x: 160, y: 250 }
+                    posFlipped: { x: 160, y: 260 }
                 },
             },
         ]
@@ -516,7 +516,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Katowice Janów',
                     prefix: 'KJw',
                     pos: { x: 1328, y: 180 },
-                    posFlipped: { x: 1415, y: 330 }
+                    posFlipped: { x: 1335, y: 305 }
                 },
                 trackLabels: [
                     { text: '3', pos: { x: 1328, y: 220 } },
@@ -749,7 +749,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Mysłowice',
                     prefix: 'MW',
                     pos: { x: 2175, y: 20 },
-                    posFlipped: { x: 2175, y: 140 }
+                    posFlipped: { x: 2175, y: 135 }
                 },
             },
         ]
@@ -1592,7 +1592,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sosnowiec Kazimierz',
                     prefix: 'SKz',
                     pos: { x: 970, y: 360 },
-                    posFlipped: { x: 970, y: 630 }
+                    posFlipped: { x: 830, y: 585 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -2294,7 +2294,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sosnowiec Maczki',
                     prefix: 'SMA',
                     pos: { x: 720, y: 710 },
-                    posFlipped: { x: 700, y: 880 }
+                    posFlipped: { x: 700, y: 890 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 60, height: 5, pos: { x: 670, y: 753 } },
@@ -2588,7 +2588,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dorota',
                     prefix: 'Dra',
                     pos: { x: 1200, y: 660 },
-                    posFlipped: { x: 1200, y: 870 }
+                    posFlipped: { x: 1200, y: 865 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -2895,7 +2895,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'DGHK',
                     nameToDisplay: 'D.G. Huta Katowice',
                     pos: { x: 2395, y: 705 },
-                    posFlipped: { x: 2395, y: 820 }
+                    posFlipped: { x: 2395, y: 850 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -3293,7 +3293,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Przemiarki',
                     prefix: 'Pr',
                     pos: { x: 915, y: 935 },
-                    posFlipped: { x: 915, y: 1025 }
+                    posFlipped: { x: 915, y: 1015 }
                 },
                 platforms: [],
                 trackLabels: []
@@ -3498,7 +3498,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sławków',
                     prefix: 'Sł',
                     pos: { x: 230, y: 1170 },
-                    posFlipped: { x: 340, y: 1340 }
+                    posFlipped: { x: 340, y: 1320 }
                 },
                 dispatchingPost: {
                     type: 'relay',
