@@ -117,6 +117,19 @@ export function ScreenPanel({
                             <span>{`Staszic - Sosn. Dańdówka - Juliusz - Dorota - Dąb. Górn. Wschodnia - Sławków - Tunel - Sędziszów`}</span>
                             </div>
                     </div>
+                    <div
+                        className={`${styles.screenOption} ${userOptions.selectedScreen.screenid === screenList[6].screenid ? styles.active : ''}`}
+                         onClick={() => {
+                             setScreen(screenList[6]);
+                             togglePanel('screen');
+                         }}
+                    >
+                        <div className={styles.screenBadge}>{`S7`}</div>
+                        <div className={styles.screenTitle}>
+                            <strong>{`Dęblin - Chełm`}</strong>
+                            <span>{`Dęblin - Puławy - Lublin Główny - Świdnik - Rejowiec - Chełm`}</span>
+                            </div>
+                    </div>
                 </div>
             </section >
         </>

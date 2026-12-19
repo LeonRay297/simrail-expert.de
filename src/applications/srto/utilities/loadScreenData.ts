@@ -11,6 +11,7 @@ const SCREEN_PATHS: Record<ScreenId, string> = {
   screen4: '../data/screenData/screen4',
   screen5: '../data/screenData/screen5',
   screen6: '../data/screenData/screen6',
+  screen7: '../data/screenData/screen7',
 }
 
 export async function loadScreenData(
@@ -27,6 +28,7 @@ export async function loadScreenData(
       case 'screen4': return import(/* webpackChunkName: "map-data-screen4" */ '../data/screenData/screen4')
       case 'screen5': return import(/* webpackChunkName: "map-data-screen5" */ '../data/screenData/screen5')
       case 'screen6': return import(/* webpackChunkName: "map-data-screen6" */ '../data/screenData/screen6')
+      case 'screen7': return import(/* webpackChunkName: "map-data-screen7" */ '../data/screenData/screen7')
       default: throw new Error(`Unknown screen: ${screenId}`)
     }
   }
