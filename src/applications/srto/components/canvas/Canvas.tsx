@@ -3,13 +3,13 @@ import './Canvas.css'
 import devStyles from './canvas-devInfo.module.css'
 //? COMPONENTS
 import { HoverTooltip } from './hoverTarget/hoverTarget';
-// import { SCREEN1_DATA } from '../../data/screenData/screen1';
-// import { SCREEN2_DATA } from '../../data/screenData/screen2';
-// import { SCREEN3_DATA } from '../../data/screenData/screen3';
-// import { SCREEN4_DATA } from '../../data/screenData/screen4';
-// import { SCREEN5_DATA } from '../../data/screenData/screen5';
-// import { SCREEN6_DATA } from '../../data/screenData/screen6';
-// import { SCREEN6_DATA } from '../../data/screenData/screen7';
+import { SCREEN1_DATA } from '../../data/screenData/screen1';
+import { SCREEN2_DATA } from '../../data/screenData/screen2';
+import { SCREEN3_DATA } from '../../data/screenData/screen3';
+import { SCREEN4_DATA } from '../../data/screenData/screen4';
+import { SCREEN5_DATA } from '../../data/screenData/screen5';
+import { SCREEN6_DATA } from '../../data/screenData/screen6';
+import { SCREEN7_DATA } from '../../data/screenData/screen7';
 //? TYPES
 import { DebugRenderOptions, ScreenId, UserOptions } from '../../types/types';
 import { ScreenData } from '../../types/mapdata-types';
@@ -35,15 +35,15 @@ interface ISelfProps {
 if (process.env.NODE_ENV === 'development' && (module as any).hot) {
     (module as any).hot.accept();
 }
-// const SCREEN_DATA: Record<ScreenId, ScreenData.ScreenDataProps> = {
-//     'screen1': SCREEN1_DATA,
-//     'screen2': SCREEN2_DATA,
-//     'screen3': SCREEN3_DATA,
-//     'screen4': SCREEN4_DATA,
-//     'screen5': SCREEN5_DATA,
-//     'screen6': SCREEN6_DATA,
-//     'screen1': SCREEN6_DATA,
-// }
+const SCREEN_DATA: Record<ScreenId, ScreenData.ScreenDataProps> = {
+    'screen1': SCREEN1_DATA,
+    'screen2': SCREEN2_DATA,
+    'screen3': SCREEN3_DATA,
+    'screen4': SCREEN4_DATA,
+    'screen5': SCREEN5_DATA,
+    'screen6': SCREEN6_DATA,
+    'screen7': SCREEN7_DATA,
+}
 
 const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen1': { width: 2560, height: 1800 },
@@ -68,11 +68,11 @@ export default function Canvas({
     const [screenData, setScreenData] = useState<ScreenData.ScreenDataProps | null>(null);
 
     //? THIS OPTION SHOULD ONLY BE ACTIVE IN DEVELOPMENT
-    // const data = SCREEN_DATA[userOptions.selectedScreen.screenid]
-    // useEffect(() => {
-    //     setScreenData(data);
-    //     return () => {}
-    // }, [data])
+    const data = SCREEN_DATA[userOptions.selectedScreen.screenid]
+    useEffect(() => {
+        setScreenData(data);
+        return () => {}
+    }, [data])
 
     //~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\
     //~ ACTIVATE THIS BEFORE RELEASING INTO PRODUCTION ~\\
