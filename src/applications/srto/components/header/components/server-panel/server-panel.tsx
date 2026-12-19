@@ -90,7 +90,8 @@ export function ServerPanel({
                         <ServerOption code='pl1' {...ServerOptionObj} />
                         <ServerOption code='pl2' {...ServerOptionObj} />
                         <ServerOption code='pl3' extra='BEZ WYDARZEŃ' {...ServerOptionObj} />
-                        <ServerOption code='pl5' {...ServerOptionObj} />
+                        <ServerOption code='pl5' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='pl11' extra='Lublin Only' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -115,7 +116,8 @@ export function ServerPanel({
                         </div>
                         <ServerOption code='de1' extra='KEINE EVENTS' {...ServerOptionObj} />
                         <ServerOption code='de2' {...ServerOptionObj} />
-                        <ServerOption code='de3' {...ServerOptionObj} />
+                        <ServerOption code='de3' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='de11' extra='Lublin Only' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -143,8 +145,9 @@ export function ServerPanel({
                         <ServerOption code='int3' {...ServerOptionObj} />
                         <ServerOption code='int4' {...ServerOptionObj} />
                         <ServerOption code='int5' {...ServerOptionObj} />
-                        <ServerOption code='int6' {...ServerOptionObj} />
+                        <ServerOption code='int6' extra='Lublin Only' {...ServerOptionObj} />
                         <ServerOption code='int9' extra='NO MODERATION' {...ServerOptionObj} />
+                        <ServerOption code='int11' extra='Lublin Only' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -168,7 +171,9 @@ export function ServerPanel({
                             <span>%</span>
                         </div>
                         <ServerOption code='cz1' {...ServerOptionObj} />
+                        <ServerOption code='cz11' extra='Lublin Only' {...ServerOptionObj} />
                         <ServerOption code='fr1' {...ServerOptionObj} />
+                        <ServerOption code='fr11' extra='Lublin Only' {...ServerOptionObj} />
                         <ServerOption code='ku1' extra='SERVER LOAD TEST' {...ServerOptionObj} />
                         <ServerOption code='xbx1' {...ServerOptionObj} />
                         <ServerOption code='xbx2' {...ServerOptionObj} />

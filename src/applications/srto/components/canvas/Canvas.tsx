@@ -9,6 +9,7 @@ import { HoverTooltip } from './hoverTarget/hoverTarget';
 // import { SCREEN4_DATA } from '../../data/screenData/screen4';
 // import { SCREEN5_DATA } from '../../data/screenData/screen5';
 // import { SCREEN6_DATA } from '../../data/screenData/screen6';
+// import { SCREEN6_DATA } from '../../data/screenData/screen7';
 //? TYPES
 import { DebugRenderOptions, ScreenId, UserOptions } from '../../types/types';
 import { ScreenData } from '../../types/mapdata-types';
@@ -41,6 +42,7 @@ if (process.env.NODE_ENV === 'development' && (module as any).hot) {
 //     'screen4': SCREEN4_DATA,
 //     'screen5': SCREEN5_DATA,
 //     'screen6': SCREEN6_DATA,
+//     'screen1': SCREEN6_DATA,
 // }
 
 const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
@@ -49,7 +51,8 @@ const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen3': { width: 2560, height: 2700 },
     'screen4': { width: 2560, height: 1800 },
     'screen5': { width: 0, height: 0 },
-    'screen6': { width: 2560, height: 1650 },
+    'screen6': { width: 2560, height: 1440 },
+    'screen7': { width: 2560, height: 1800 },
 }
 
 export default function Canvas({

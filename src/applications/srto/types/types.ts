@@ -1,4 +1,4 @@
-export type ScreenId = "screen1" | "screen2" | "screen3" | "screen4" | "screen5" | "screen6"
+export type ScreenId = "screen1" | "screen2" | "screen3" | "screen4" | "screen5" | "screen6" | "screen7"
 
 export interface Screen {
     screenid: ScreenId
