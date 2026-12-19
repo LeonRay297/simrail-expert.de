@@ -82,12 +82,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 5, y: 830 },
+                nodePos: { x: 330, y: 760 },
                 text: 'LK133 - Jaworzno Szczakowa'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 450, y: 810 },
+                nodePos: { x: 853, y: 815 },
                 text: 'LK665 - Sławków Euroterminal'
             },
             // {
@@ -136,8 +136,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     { first: { x: 2535, y: 200 }, second: { x: 20, y: 410 } },       // [A] Sosnowiec Południowy <-> Sosnowiec Dańdówka
                     { first: { x: 1863, y: 305 }, second: { x: 20, y: 515 } },       // [B] Stawiska <-> Sosnowiec Dańdówka
                     { first: { x: 1245, y: 380 }, second: { x: 2230, y: 700 } },       // [C] Dąbrowa Górnicza Strzemieszyce <-> Dąbrowa Górnicza Huta Katowice
-                    { first: { x: 713, y: 463 }, second: { x: 610, y: 610 } },       // [D] Sosnowiec Dańdówka <-> Juliusz
-                    { first: { x: 677, y: 543 }, second: { x: 436, y: 705 } },       // [E] Sosnowiec Kazimierz <-> Sosnowiec Maczki
+                    { first: { x: 713, y: 463 }, second: { x: 610, y: 600 } },       // [D] Sosnowiec Dańdówka <-> Juliusz
+                    { first: { x: 677, y: 543 }, second: { x: 860, y: 705 } },       // [E] Sosnowiec Kazimierz <-> Sosnowiec Maczki
                     { first: { x: 1896, y: 445 }, second: { x: 1405, y: 700 } },       // [F] Dabrowa Gornicza Wschodnia <-> Dorota
                     { first: { x: 2535, y: 375 }, second: { x: 20, y: 1190 } },       // [G] Dabrowa Gornicza Wschodnia <-> Slawkow
                     { first: { x: 2535, y: 505 }, second: { x: 20, y: 1035 } },       // [H] Dabrowa Gornicza Wschodnia <-> Kozioł
@@ -382,10 +382,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'KMB_Y25',
                 signalPos: { x: '830', y: '260' },
                 trainPos: { x: '815', y: '260' },
-                trainPosDistance: [
-                    { distanceToSignal: 1000, x: 720, y: 570, switchDirection: true },
-                    { distanceToSignal: 500, x: 815, y: 260 ,},
-                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -396,10 +392,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '925', y: '220' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 4800, x: 1270, y: 220 },
-                    { distanceToSignal: 3600, x: 1140, y: 220 },
-                    { distanceToSignal: 2400, x: 1067, y: 220 },
-                    { distanceToSignal: 1200, x: 995, y: 220 },
+                    { distanceToSignal: 4000, x: 1190, y: 220 },
+                    { distanceToSignal: 2000, x: 1055, y: 220 },
                     { distanceToSignal: 500, x: 925, y: 220 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -411,10 +405,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '925', y: '240' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 4800, x: 1270, y: 260 },
-                    { distanceToSignal: 3600, x: 1140, y: 240 },
-                    { distanceToSignal: 2400, x: 1067, y: 240 },
-                    { distanceToSignal: 1200, x: 995, y: 240 },
+                    { distanceToSignal: 4000, x: 1190, y: 260 },
+                    { distanceToSignal: 2000, x: 1055, y: 240 },
                     { distanceToSignal: 500, x: 925, y: 240 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -439,7 +431,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     'M920,220 LR365',
-                    'M920,240 LR200 SWDN20 LR160',
+                    'M920,240 LR260 SWDN20 LR100',
                 ]
             }
         ],
@@ -477,6 +469,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'KJw_H',
                 signalPos: { x: '1295', y: '220' },
                 trainPos: { x: '1280', y: '220' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: ~5100 m
+                    { distanceToSignal: 4000, x: 1015, y: 220 },
+                    { distanceToSignal: 2000, x: 1145, y: 220 },
+                    { distanceToSignal: 500, x: 1280, y: 220 },
+                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -484,6 +482,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'KJw_Z',
                 signalPos: { x: '1295', y: '260' },
                 trainPos: { x: '1280', y: '260' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: ~5100 m
+                    { distanceToSignal: 4000, x: 1015, y: 240 },
+                    { distanceToSignal: 2000, x: 1145, y: 240 },
+                    { distanceToSignal: 500, x: 1280, y: 260 },
+                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -492,11 +496,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'KJw_A',
                 signalPos: { x: '1360', y: '220' },
                 trainPos: { x: '1375', y: '220' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2100 m
-                    { distanceToSignal: 1100, x: 1415, y: 220 },
-                    { distanceToSignal: 500, x: 1375, y: 220 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2100 m
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -504,11 +504,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'KJw_W',
                 signalPos: { x: '1360', y: '260' },
                 trainPos: { x: '1375', y: '260' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2100 m
-                    { distanceToSignal: 1100, x: 1415, y: 260 },
-                    { distanceToSignal: 500, x: 1375, y: 260 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2100 m
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -602,12 +598,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'Sk_M',
                 signalPos: { x: '1580', y: '220' },
                 trainPos: { x: '1565', y: '220' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2100 m
-                    { distanceToSignal: 1600, x: 1290, y: 220 },
-                    { distanceToSignal: 1000, x: 1525, y: 220 },
-                    { distanceToSignal: 500, x: 1565, y: 220 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2100 m
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -615,12 +606,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'Sk_E',
                 signalPos: { x: '1580', y: '260' },
                 trainPos: { x: '1565', y: '260' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2100 m
-                    { distanceToSignal: 1600, x: 1290, y: 260 },
-                    { distanceToSignal: 1000, x: 1525, y: 260 },
-                    { distanceToSignal: 500, x: 1565, y: 260 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2100 m
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -659,9 +645,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1715', y: '260' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 4500, x: 2495, y: 260 },
-                    { distanceToSignal: 3000, x: 2250, y: 260 },
-                    { distanceToSignal: 1500, x: 2000, y: 260 },
+                    { distanceToSignal: 3500, x: 25, y: 480 },
                     { distanceToSignal: 500, x: 1715, y: 260 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -672,10 +656,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '1700', y: '280' },
                 trainPos: { x: '1715', y: '280' },
                 trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~4900 m
-                    { distanceToSignal: 4500, x: 2495, y: 280 },
-                    { distanceToSignal: 3000, x: 2250, y: 280 },
-                    { distanceToSignal: 1500, x: 2000, y: 280 },
+                    // DISTANCE TO MAIN SIGNAL: ~5100 m
+                    { distanceToSignal: 3500, x: 25, y: 500 },
                     { distanceToSignal: 500, x: 1715, y: 280 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -980,17 +962,17 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'SG_S',
                 invisibleSignal: true,
-                signalPos: { x: '2170', y: '120' },
-                trainPos: { x: '2155', y: '120' },
-                signalDirectionOnMap: 'right',
+                signalPos: { x: '2050', y: '200' },
+                trainPos: { x: '2065', y: '200' },
+                signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
                 signalName: 'SG_P',
                 invisibleSignal: true,
-                signalPos: { x: '2170', y: '160' },
-                trainPos: { x: '2155', y: '160' },
-                signalDirectionOnMap: 'right',
+                signalPos: { x: '2050', y: '280' },
+                trainPos: { x: '2065', y: '280' },
+                signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
@@ -1069,7 +1051,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2445', y: '220' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 1600, x: 2550, y: 260 },
+                    { distanceToSignal: 2000, x: 25, y: 440 },
                     { distanceToSignal: 500, x: 2445, y: 220 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -1192,7 +1174,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '440' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 1600, x: 10, y: 400 },
+                    { distanceToSignal: 2000, x: 2535, y: 220 },
                     { distanceToSignal: 500, x: 115, y: 440 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1204,9 +1186,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '480' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 4500, x: -665, y: 480 },
-                    { distanceToSignal: 3000, x: -380, y: 480 },
-                    { distanceToSignal: 1500, x: -130, y: 480 },
+                    { distanceToSignal: 3500, x: 1805, y: 260 },
                     { distanceToSignal: 500, x: 115, y: 480 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1218,9 +1198,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '500' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 4500, x: -665, y: 500 },
-                    { distanceToSignal: 3000, x: -380, y: 500 },
-                    { distanceToSignal: 1500, x: -130, y: 500 },
+                    { distanceToSignal: 3500, x: 1805, y: 280 },
                     { distanceToSignal: 500, x: 115, y: 500 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1347,10 +1325,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '615', y: '440' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3500 m
-                    { distanceToSignal: 2800, x: -1435, y: 870 },
-                    { distanceToSignal: 2000, x: -1645, y: 870 },
-                    { distanceToSignal: 1200, x: -1835, y: 870 },
-                    { distanceToSignal: 500, x: 595, y: 440 },
+                    { distanceToSignal: 2800, x: 685, y: 440 },
+                    { distanceToSignal: 500, x: 615, y: 440 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -1361,8 +1337,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '615', y: '480' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3400 m
-                    { distanceToSignal: 2000, x: -1815, y: 1010 },
-                    { distanceToSignal: 500, x: 595, y: 480 },
+                    { distanceToSignal: 2000, x: 625, y: 620 },
+                    { distanceToSignal: 500, x: 615, y: 480 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -1373,8 +1349,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '615', y: '500' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3400 m
-                    { distanceToSignal: 2000, x: -1815, y: 1030 },
-                    { distanceToSignal: 500, x: 595, y: 500 },
+                    { distanceToSignal: 2000, x: 625, y: 640 },
+                    { distanceToSignal: 500, x: 615, y: 500 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -1421,8 +1397,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M610,500 LR100 TEND',
 
                     // arrive JUL
+                    'M610,610 TSTART LR100',
                     'M610,630 TSTART LR100',
-                    'M610,650 TSTART LR100',
                 ]
             }
         ],
@@ -1483,8 +1459,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '785', y: '440' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3500 m
-                    { distanceToSignal: 2000, x: 385, y: 440 },
-                    { distanceToSignal: 500, x: 545, y: 440 },
+                    { distanceToSignal: 1000, x: 705, y: 440 },
                     { distanceToSignal: 300, x: 785, y: 440 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1495,7 +1470,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '800', y: '520' },
                 trainPos: { x: '785', y: '520' },
                 trainPosDistance: [
-                    { distanceToSignal: 1100, x: 585, y: 700 },
+                    { distanceToSignal: 2500, x: 745, y: 730 },
                     { distanceToSignal: 500, x: 785, y: 520 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1697,10 +1672,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1355', y: '400' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2500 m
-                    { distanceToSignal: 2200, x: 2610, y: 440, switchDirection: true },
-                    { distanceToSignal: 1600, x: 2345, y: 300, switchDirection: true },
-                    { distanceToSignal: 1200, x: 1845, y: 300, switchDirection: true },
-                    { distanceToSignal: 800, x: 1325, y: 300, switchDirection: true },
+                    { distanceToSignal: 1800, x: 2255, y: 730, switchDirection: true },
                     { distanceToSignal: 500, x: 1355, y: 400 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1842,11 +1814,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DS_A',
                 signalPos: { x: '1810', y: '400' },
                 trainPos: { x: '1825', y: '400' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~1500 m
-                    { distanceToSignal: 1000, x: 1960, y: 680 },
-                    { distanceToSignal: 500, x: 1825, y: 400 },
-                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -1854,11 +1821,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DS_B',
                 signalPos: { x: '1810', y: '420' },
                 trainPos: { x: '1825', y: '420' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~1500 m
-                    { distanceToSignal: 1000, x: 1960, y: 700 },
-                    { distanceToSignal: 500, x: 1825, y: 420 },
-                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -1949,11 +1911,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DW_A',
                 signalPos: { x: '2030', y: '400' },
                 trainPos: { x: '2015', y: '400' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~1500 m
-                    { distanceToSignal: 1000, x: 1880, y: 120 },
-                    { distanceToSignal: 500, x: 2015, y: 400 },
-                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -1961,11 +1918,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DW_B',
                 signalPos: { x: '2030', y: '420' },
                 trainPos: { x: '2015', y: '420' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~1500 m
-                    { distanceToSignal: 1000, x: 1880, y: 140 },
-                    { distanceToSignal: 500, x: 2015, y: 420 },
-                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -1975,8 +1927,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2015', y: '460' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 2000, x: 1595, y: 420 },
-                    { distanceToSignal: 1000, x: 1820, y: 420 },
+                    { distanceToSignal: 1800, x: 1395, y: 730 },
                     { distanceToSignal: 500, x: 2015, y: 460 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -1988,8 +1939,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2015', y: '480' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 2000, x: 1595, y: 480 },
-                    { distanceToSignal: 1000, x: 1820, y: 480 },
+                    { distanceToSignal: 1800, x: 1395, y: 790 },
                     { distanceToSignal: 500, x: 2015, y: 480 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2096,8 +2046,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2445', y: '400' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3000 m
-                    { distanceToSignal: 2000, x: 425, y: 870 },
-                    { distanceToSignal: 1000, x: 2700, y: 400 },
+                    { distanceToSignal: 2000, x: 25, y: 1220 },
                     { distanceToSignal: 500, x: 2445, y: 400 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2109,8 +2058,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2445', y: '420' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3000 m
-                    { distanceToSignal: 2000, x: 425, y: 890 },
-                    { distanceToSignal: 1000, x: 2700, y: 420 },
+                    { distanceToSignal: 2000, x: 25, y: 1240 },
                     { distanceToSignal: 500, x: 2445, y: 420 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2122,8 +2070,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2445', y: '460' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5000 m
-                    { distanceToSignal: 3600, x: 395, y: 710 },
-                    { distanceToSignal: 1800, x: 2700, y: 340 },
+                    { distanceToSignal: 3000, x: 25, y: 1060 },
                     { distanceToSignal: 500, x: 2445, y: 460 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2135,8 +2082,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2445', y: '480' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5000 m
-                    { distanceToSignal: 3600, x: 395, y: 730 },
-                    { distanceToSignal: 1800, x: 2700, y: 360 },
+                    { distanceToSignal: 3000, x: 25, y: 1080 },
                     { distanceToSignal: 500, x: 2445, y: 480 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2198,24 +2144,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     //^ T6
-                    'M130,810 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
-                    'M375,810 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M550,810 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
+                    'M795,810 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     //^ T8
-                    'M260,830 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR55 SWUP20',
+                    'M680,830 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR55 SWUP20',
                     //^ T10
-                    'M260,850 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR35 SWUP20',
+                    'M680,850 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR35 SWUP20',
                     //^ T14
-                    'M260,870 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR15 SWUP20',
+                    'M680,870 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR15 SWUP20',
                 ]
             },
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     // LEFT
-                    'M20,770 DOT5-5-10',
-                    'M15,790 DOT5-5-10',
+                    'M440,770 DOT5-5-10',
+                    'M435,790 DOT5-5-10',
                     // RIGHT
-                    'M445,790 DOT5-5-10',
+                    'M865,790 DOT5-5-10',
 
                 ]
             },
@@ -2223,17 +2169,17 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // T6 - SW1/2
-                    'M180,790 SWDN20 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR15 SWUP20',
+                    'M600,790 SWDN20 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR15 SWUP20',
                     // T4
-                    'M120,790 LR100 SPR10 LR100 SPR10 LR100',
+                    'M540,790 LR100 SPR10 LR100 SPR10 LR100',
                     // T2
-                    'M120,770 LR100 SPR10 LR100 SPR10 LR100',
+                    'M540,770 LR100 SPR10 LR100 SPR10 LR100',
                     // T1
-                    'M200,770 SWUP20 LR15 SPR10 LR100 SPR10 LR100',
+                    'M620,770 SWUP20 LR15 SPR10 LR100 SPR10 LR100',
                     // ABOVE TRACK
-                    'M180,770 SWUP40 LR35 SPR10 LR100',
+                    'M600,770 SWUP40 LR35 SPR10 LR100',
                     // CROSS
-                    'M140,770 CROSS',
+                    'M560,770 CROSS',
                 ]
             }
         ],
@@ -2241,26 +2187,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'SMA_B2',
-                signalPos: { x: '440', y: '770' },
-                trainPos: { x: '455', y: '770' },
+                signalPos: { x: '860', y: '770' },
+                trainPos: { x: '875', y: '770' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2200 m
-                    { distanceToSignal: 1600, x: 915, y: 770 },
-                    { distanceToSignal: 1000, x: 640, y: 770 },
-                    { distanceToSignal: 500, x: 455, y: 770 },
+                    { distanceToSignal: 1600, x: 1024, y: 770 },
+                    { distanceToSignal: 500, x: 875, y: 770 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'SMA_B',
-                signalPos: { x: '440', y: '750' },
-                trainPos: { x: '455', y: '750' },
+                signalPos: { x: '860', y: '750' },
+                trainPos: { x: '875', y: '750' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2200 m
-                    { distanceToSignal: 1600, x: 915, y: 750 },
-                    { distanceToSignal: 1000, x: 640, y: 750 },
-                    { distanceToSignal: 500, x: 455, y: 750 },
+                    { distanceToSignal: 1600, x: 1024, y: 750 },
+                    { distanceToSignal: 500, x: 875, y: 750 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -2268,68 +2212,68 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'SMA_J',
-                signalPos: { x: '340', y: '810' },
-                trainPos: { x: '325', y: '810' },
+                signalPos: { x: '760', y: '810' },
+                trainPos: { x: '745', y: '810' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'SMA_H',
-                signalPos: { x: '340', y: '790' },
-                trainPos: { x: '325', y: '790' },
+                signalPos: { x: '760', y: '790' },
+                trainPos: { x: '745', y: '790' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'SMA_G',
-                signalPos: { x: '340', y: '770' },
-                trainPos: { x: '325', y: '770' },
+                signalPos: { x: '760', y: '770' },
+                trainPos: { x: '745', y: '770' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'SMA_F',
-                signalPos: { x: '340', y: '750' },
-                trainPos: { x: '325', y: '750' },
+                signalPos: { x: '760', y: '750' },
+                trainPos: { x: '745', y: '750' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             //& EXIT SIGNALS LEFT SIDE
             {
                 signalName: 'SMA_M',
-                signalPos: { x: '220', y: '810' },
-                trainPos: { x: '235', y: '810' },
+                signalPos: { x: '640', y: '810' },
+                trainPos: { x: '655', y: '810' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'SMA_N',
-                signalPos: { x: '220', y: '790' },
-                trainPos: { x: '235', y: '790' },
+                signalPos: { x: '640', y: '790' },
+                trainPos: { x: '655', y: '790' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'sma_R',
-                signalPos: { x: '220', y: '770' },
-                trainPos: { x: '235', y: '770' },
+                signalPos: { x: '640', y: '770' },
+                trainPos: { x: '655', y: '770' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'sma_O',
-                signalPos: { x: '220', y: '750' },
-                trainPos: { x: '235', y: '750' },
+                signalPos: { x: '640', y: '750' },
+                trainPos: { x: '655', y: '750' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'sma_P',
-                signalPos: { x: '220', y: '730' },
-                trainPos: { x: '235', y: '730' },
+                signalPos: { x: '640', y: '730' },
+                trainPos: { x: '655', y: '730' },
                 trainPosDistance: [
-                    { distanceToSignal: 2500, x: 430, y: 550 },
-                    { distanceToSignal: 500, x: 235, y: 730 },
+                    { distanceToSignal: 2500, x: 695, y: 520 },
+                    { distanceToSignal: 500, x: 655, y: 730 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -2337,8 +2281,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'sma_V',
-                signalPos: { x: '120', y: '790' },
-                trainPos: { x: '105', y: '790' },
+                signalPos: { x: '540', y: '790' },
+                trainPos: { x: '525', y: '790' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -2349,18 +2293,18 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Sosnowiec Maczki',
                     prefix: 'SMA',
-                    pos: { x: 220, y: 710 },
-                    posFlipped: { x: 280, y: 880 }
+                    pos: { x: 720, y: 710 },
+                    posFlipped: { x: 700, y: 880 }
                 },
                 platforms: [
-                    { label: 'Peron I', width: 60, height: 5, pos: { x: 250, y: 753 } },
-                    { label: 'Peron II', width: 60, height: 5, pos: { x: 250, y: 761 } },
+                    { label: 'Peron I', width: 60, height: 5, pos: { x: 670, y: 753 } },
+                    { label: 'Peron II', width: 60, height: 5, pos: { x: 670, y: 761 } },
                 ],
                 trackLabels: [
-                    { text: '1', pos: { x: 280, y: 750 } },
-                    { text: '2', pos: { x: 280, y: 770 } },
-                    { text: '4', pos: { x: 280, y: 790 } },
-                    { text: '6', pos: { x: 280, y: 810 } },
+                    { text: '1', pos: { x: 700, y: 750 } },
+                    { text: '2', pos: { x: 700, y: 770 } },
+                    { text: '4', pos: { x: 700, y: 790 } },
+                    { text: '6', pos: { x: 700, y: 810 } },
                 ]
             },
         ]
@@ -2370,8 +2314,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M450,750 LR525 SPR15 LR130',
-                    'M450,770 LR525 SPR15 LR130',
+                    'M870,750 LR105 SPR15 LR130',
+                    'M870,770 LR105 SPR15 LR130',
                 ]
             }
         ],
@@ -2384,7 +2328,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     // start
-                    'M330,730 LR100 LINE440,720',
+                    'M750,730 LR100 LINE860,720',
 
                     // end
                     'M680,530 LINE690,520 LR100',
@@ -2400,20 +2344,20 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // SW6
-                    'M790,660 SWDN20 LR40 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M790,640 SWDN20 LR40 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // SW3/4cd
-                    'M750,700 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20 LR15 SWUP20',
+                    'M750,680 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20 LR15 SWUP20',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // TOR 1W - T1
-                    'M730,640 LR140',
+                    'M730,620 LR140',
                     // TOR 2W - T2
-                    'M730,660 LR140',
+                    'M730,640 LR140',
                     // SW7/8 SW 1/2
-                    'M750,640 SWDN20 LR95 SWUP20',
+                    'M750,620 SWDN20 LR95 SWUP20',
                 ]
             }
         ],
@@ -2421,43 +2365,49 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Ju_H',
-                signalPos: { x: '730', y: '640' },
-                trainPos: { x: '715', y: '640' },
+                signalPos: { x: '730', y: '620' },
+                trainPos: { x: '715', y: '620' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: ~3400 m
+                    { distanceToSignal: 2000, x: 705, y: 480 },
+                    { distanceToSignal: 500, x: 715, y: 620 },
+                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ju_G',
-                signalPos: { x: '730', y: '660' },
-                trainPos: { x: '715', y: '660' },
+                signalPos: { x: '730', y: '640' },
+                trainPos: { x: '715', y: '640' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: ~3400 m
+                    { distanceToSignal: 2000, x: 705, y: 500 },
+                    { distanceToSignal: 500, x: 715, y: 640 },
+                ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'Ju_A',
-                signalPos: { x: '870', y: '640' },
-                trainPos: { x: '885', y: '640' },
+                signalPos: { x: '870', y: '620' },
+                trainPos: { x: '885', y: '620' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~4200 m
-                    { distanceToSignal: 3000, x: 1465, y: 740 },
-                    { distanceToSignal: 2000, x: 1210, y: 740 },
-                    { distanceToSignal: 1000, x: 1060, y: 640 },
-                    { distanceToSignal: 500, x: 885, y: 640 },
+                    { distanceToSignal: 3000, x: 1005, y: 710 },
+                    { distanceToSignal: 500, x: 885, y: 620 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ju_B',
-                signalPos: { x: '870', y: '660' },
-                trainPos: { x: '885', y: '660' },
+                signalPos: { x: '870', y: '640' },
+                trainPos: { x: '885', y: '640' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~4500 m
-                    { distanceToSignal: 3000, x: 1465, y: 820 },
-                    { distanceToSignal: 2000, x: 1210, y: 820 },
-                    { distanceToSignal: 1000, x: 1060, y: 660 },
-                    { distanceToSignal: 500, x: 885, y: 660 },
+                    { distanceToSignal: 3000, x: 1005, y: 790 },
+                    { distanceToSignal: 500, x: 885, y: 640 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -2469,12 +2419,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Juliusz',
                     prefix: 'Ju',
-                    pos: { x: 800, y: 610 },
-                    posFlipped: { x: 800, y: 730 }
+                    pos: { x: 800, y: 590 },
+                    posFlipped: { x: 800, y: 710 }
                 },
                 dispatchingPost: {
                     type: 'relay',
-                    pos: { x: 755, y: 670 },
+                    pos: { x: 755, y: 650 },
                     rotation: 0,
                 },
             },
@@ -2485,8 +2435,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M880,640 LR115 SWDN70 LR100',
-                    'M880,660 LR100 SWDN130 LR115',
+                    'M880,620 LR115 SWDN90 LR100',
+                    'M880,640 LR100 SWDN150 LR115',
                 ]
             }
         ],
@@ -2539,9 +2489,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1095', y: '710' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~4200 m
-                    { distanceToSignal: 3000, x: 515, y: 610 },
-                    { distanceToSignal: 2000, x: 690, y: 610 },
-                    { distanceToSignal: 1000, x: 840, y: 710 },
+                    { distanceToSignal: 3000, x: 975, y: 620 },
                     { distanceToSignal: 500, x: 1095, y: 710 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2560,8 +2508,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1115', y: '750' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2200 m
-                    { distanceToSignal: 1600, x: 655, y: 750 },
-                    { distanceToSignal: 1000, x: 840, y: 750 },
+                    { distanceToSignal: 1600, x: 965, y: 750 },
                     { distanceToSignal: 500, x: 1115, y: 750 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2573,8 +2520,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1115', y: '770' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2200 m
-                    { distanceToSignal: 1600, x: 655, y: 770 },
-                    { distanceToSignal: 1000, x: 840, y: 770 },
+                    { distanceToSignal: 1600, x: 965, y: 770 },
                     { distanceToSignal: 500, x: 1115, y: 770 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2586,9 +2532,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1095', y: '790' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~4500 m
-                    { distanceToSignal: 3000, x: 515, y: 630 },
-                    { distanceToSignal: 2000, x: 690, y: 630 },
-                    { distanceToSignal: 1000, x: 840, y: 790 },
+                    { distanceToSignal: 3000, x: 975, y: 640 },
                     { distanceToSignal: 500, x: 1095, y: 790 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2601,8 +2545,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1305', y: '730' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 2000, x: 1725, y: 770 },
-                    { distanceToSignal: 1000, x: 1530, y: 730 },
+                    { distanceToSignal: 1800, x: 1925, y: 460 },
                     { distanceToSignal: 500, x: 1305, y: 730 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2612,12 +2555,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'Dra_L',
                 signalPos: { x: '1290', y: '750' },
                 trainPos: { x: '1305', y: '750' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2000 m
-                    { distanceToSignal: 1600, x: 1795, y: 470 },
-                    { distanceToSignal: 800, x: 1530, y: 750 },
-                    { distanceToSignal: 500, x: 1305, y: 750 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2000 m
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -2625,12 +2563,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'Dra_K',
                 signalPos: { x: '1290', y: '770' },
                 trainPos: { x: '1305', y: '770' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2000 m
-                    { distanceToSignal: 1600, x: 1795, y: 510 },
-                    { distanceToSignal: 800, x: 1530, y: 770 },
-                    { distanceToSignal: 500, x: 1305, y: 770 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2000 m
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -2640,8 +2573,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1305', y: '790' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2600 m
-                    { distanceToSignal: 2000, x: 1725, y: 790 },
-                    { distanceToSignal: 1000, x: 1530, y: 790 },
+                    { distanceToSignal: 1800, x: 1925, y: 480 },
                     { distanceToSignal: 500, x: 1305, y: 790 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2744,12 +2676,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DP1_M',
                 signalPos: { x: '1540', y: '730' },
                 trainPos: { x: '1525', y: '730' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2000 m
-                    { distanceToSignal: 1600, x: 1035, y: 1010 },
-                    { distanceToSignal: 800, x: 1260, y: 1010 },
-                    { distanceToSignal: 500, x: 1525, y: 730 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2000 m
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -2757,12 +2684,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'DP1_K',
                 signalPos: { x: '1540', y: '770' },
                 trainPos: { x: '1525', y: '770' },
-                trainPosDistance: [
-                    // DISTANCE TO MAIN SIGNAL: ~2000 m
-                    { distanceToSignal: 1600, x: 1035, y: 1030 },
-                    { distanceToSignal: 800, x: 1260, y: 1030 },
-                    { distanceToSignal: 500, x: 1525, y: 770 },
-                ],
+                // DISTANCE TO MAIN SIGNAL: ~2000 m
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -2920,10 +2842,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2345', y: '730' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~2500 m
-                    { distanceToSignal: 2200, x: 910, y: 690, switchDirection: true },
-                    { distanceToSignal: 1600, x: 1060, y: 590},
-                    { distanceToSignal: 1200, x: 1580, y: 590 },
-                    { distanceToSignal: 800, x: 2080, y: 590 },
+                    { distanceToSignal: 1800, x: 1265, y: 400, switchDirection: true },
                     { distanceToSignal: 500, x: 2345, y: 730 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2935,7 +2854,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2345', y: '750' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3500 m, peron 3000 m
-                    { distanceToSignal: 3000, x: 2190, y: 730 },
+                    { distanceToSignal: 3000, x: 1955, y: 730 },
                     { distanceToSignal: 500, x: 2345, y: 750 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -2947,7 +2866,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2345', y: '770' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3500 m, peron 3000 m
-                    { distanceToSignal: 3000, x: 2190, y: 770 },
+                    { distanceToSignal: 3000, x: 1955, y: 770 },
                     { distanceToSignal: 500, x: 2345, y: 770 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3002,16 +2921,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'DZ_Y',
                 invisibleSignal: true,
-                signalPos: { x: '2545', y: '750' },
-                trainPos: { x: '2530', y: '750' },
+                signalPos: { x: '2550', y: '750' },
+                trainPos: { x: '2535', y: '750' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'DZ_Z',
                 invisibleSignal: true,
-                signalPos: { x: '2545', y: '770' },
-                trainPos: { x: '2530', y: '770' },
+                signalPos: { x: '2550', y: '770' },
+                trainPos: { x: '2535', y: '770' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -3063,8 +2982,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '1060' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5000 m
-                    { distanceToSignal: 3600, x: 2165, y: 810 },
-                    { distanceToSignal: 1800, x: 2420, y: 690 },
+                    { distanceToSignal: 3000, x: 2535, y: 460 },
                     { distanceToSignal: 500, x: 115, y: 1060 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3076,8 +2994,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '1080' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5000 m
-                    { distanceToSignal: 3600, x: 2165, y: 830 },
-                    { distanceToSignal: 1800, x: 2420, y: 710 },
+                    { distanceToSignal: 3000, x: 2535, y: 480 },
                     { distanceToSignal: 500, x: 115, y: 1080 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3270,9 +3187,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '605', y: '960' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~6700 m
-                    { distanceToSignal: 4800, x: 985, y: 960 },
-                    { distanceToSignal: 3200, x: 859, y: 960 },
-                    { distanceToSignal: 1600, x: 732, y: 960 },
+                    { distanceToSignal: 3800, x: 785, y: 960 },
                     { distanceToSignal: 500, x: 605, y: 960 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -3284,9 +3199,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '605', y: '980' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~6700 m
-                    { distanceToSignal: 4800, x: 985, y: 980 },
-                    { distanceToSignal: 3200, x: 859, y: 980 },
-                    { distanceToSignal: 1600, x: 732, y: 980 },
+                    { distanceToSignal: 3800, x: 785, y: 980 },
                     { distanceToSignal: 500, x: 605, y: 980 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -3354,9 +3267,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '875', y: '960' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~6700 m
-                    { distanceToSignal: 4800, x: 495, y: 960 },
-                    { distanceToSignal: 3200, x: 622, y: 960 },
-                    { distanceToSignal: 1600, x: 749, y: 960 },
+                    { distanceToSignal: 3800, x: 695, y: 960 },
                     { distanceToSignal: 500, x: 875, y: 960 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3368,9 +3279,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '875', y: '980' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~6700 m
-                    { distanceToSignal: 4800, x: 495, y: 980 },
-                    { distanceToSignal: 3200, x: 622, y: 980 },
-                    { distanceToSignal: 1600, x: 749, y: 980 },
+                    { distanceToSignal: 3800, x: 695, y: 980 },
                     { distanceToSignal: 500, x: 875, y: 980 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3405,16 +3314,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'LC_T',
                 invisibleSignal: true,
-                signalPos: { x: '1055', y: '960' },
-                trainPos: { x: '1040', y: '960' },
+                signalPos: { x: '1060', y: '960' },
+                trainPos: { x: '1045', y: '960' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'LC_Z',
                 invisibleSignal: true,
-                signalPos: { x: '1055', y: '980' },
-                trainPos: { x: '1040', y: '980' },
+                signalPos: { x: '1060', y: '980' },
+                trainPos: { x: '1045', y: '980' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -3464,8 +3373,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '1220' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3000 m
-                    { distanceToSignal: 2000, x: 2135, y: 750 },
-                    { distanceToSignal: 1000, x: 2390, y: 750 },
+                    { distanceToSignal: 2000, x: 2535, y: 400 },
                     { distanceToSignal: 500, x: 115, y: 1220 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3477,8 +3385,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '115', y: '1240' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~3000 m
-                    { distanceToSignal: 2000, x: 2135, y: 770 },
-                    { distanceToSignal: 1000, x: 2390, y: 770 },
+                    { distanceToSignal: 2000, x: 2535, y: 420 },
                     { distanceToSignal: 500, x: 115, y: 1240 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3724,9 +3631,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '805', y: '1260' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~9000 m
-                    { distanceToSignal: 6800, x: 440, y: 1390 },
-                    { distanceToSignal: 4600, x: 560, y: 1390 },
-                    { distanceToSignal: 2400, x: 685, y: 1260 },
+                    { distanceToSignal: 5000, x: 520, y: 1390 },
                     { distanceToSignal: 500, x: 805, y: 1260 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -3738,9 +3643,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '805', y: '1280' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~9000 m
-                    { distanceToSignal: 6800, x: 440, y: 1410 },
-                    { distanceToSignal: 4600, x: 560, y: 1410 },
-                    { distanceToSignal: 2400, x: 685, y: 1280 },
+                    { distanceToSignal: 5000, x: 520, y: 1410 },
                     { distanceToSignal: 500, x: 805, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -4151,24 +4054,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'JO_M',
                 invisibleSignal: true,
-                signalPos: { x: '1985', y: '1180' },
-                trainPos: { x: '1970', y: '1180' },
+                signalPos: { x: '1990', y: '1180' },
+                trainPos: { x: '1975', y: '1180' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'JO_SzN1',
                 invisibleSignal: true,
-                signalPos: { x: '1985', y: '1220' },
-                trainPos: { x: '1970', y: '1220' },
+                signalPos: { x: '1990', y: '1220' },
+                trainPos: { x: '1975', y: '1220' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'JO_H',
                 invisibleSignal: true,
-                signalPos: { x: '1985', y: '1240' },
-                trainPos: { x: '1970', y: '1240' },
+                signalPos: { x: '1990', y: '1240' },
+                trainPos: { x: '1975', y: '1240' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -4213,9 +4116,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '430', y: '1390' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~9000 m
-                    { distanceToSignal: 6800, x: 795, y: 1260 },
-                    { distanceToSignal: 4600, x: 675, y: 1260 },
-                    { distanceToSignal: 2400, x: 550, y: 1390 },
+                    { distanceToSignal: 5000, x: 715, y: 1260 },
                     { distanceToSignal: 500, x: 430, y: 1390 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -4227,9 +4128,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '430', y: '1410' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~9000 m
-                    { distanceToSignal: 6800, x: 795, y: 1280 },
-                    { distanceToSignal: 4600, x: 675, y: 1280 },
-                    { distanceToSignal: 2400, x: 550, y: 1410 },
+                    { distanceToSignal: 5000, x: 715, y: 1280 },
                     { distanceToSignal: 500, x: 430, y: 1410 },
                 ],
                 signalDirectionOnMap: 'left',
