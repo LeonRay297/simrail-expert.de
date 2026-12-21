@@ -3163,6 +3163,10 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalName: '3770_Sa_S',
                 signalPos: { x: '510', y: '980' },
                 trainPos: { x: '525', y: '980' },
+                trainPosDistance: [
+                    { distanceToSignal: 1000, x: 635, y: 980 },
+                    { distanceToSignal: 500, x: 525, y: 980 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
@@ -3170,6 +3174,10 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalName: '3770_Sa_R',
                 signalPos: { x: '510', y: '1000' },
                 trainPos: { x: '525', y: '1000' },
+                trainPosDistance: [
+                    { distanceToSignal: 1000, x: 635, y: 1000 },
+                    { distanceToSignal: 500, x: 525, y: 1000 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
