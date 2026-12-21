@@ -237,8 +237,18 @@ export const NextSignalGroups: NextSignalGroup[] = [
 
 	//
 	// Trawniki <-> Kanie
-	{ lastSignals: [''], nextSignal: '' },
-	{ lastSignals: [''], nextSignal: '' },
+	{ lastSignals: ['5534_Ke_D', '5534_Ke_C'], nextSignal: '4551_T_M' },
+	{ lastSignals: ['4551_T_K6', '4551_T_K4', '4551_T_K2', '4551_T_K1', '4551_T_K3'], nextSignal: '5534_Ke_B' },
+
+	//
+	// Kanie <-> Rejowiec Zachodni
+	{ lastSignals: ['3573_RwZ_H', '3573_RwZ_F', '3573_RwZ_J'], nextSignal: '5534_Ke_D' },
+	{ lastSignals: ['5534_Ke_A', '5534_Ke_B'], nextSignal: '3573_RwZ_E' },
+
+	//
+	// Rejowiec <-> Zawadówka
+	{ lastSignals: ['5256_Z_E', '5256_Z_D', '5256_Z_C', '5256_Z_F'], nextSignal: '3568_Rw_Z' },
+	{ lastSignals: ['3568_Rw_P', '3568_Rw_R', '3568_Rw_S', '3568_Rw_T', '3568_Rw_X', '3568_Rw_U', '3568_Rw_W', '3568_Rw_V'], nextSignal: '5256_Z_B' },
 
 
 ]
