@@ -250,6 +250,12 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	{ lastSignals: ['5256_Z_E', '5256_Z_D', '5256_Z_C', '5256_Z_F'], nextSignal: '3568_Rw_Z' },
 	{ lastSignals: ['3568_Rw_P', '3568_Rw_R', '3568_Rw_S', '3568_Rw_T', '3568_Rw_X', '3568_Rw_U', '3568_Rw_W', '3568_Rw_V'], nextSignal: '5256_Z_B' },
 
+	//
+	// Zawadówka <-> Uherka
+	{ lastSignals: ['3923_Uh_F'], nextSignal: '5256_Z_N' },
+	{ lastSignals: ['3923_Uh_E'], nextSignal: '5256_Z_M' },
+	{ lastSignals: ['5256_Z_H', '5256_Z_G', '5256_Z_J'], nextSignal: '3923_Uh_C' },
+
 
 ]
 
