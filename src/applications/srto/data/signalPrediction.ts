@@ -182,9 +182,9 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	{ lastSignals: ['Tl_G', 'Tl_H', 'Tl_J'], nextSignal: 'Ch_A' },
 	{ lastSignals: ['Ch_B', 'Ch_K', 'Ch_C', 'Ch_D'], nextSignal: 'Tl_N' },
 
-	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\
-	//~ S6 | KM Staszic - Bukowno ~\\
-	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\
+	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\
+	//~ S6 | KM STASZIC - BUKOWNO ~\\
+	//~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\\
 	//
 	// Katowice Much. KMB <-> Katowice Janów
 	{ lastSignals: ['KJw_A'], nextSignal: 'KMB_M' },
@@ -218,6 +218,28 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	//
 	// Olkusz <-> Tunel
 	{ lastSignals: ['O_B', 'O_C', 'O_D'], nextSignal: 'JO_H' },
+
+	//~~~~~~~~~~~~~~~~~~~~~~~~~~\\
+	//~ S7 | KM DEBLIN - CHELM ~\\
+	//~~~~~~~~~~~~~~~~~~~~~~~~~~\\
+	//
+
+	//
+	// Minkowice <-> Jaszczów
+	{ lastSignals: ['2660_Mn_R4', '2660_Mn_R2', '2660_Mn_R1', '2660_Mn_R3'], nextSignal: '1459_Jw_B' },
+	{ lastSignals: ['1459_Jw_C10', '1459_Jw_C8', '1459_Jw_C6', '1459_Jw_C4', '1459_Jw_C2', '1459_Jw_C1', '1459_Jw_C3', '1459_Jw_C5', '1459_Jw_C7', '1459_Jw_C9', '1459_Jw_C11', '1459_Jw_C13'], nextSignal: '2660_Mn_W' },
+
+	//
+	// Jaszczów <-> Trawniki
+	{ lastSignals: ['1459_Jw_D10', '1459_Jw_D8', '1459_Jw_D6', '1459_Jw_D4', '1459_Jw_D2', '1459_Jw_D1', '1459_Jw_D3', '1459_Jw_D5', '1459_Jw_D7', '1459_Jw_D9', '1459_Jw_D11', '1459_Jw_D13'], nextSignal: '4551_T_B' },
+	{ lastSignals: ['4551_T_C6', '4551_T_C4', '4551_T_C2'], nextSignal: '1459_Jw_G' },
+	{ lastSignals: ['4551_T_C1', '4551_T_C3'], nextSignal: '1459_Jw_F' },
+
+	//
+	// Trawniki <-> Kanie
+	{ lastSignals: [''], nextSignal: '' },
+	{ lastSignals: [''], nextSignal: '' },
+
 
 ]
 
