@@ -6651,6 +6651,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [],
         "ANNOTATIONS": []
     },
+
+
     "5256_Z_ZAWADOWKA": {
         "TRACKS": [
             {
@@ -6768,6 +6770,12 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalName: '5256_Z_N',
                 signalPos: { x: '480', y: '2220' },
                 trainPos: { x: '495', y: '2220' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: >5000 m
+                    { distanceToSignal: 5000, x: 755, y: 2220 },
+                    { distanceToSignal: 2800, x: 620, y: 2220 },
+                    { distanceToSignal: 500, x: 495, y: 2220 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
@@ -6775,6 +6783,12 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalName: '5256_Z_M',
                 signalPos: { x: '480', y: '2240' },
                 trainPos: { x: '495', y: '2240' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: >5000 m
+                    { distanceToSignal: 5000, x: 755, y: 2240 },
+                    { distanceToSignal: 2800, x: 620, y: 2240 },
+                    { distanceToSignal: 500, x: 495, y: 2240 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
@@ -6809,6 +6823,266 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
+    "ZAWADOWKA_UHERKA": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M490,2220 LR360',
+                    'M490,2240 LR360',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'poStop',
+                poPlatforms: {
+                    poName: 'Chełm Miasto',
+                    pos: { x: 805, y: 2190 },
+                    posFlipped: { x: 1755, y: 150 },
+                    platforms: [
+                        { pos: { x: 780, y: 2205 }, width: 50, height: 10 },
+                        { pos: { x: 780, y: 2245 }, width: 50, height: 10 }
+                    ]
+                }
+            },
+        ]
+    },
+    "LEFT_UHERKA": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M755,2140 DOT5-5-10',
+                    'M755,2160 DOT5-5-10',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+    "3923_Uh_UHERKA": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    'M895,2140 LR15 BUFF-R',
+
+                    // SW803 - 4k
+                    'M1055,2300 SWDN20 LR10 SSL DOT5-2-5 BUFF-R',
+                    // SW802ab - 3k
+                    'M1095,2280 SWUP20 LR10 SSL DOT5-2-5 BUFF-R',
+                ]
+            },
+            {
+                color: STATION_TRACK_COLOR,
+                commands: [
+                    // TOR 2Z - TOR 2C
+                    'M860,2220 LR60',
+                    // TOR 1Z - TOR 1C
+                    'M860,2240 LR60',
+                    // SW400/401
+                    'M860,2140 LR35 SWDN80',
+                    // T101 - T101b
+                    'M860,2160 LR20 SWDN120 LR35 SPR10 LR100 SPR10 LR75',
+                    // SW801 - T103 - SW802cd
+                    'M900,2280 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20',
+                ]
+            }
+        ],
+        "SIGNALS": [
+            //~ ENTRY SIGNALS LEFT SIDE
+            {
+                signalName: '3923_Uh_A',
+                signalPos: { x: '860', y: '2140' },
+                trainPos: { x: '845', y: '2140' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_P',
+                signalPos: { x: '860', y: '2160' },
+                trainPos: { x: '845', y: '2160' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_B',
+                signalPos: { x: '860', y: '2220' },
+                trainPos: { x: '845', y: '2220' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: >5000 m
+                    { distanceToSignal: 5000, x: 585, y: 2220 },
+                    { distanceToSignal: 2800, x: 710, y: 2220 },
+                    { distanceToSignal: 500, x: 845, y: 2220 },
+                ],
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_C',
+                signalPos: { x: '860', y: '2240' },
+                trainPos: { x: '845', y: '2240' },
+                trainPosDistance: [
+                    // DISTANCE TO MAIN SIGNAL: >5000 m
+                    { distanceToSignal: 5000, x: 585, y: 2240 },
+                    { distanceToSignal: 2800, x: 710, y: 2240 },
+                    { distanceToSignal: 500, x: 845, y: 2240 },
+                ],
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            //~ EXIT SIGNALS TO THE LEFT
+            {
+                signalName: '3923_Uh_S',
+                signalPos: { x: '920', y: '2280' },
+                trainPos: { x: '935', y: '2280' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_R',
+                signalPos: { x: '920', y: '2300' },
+                trainPos: { x: '935', y: '2300' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard'
+            },
+            //~ EXIT SIGNALS TO THE RIGHT
+            {
+                signalName: '3923_Uh_T',
+                signalPos: { x: '1040', y: '2280' },
+                trainPos: { x: '1025', y: '2280' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_W',
+                signalPos: { x: '1040', y: '2300' },
+                trainPos: { x: '1025', y: '2300' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            //~ ENTRY SIGNALS RIGHT SIDE
+            {
+                signalName: '3923_Uh_F',
+                signalPos: { x: '920', y: '2220' },
+                trainPos: { x: '935', y: '2220' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_E',
+                signalPos: { x: '920', y: '2240' },
+                trainPos: { x: '935', y: '2240' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard'
+            },
+            {
+                signalName: '3923_Uh_X',
+                signalPos: { x: '1115', y: '2280' },
+                trainPos: { x: '1130', y: '2280' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard'
+            },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Uherka',
+                    prefix: 'Uh',
+                    lcsControlledBy: 'Chełm',
+                    pos: { x: 980, y: 2170 },
+                    posFlipped: { x: 2200, y: 175 }
+                },
+                trackLabels: [
+                    { text: '101', pos: { x: 980, y: 2280 } },
+                    { text: '103', pos: { x: 980, y: 2300 } },
+                ]
+            },
+        ]
+    },
+    "UHERKA_CHELM": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M930,2220 LR290',
+                    'M930,2240 LR290',
+                    'M1125,2280 DOT5-5-10',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+    "745_Cm_CHELM": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                ]
+            },
+            {
+                color: STATION_TRACK_COLOR,
+                commands: [
+                ]
+            }
+        ],
+        "SIGNALS": [
+            //~ ENTRY SIGNALS LEFT SIDE
+            {
+                signalName: '',
+                signalPos: { x: '1910', y: '100' },
+                trainPos: { x: '1895', y: '100' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard'
+            },
+            //~ EXIT SIGNALS TO THE LEFT
+            //~ EXIT SIGNALS TO THE RIGHT
+            //~ ENTRY SIGNALS RIGHT SIDE
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'poStop',
+                poPlatforms: {
+                    poName: 'K. Szopienice Płd.',
+                    pos: { x: 1755, y: 70 },
+                    posFlipped: { x: 1755, y: 150 },
+                    platforms: [
+                        { pos: { x: 1728, y: 105 }, width: 50, height: 10 }
+                    ]
+                }
+            },
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Chełm',
+                    prefix: 'Cm',
+                    pos: { x: 2030, y: 50 },
+                    posFlipped: { x: 2200, y: 175 }
+                },
+                dispatchingPost: {
+                    type: 'relay',
+                    pos: { x: 1980, y: 130 },
+                    rotation: 0,
+                },
+                platforms: [
+                    { label: 'Peron III', width: 60, height: 20, pos: { x: 2182, y: 105 } },
+                    { label: 'Peron II', width: 60, height: 20, pos: { x: 2182, y: 105 } },
+                    { label: 'Peron I', width: 60, height: 20, pos: { x: 2162, y: 145 } },
+                ],
+                trackLabels: [
+                    { text: '1c', pos: { x: 2010, y: 100 } },
+                    { text: '2c', pos: { x: 2010, y: 120 } },
+                    { text: '9', pos: { x: 2250, y: 20 } },
+                    { text: '7', pos: { x: 2250, y: 40 } },
+                ]
+            },
+        ]
+    },
+
 
 /*    "__": {
         "TRACKS": [
