@@ -20,8 +20,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     //? Jaszczów Bridge
                     'M2163,1490 DRD5-5 LD30 DLD5-5',
                     'M2182,1490 DLD5-5 LD30 DRD5-5',
-                    // 'M370,950 DRD5-5 LR20 DRU5-5',
-                    // 'M370,990 DRU5-5 LR20 DRD5-5',
 
                 ]
             },
@@ -88,17 +86,45 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 nodePos: { x: 1120, y: 2005 },
                 text: 'LK69 - Hrebenne'
             },
+            {
+                annotationType: 'differentScreenMarker',
+                nodePos: { x: 550, y: 2278 },
+                text: 'LK63 - Zawadówka Naftobaza'
+            },
+            {
+                annotationType: 'differentScreenMarker',
+                nodePos: { x: 1775, y: 2195 },
+                text: 'LK81 - Włodawa'
+            },
+            {
+                annotationType: 'differentScreenMarker',
+                nodePos: { x: 1860, y: 2310 },
+                text: 'LK7 - Chełm Wschodni'
+            },
+            {
+                annotationType: 'differentScreenMarker',
+                nodePos: { x: 1775, y: 2280 },
+                text: 'LK748'
+            },
+            {
+                annotationType: 'differentScreenMarker',
+                nodePos: { x: 1775, y: 2405 },
+                text: 'LK63 - Dorohusk'
+            },
 
 
-/*            {
+            {
                 annotationType: 'trackBreakMarker',
                 breakLetters: [
-                    { first: { x: 2535, y: 200 }, second: { x: 20, y: 410 } },       // [A] Sosnowiec Południowy <-> Sosnowiec Dańdówka
-                    { first: { x: 1863, y: 305 }, second: { x: 20, y: 515 } },       // [B] Stawiska <-> Sosnowiec Dańdówka
-                    { first: { x: 1245, y: 380 }, second: { x: 2230, y: 700 } },       // [C] Dąbrowa Górnicza Strzemieszyce <-> Dąbrowa Górnicza Huta Katowice
-                    { first: { x: 713, y: 463 }, second: { x: 610, y: 600 } },       // [D] Sosnowiec Dańdówka <-> Juliusz
+                    { first: { x: 2535, y: 125 }, second: { x: 20, y: 570 } },       // [A] Zarzeka <-> Puławy Azoty
+                    { first: { x: 2460, y: 580 }, second: { x: 20, y: 760 } },       // [B] Puławy <-> Klementowice
+                    { first: { x: 2430, y: 770 }, second: { x: 20, y: 950 } },       // [C] Nałęczów <-> Sadurki
+                    { first: { x: 2460, y: 960 }, second: { x: 20, y: 1130 } },       // [D] Motycz <-> Lublin Rury
+                    { first: { x: 2140, y: 1140 }, second: { x: 20, y: 1470 } },       // [D] Adampol <-> Świdnik
+                    { first: { x: 2340, y: 1480 }, second: { x: 20, y: 1870 } },       // [D] Jaszczów <-> Trawniki
+                    { first: { x: 2350, y: 1880 }, second: { x: 20, y: 2290 } },       // [D] Rejowiec <-> Zawadówka
                 ]
-            }*/
+            }
         ]
     },
     "STAWY_DEBLIN": {
@@ -4927,6 +4953,13 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     'M185,1480 DOT4-2-3 SSR LR10',
                     // Wk7
                     'M495,1540 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+
+                    //
+                    // NON PLAYBLE TRACKS START FROM PLAYABLE TRACKS
+                    // SW3/4cd - T4 - T16
+                    'M465,1480 LR165 SWUP40 LR15 SPR10 LR100 SPR10 LR100 DERAILER',
+                    // TOR 1T - T5 - SW28ab/29
+                    'M535,1500 SWUP20',
                 ]
             },
             {
@@ -4935,7 +4968,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW7/8 - T6 - SW21/22
                     'M235,1480 SWUP20 LR35 SPR10 LR115 SPR10 LR35 SWDN20 LR15 SWDN20',
                     // SW3/4cd - T4 - T16
-                    'M155,1560 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15 SWUP20 LR55 SPR10 LR115 SPR10 LR220 SWUP40 LR15 SPR10 LR100 SPR10 LR100 DERAILER',
+                    'M155,1560 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15 SWUP20 LR55 SPR10 LR115 SPR10 LR55',// LR165 SWUP40 LR15 SPR10 LR100 SPR10 LR100 DERAILER
                     // TOR 2L - T2 - TOR 2R
                     'M140,1500 LR150 SPR10 LR100 SPR10 LR160',
                     // TOR 1L - T1 - TOR 1R
@@ -4943,7 +4976,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // TOR 2T - T3 - SW24ab/25
                     'M140,1540 LR150 SPR10 LR135 SPR10 LR15 SWUP20 LR15 SWUP20',
                     // TOR 1T - T5 - SW28ab/29
-                    'M140,1560 LR150 SPR10 LR135 SPR10 LR30 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15 SWUP20',
+                    'M140,1560 LR150 SPR10 LR135 SPR10 LR30 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15', // SWUP20
 
                     // SW9/10ab - SW11
                     'M190,1560 SWUP20 LR15 SWUP20',
@@ -5440,6 +5473,20 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW18 - Wk20 - T15 - Wk21 - SW22
                     'M1815,1660 SWDN20 LR10 DERAILER LR5 SSL SPR2.5 DOT5-5-8 SPR2.5 SSR LR5 DERAILER LR10 SWUP20',
 
+                    //
+                    // NON PLAYABLE TRACKS START FROM PLAYABLE TRACKS
+
+                    // SW8 - T9 - SW29
+                    'M2030,1600 LR20 SWUP40',
+                    // SW3/5 - T3 - TOR 1Z
+                    'M2010,1560 LR160 SWUP120 LR15 SPR10 LR100 SPR10 LR35',// LR160 SWUP120 LR15 SPR10 LR100 SPR10 LR35
+                    // SW24/30 - SW39
+                    'M2070,1520 SWDN40',
+                    // SW1/2 - T4 - SW52
+                    'M2110,1480 LR40 SWUP60 LR35 SPR10 LR100 SPR10 LR15 SWDN20',
+                    // SW14 - T5 - SW43
+                    'M2130,1500 SWUP20',
+
 
                 ]
             },
@@ -5453,25 +5500,25 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW7/11 - T6 - SW44
                     'M1775,1480 SWUP20 LR55 SPR10 LR160 SPR10 LR55 SWDN20 LR35 SWDN20 LR35 SWDN20',
                     // SW1/2 - T4 - SW52
-                    'M1715,1520 SWUP20 LR35 SWUP20 LR40 SPR10 LR195 SPR10 LR135 SWUP60 LR35 SPR10 LR100 SPR10 LR15 SWDN20',
+                    'M1715,1520 SWUP20 LR35 SWUP20 LR40 SPR10 LR195 SPR10 LR95', // LR40 SWUP60 LR35 SPR10 LR100 SPR10 LR15 SWDN20
                     // TOR 2M - T2 - TOR 2T
                     'M1700,1500 LR100 SPR10 LR155 SPR10 LR190 SPR15 LR10',
                     // TOR 1M - T1 - TOR 1T
                     'M1700,1520 LR80 SWDN20 LR15 SPR10 LR155 SPR10 LR15 SWUP20 LR170 SPR15 LR10',
                     // SW3/5 - T3 - TOR 1Z
-                    'M1735,1500 SWDN20 LR15 SWDN40 LR75 SPR10 LR100 SPR10 LR215 SWUP120 LR15 SPR10 LR100 SPR10 LR35',
+                    'M1735,1500 SWDN20 LR15 SWDN40 LR75 SPR10 LR100 SPR10 LR55',// LR160 SWUP120 LR15 SPR10 LR100 SPR10 LR35
                     // SW14 - T5 - SW43
-                    'M1815,1560 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR35 SWUP20 LR35 SWUP20 LR35 SWUP20',
+                    'M1815,1560 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR35 SWUP20 LR35 SWUP20 LR35',// SWUP20
                     // SW10 - T7 - SW21
                     'M1795,1560 SWDN40 LR35 SPR10 LR100 SPR10 LR15 SWUP20',
                     // SW8 - T9 - SW29
-                    'M1775,1560 SWDN60 LR55 SPR10 LR100 SPR10 LR35 SWUP20 LR55 SWUP40',
+                    'M1775,1560 SWDN60 LR55 SPR10 LR100 SPR10 LR35 SWUP20 LR35', // LR20 SWUP40
                     // SW12 - T11 - SW19
                     'M1815,1620 SWDN20 LR15 SPR10 LR100 SPR10 LR15 SWUP20',
                     // SW9 - T13 - SW28
                     'M1795,1620 SWDN40 LR35 SPR10 LR100 SPR10 LR55 SWUP60 LR15 SWUP60',
                     // SW24/30 - SW39
-                    'M2030,1500 SWDN20 LR35 SWDN40',
+                    'M2030,1500 SWDN20 LR35', // SWDN40
                 ]
             }
         ],
@@ -5780,7 +5827,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
     "JASZCZOW_LWBOGDANKA": {
         "TRACKS": [
             {
-                color: OUT_OF_STATION_TRACK_COLOR,
+                color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     'M2355,1440 DOT5-5-10',
                 ]

@@ -52,7 +52,7 @@ const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen4': { width: 2560, height: 1800 },
     'screen5': { width: 0, height: 0 },
     'screen6': { width: 2560, height: 1440 },
-    'screen7': { width: 2560, height: 2350 },
+    'screen7': { width: 2560, height: 2480 },
 }
 
 export default function Canvas({
@@ -353,7 +353,7 @@ export default function Canvas({
                                 <p>{`Cluster Count: ${(() => { let v = 0; for (const _ in screenData) { v++ } return v.toString() })()}`}</p>
                                 <p>{`Track Count: ${(() => { let v = 0; for (const clusterid in screenData) { v = v + screenData[clusterid].TRACKS.length } return v.toString() })()}`}</p>
                                 <p>{`Signal Count: ${(() => { let v = 0; for (const clusterid in screenData) { v = v + screenData[clusterid].SIGNALS.length } return v.toString() })()}`}</p>
-                                <p>{`Annotation Count: ${(() => { let v = 0; for (const clusterid in screenData) { v = v + screenData[clusterid].ANNOTATIONS.length }; return v.toString() })()}`}</p>
+                                <p>{`Annotation Count: ${(() => { let v = 0; for (const clusterid in screenData) { v = v + screenData[clusterid].ANNOTATIONS.length } return v.toString() })()}`}</p>
                             </div>
                         </div>
                         <div className={devStyles.dataContainer}>
