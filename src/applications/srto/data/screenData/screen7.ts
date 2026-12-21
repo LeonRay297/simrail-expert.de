@@ -43,7 +43,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1840, y: 263 },
+                nodePos: { x: 1840, y: 330 },
                 text: 'LK26 - Zajezierze koło Dęblina'
             },
             {
@@ -53,13 +53,13 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1650, y: 1240 },
-                text: 'LK67 - Lublin Tatary LTA'
+                nodePos: { x: 1650, y: 1248 },
+                text: 'LK67'
             },
             {
                 annotationType: 'differentScreenMarker',
                 nodePos: { x: 1650, y: 1310 },
-                text: 'LK930'
+                text: 'LK930 - Lublin Tatary LTA'
             },
             {
                 annotationType: 'differentScreenMarker',
@@ -73,7 +73,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1970, y: 1240 },
+                nodePos: { x: 1970, y: 1290 },
                 text: 'LK562 - Lublin Tatary LTB'
             },
             {
@@ -93,7 +93,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1775, y: 2195 },
+                nodePos: { x: 1775, y: 2200 },
                 text: 'LK81 - Włodawa'
             },
             {
@@ -872,7 +872,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dęblin',
                     prefix: 'Db',
                     pos: { x: 1020, y: 25 },
-                    posFlipped: { x: 690, y: 640 }
+                    posFlipped: { x: 1020, y: 355 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -1019,7 +1019,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Wi',
                     lcsControlledBy: 'Dęblin',
                     pos: { x: 1790, y: 105 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 1790, y: 225 }
                 },
             },
         ]
@@ -1092,8 +1092,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Wisła',
                     prefix: 'Wi',
                     lcsControlledBy: 'Dęblin',
-                    pos: { x: 1810, y: 215 },
-                    posFlipped: { x: 2200, y: 175 }
+                    pos: { x: 1790, y: 215 },
+                    posFlipped: { x: 1790, y: 345 }
                 },
             },
         ]
@@ -1115,7 +1115,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Skoki-Borowa',
                     pos: { x: 1900, y: 110 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 1900, y: 190 },
                     platforms: [
                         { pos: { x: 1875, y: 125 }, width: 50, height: 10 },
                         { pos: { x: 1875, y: 165 }, width: 50, height: 10 }
@@ -1327,7 +1327,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Za',
                     lcsControlledBy: 'Puławy Azoty',
                     pos: { x: 2115, y: 40 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 2115, y: 240 }
                 },
                 trackLabels: [
                     { text: '8', pos: { x: 2115, y: 80 } },
@@ -1507,7 +1507,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Gołąb',
                     pos: { x: 200, y: 570 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 200, y: 650 },
                     platforms: [
                         { pos: { x: 175, y: 585 }, width: 50, height: 10 },
                         { pos: { x: 175, y: 625 }, width: 50, height: 10 }
@@ -1819,7 +1819,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Puławy Azoty',
                     prefix: 'PA',
                     pos: { x: 750, y: 370 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 750, y: 715 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -2005,7 +2005,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Puławy Chemia',
                     pos: { x: 1150, y: 570 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 1150, y: 650 },
                     platforms: [
                         { pos: { x: 1125, y: 585 }, width: 50, height: 10 },
                         { pos: { x: 1125, y: 625 }, width: 50, height: 10 }
@@ -2017,7 +2017,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Puławy Miasto',
                     pos: { x: 1490, y: 570 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 1490, y: 650 },
                     platforms: [
                         { pos: { x: 1465, y: 605 }, width: 50, height: 10 },
                     ]
@@ -2197,7 +2197,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Puławy',
                     prefix: 'Pu',
                     pos: { x: 1830, y: 510 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 1830, y: 695 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -2388,7 +2388,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Końskowola',
                     pos: { x: 2275, y: 570 },
-                    posFlipped: { x: 1745, y: 150 },
+                    posFlipped: { x: 2275, y: 650 },
                     platforms: [
                         { pos: { x: 2250, y: 585 }, width: 50, height: 10 },
                         { pos: { x: 2250, y: 625 }, width: 50, height: 10 }
@@ -2523,7 +2523,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Kl',
                     lcsControlledBy: 'Puławy',
                     pos: { x: 645, y: 730 },
-                    posFlipped: { x: 2310, y: 125 }
+                    posFlipped: { x: 645, y: 855 }
                 },
                 platforms: [
                     { label: 'Peron II', width: 60, height: 10, pos: { x: 680, y: 775 } },
@@ -2710,7 +2710,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Łopatki',
                     pos: { x: 1280, y: 760 },
-                    posFlipped: { x: 1865, y: 100 },
+                    posFlipped: { x: 1280, y: 840 },
                     platforms: [
                         { pos: { x: 1218, y: 775 }, width: 50, height: 10 },
                         { pos: { x: 1292, y: 815 }, width: 50, height: 10 }
@@ -2894,7 +2894,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Nałęczów',
                     prefix: 'Na',
                     pos: { x: 1900, y: 710 },
-                    posFlipped: { x: 2310, y: 125 }
+                    posFlipped: { x: 1900, y: 900 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -3053,7 +3053,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Czesławice',
                     pos: {x: 90, y: 950},
-                    posFlipped: {x: 1635, y: 100},
+                    posFlipped: {x: 90, y: 1030},
                     platforms: [
                         {pos: {x: 65, y: 965}, width: 50, height: 10},
                         {pos: {x: 65, y: 1005}, width: 50, height: 10}
@@ -3201,7 +3201,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Sa',
                     lcsControlledBy: 'Nałęczów',
                     pos: { x: 495, y: 895 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 495, y: 1055 }
                 },
                 platforms: [
                     { label: 'Peron II', width: 60, height: 10, pos: { x: 450, y: 965 } },
@@ -3471,7 +3471,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Miłocin Lubelski',
                     pos: {x: 800, y: 950},
-                    posFlipped: {x: 1755, y: 110},
+                    posFlipped: {x: 800, y: 1030},
                     platforms: [
                         {pos: {x: 775, y: 965}, width: 50, height: 10},
                         {pos: {x: 775, y: 1005}, width: 50, height: 10}
@@ -3483,7 +3483,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Motycz Leśny',
                     pos: {x: 1505, y: 950},
-                    posFlipped: {x: 1755, y: 110},
+                    posFlipped: {x: 1505, y: 1030},
                     platforms: [
                         {pos: {x: 1480, y: 965}, width: 50, height: 10},
                         {pos: {x: 1480, y: 1005}, width: 50, height: 10}
@@ -3645,7 +3645,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Motycz',
                     prefix: 'Mo',
                     pos: { x: 1955, y: 910 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 1955, y: 1060 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -3817,7 +3817,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Stasin Polny',
                     pos: {x: 2370, y: 950},
-                    posFlipped: {x: 1755, y: 110},
+                    posFlipped: {x: 2370, y: 1030},
                     platforms: [
                         {pos: {x: 2345, y: 965}, width: 50, height: 10},
                         {pos: {x: 2345, y: 1005}, width: 50, height: 10}
@@ -3829,7 +3829,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Lublin Zachodni',
                     pos: {x: 230, y: 1130},
-                    posFlipped: {x: 1755, y: 70},
+                    posFlipped: {x: 230, y: 1210},
                     platforms: [
                         {pos: {x: 205, y: 1165}, width: 50, height: 10},
                     ]
@@ -3974,7 +3974,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'LR',
                     lcsControlledBy: 'Lublin Główny',
                     pos: { x: 410, y: 1115 },
-                    posFlipped: { x: 2320, y: 135 }
+                    posFlipped: { x: 410, y: 1345 }
                 },
                 trackLabels: [
                     { text: '3r', pos: { x: 500, y: 1200 } },
@@ -4551,7 +4551,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Lublin Główny',
                     prefix: 'Lb',
                     pos: { x: 1140, y: 1060 },
-                    posFlipped: { x: 2320, y: 135 }
+                    posFlipped: { x: 1140, y: 1400 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -4720,7 +4720,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'LPn',
                     lcsControlledBy: 'Adampol',
                     pos: { x: 1755, y: 1090 },
-                    posFlipped: { x: 2320, y: 135 }
+                    posFlipped: { x: 1755, y: 1225 }
                 },
                 platforms: [
                     { label: 'Peron II', width: 60, height: 10, pos: { x: 1660, y: 1145 } },
@@ -4882,7 +4882,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Adampol',
                     prefix: 'Al',
                     pos: { x: 2078, y: 1100 },
-                    posFlipped: { x: 2320, y: 135 }
+                    posFlipped: { x: 2078, y: 1230 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -4977,7 +4977,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     //
                     // NON PLAYBLE TRACKS START FROM PLAYABLE TRACKS
                     // SW3/4cd - T4 - T16
-                    'M465,1480 LR165 SWUP40 LR15 SPR10 LR100 SPR10 LR100 DERAILER',
+                    'M465,1480 LR165 SWUP80 LR15 SPR10 LR100 SPR10 LR100 DERAILER',
                     // TOR 1T - T5 - SW28ab/29
                     'M535,1500 SWUP20',
                 ]
@@ -5163,33 +5163,32 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             // Świdnik Port Lotniczy SIGNAL
             {
                 signalName: '4400_Sn_Z',
-                signalPos: { x: '650', y: '1440' },
-                trainPos: { x: '665', y: '1440' },
+                signalPos: { x: '650', y: '1400' },
+                trainPos: { x: '665', y: '1400' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
                 signalName: '4400_Sn_Z',
-                signalPos: { x: '760', y: '1440' },
-                trainPos: { x: '775', y: '1440' },
+                signalPos: { x: '760', y: '1400' },
+                trainPos: { x: '775', y: '1400' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
                 signalName: '4400_Sn_M',
-                signalPos: { x: '880', y: '1440' },
-                trainPos: { x: '865', y: '1440' },
+                signalPos: { x: '880', y: '1400' },
+                trainPos: { x: '865', y: '1400' },
                 invisibleSignal: true,
                 trainPosDistance: [
                     // PERON ~2200m
-                    { distanceToSignal: 2200, x: 635, y: 1480 },
-                    { distanceToSignal: 1800, x: 755, y: 1440 },
-                    { distanceToSignal: 500, x: 865, y: 1440 },
+                    { distanceToSignal: 2200, x: 635, y: 1440 },
+                    { distanceToSignal: 1800, x: 755, y: 1400 },
+                    { distanceToSignal: 500, x: 865, y: 1400 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
-
         ],
         "ANNOTATIONS": [
             {
@@ -5198,7 +5197,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Świdnik',
                     prefix: 'Sn',
                     pos: { x: 345, y: 1400 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 345, y: 1600 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -5221,12 +5220,12 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Świdnik Port Lotniczy',
                     prefix: 'Sn',
                     lcsControlledBy: 'Świdnik',
-                    pos: { x: 800, y: 1385 },
-                    posFlipped: { x: 2200, y: 175 }
+                    pos: { x: 800, y: 1345 },
+                    posFlipped: { x: 800, y: 1445 }
                 },
                 platforms: [
-                    { label: '', width: 60, height: 10, pos: { x: 790, y: 1425 } },
-                    { label: '', width: 60, height: 10, pos: { x: 790, y: 1445 } },
+                    { label: '', width: 60, height: 10, pos: { x: 790, y: 1385 } },
+                    { label: '', width: 60, height: 10, pos: { x: 790, y: 1405 } },
                 ]
             },
         ]
@@ -5247,8 +5246,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Świdnik Miasto',
-                    pos: { x: 605, y: 1425 },
-                    posFlipped: { x: 1755, y: 150 },
+                    pos: { x: 585, y: 1470 },
+                    posFlipped: { x: 605, y: 1550 },
                     platforms: [
                         { pos: { x: 580, y: 1485 }, width: 50, height: 10 },
                         { pos: { x: 580, y: 1505 }, width: 50, height: 10 }
@@ -5260,7 +5259,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Świdnik Wschód',
                     pos: { x: 730, y: 1470 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 730, y: 1550 },
                     platforms: [
                         { pos: { x: 705, y: 1485 }, width: 50, height: 10 },
                         { pos: { x: 705, y: 1525 }, width: 50, height: 10 }
@@ -5415,7 +5414,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Minkowice',
                     prefix: 'Mn',
                     pos: { x: 1055, y: 1425 },
-                    posFlipped: { x: 2180, y: 175 }
+                    posFlipped: { x: 1055, y: 1585 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -5452,7 +5451,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Podzamcze',
                     pos: { x: 1235, y: 1470 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 1235, y: 1550 },
                     platforms: [
                         { pos: { x: 1210, y: 1485 }, width: 50, height: 10 },
                         { pos: { x: 1210, y: 1525 }, width: 50, height: 10 }
@@ -5464,7 +5463,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Dominów',
                     pos: { x: 1490, y: 1470 },
-                    posFlipped: { x: 1755, y: 150 },
+                    posFlipped: { x: 1490, y: 1550 },
                     platforms: [
                         { pos: { x: 1465, y: 1485 }, width: 50, height: 10 },
                         { pos: { x: 1465, y: 1525 }, width: 50, height: 10 }
@@ -5813,7 +5812,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Jaszczów',
                     prefix: 'Jw',
                     pos: { x: 1925, y: 1380 },
-                    posFlipped: { x: 2200, y: 175 }
+                    posFlipped: { x: 1925, y: 1720 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -5879,7 +5878,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Biskupice',
                     pos: { x: 90, y: 1870 },
-                    posFlipped: { x: 1755, y: 290 },
+                    posFlipped: { x: 90, y: 1950 },
                     platforms: [
                         { pos: { x: 65, y: 1885 }, width: 50, height: 10 },
                         { pos: { x: 65, y: 1925 }, width: 50, height: 10 }
@@ -6057,7 +6056,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Trawniki',
                     prefix: 'T',
                     pos: { x: 455, y: 1800 },
-                    posFlipped: { x: 2200, y: 315 }
+                    posFlipped: { x: 455, y: 2000 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -6099,7 +6098,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Wólka Kańska',
                     pos: { x: 805, y: 1870 },
-                    posFlipped: { x: 1755, y: 290 },
+                    posFlipped: { x: 805, y: 1950 },
                     platforms: [
                         { pos: { x: 780, y: 1885 }, width: 50, height: 10 },
                         { pos: { x: 780, y: 1925 }, width: 50, height: 10 }
@@ -6188,7 +6187,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Ke',
                     lcsControlledBy: 'Rejowiec',
                     pos: { x: 1005, y: 1850 },
-                    posFlipped: { x: 2200, y: 315 }
+                    posFlipped: { x: 1005, y: 1970 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 60, height: 10, pos: { x: 905, y: 1905 } },
@@ -6214,7 +6213,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Zalesie Krasieńskie',
                     pos: { x: 1195, y: 1870 },
-                    posFlipped: { x: 1755, y: 290 },
+                    posFlipped: { x: 1195, y: 1950 },
                     platforms: [
                         { pos: { x: 1170, y: 1885 }, width: 50, height: 10 },
                         { pos: { x: 1170, y: 1925 }, width: 50, height: 10 }
@@ -6310,7 +6309,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'RwZ',
                     lcsControlledBy: 'Rejowiec',
                     pos: { x: 1400, y: 1860 },
-                    posFlipped: { x: 2200, y: 315 }
+                    posFlipped: { x: 1350, y: 1975 }
                 },
                 trackLabels: [
                     { text: '101a', pos: { x: 1425, y: 1920 } },
@@ -6388,7 +6387,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'RwP',
                     lcsControlledBy: 'Rejowiec',
                     pos: { x: 1340, y: 1965 },
-                    posFlipped: { x: 2200, y: 315 }
+                    posFlipped: { x: 1340, y: 2055 }
                 },
             },
         ]
@@ -6671,7 +6670,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Rejowiec',
                     prefix: 'Rw',
                     pos: { x: 1875, y: 1740 },
-                    posFlipped: { x: 2200, y: 315 }
+                    posFlipped: { x: 1875, y: 2080 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -6869,7 +6868,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Zawadówka',
                     prefix: 'Z',
                     pos: { x: 330, y: 2195 },
-                    posFlipped: { x: 2200, y: 275 }
+                    posFlipped: { x: 330, y: 2385 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -6909,7 +6908,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Chełm Miasto',
                     pos: { x: 805, y: 2290 },
-                    posFlipped: { x: 1755, y: 250 },
+                    posFlipped: { x: 805, y: 2370 },
                     platforms: [
                         { pos: { x: 780, y: 2305 }, width: 50, height: 10 },
                         { pos: { x: 780, y: 2345 }, width: 50, height: 10 }
@@ -7065,8 +7064,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Uherka',
                     prefix: 'Uh',
                     lcsControlledBy: 'Chełm',
-                    pos: { x: 980, y: 2270 },
-                    posFlipped: { x: 2200, y: 275 }
+                    pos: { x: 900, y: 2190 },
+                    posFlipped: { x: 900, y: 2450 }
                 },
                 trackLabels: [
                     { text: '101', pos: { x: 980, y: 2380 } },
@@ -7420,7 +7419,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     name: 'Chełm',
                     prefix: 'Cm',
                     pos: { x: 1460, y: 2075 },
-                    posFlipped: { x: 2200, y: 275 }
+                    posFlipped: { x: 1460, y: 2505 }
                 },
                 dispatchingPost: {
                     type: 'relay',
