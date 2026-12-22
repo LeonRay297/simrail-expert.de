@@ -250,7 +250,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M510,80 SWDN20 LR15 SWDN20 LR35 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M505,100 SWDN20 LR60 DOT5-5-10',
+                    'M520,120 SWDN10 LR10 BUFF-R',
+                    'M520,140 SWDN10 LR10 BUFF-R',
                     // TOR 1O/S
                     'M490,100 SWUP20 LR15 SPR10 DOT5-5-10',
 
@@ -298,8 +300,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 signalName: 'Ssc_B',
-                signalPos: { x: '570', y: '100' },
-                trainPos: { x: '585', y: '100' },
+                signalPos: { x: '585', y: '100' },
+                trainPos: { x: '600', y: '100' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -322,7 +324,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     'M225,100 LR115 SWDN40 LR115',
-                    'M565,100 LR255',
+                    'M595,100 LR225',
                 ]
             }
         ],
@@ -429,12 +431,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     //~ T4
-                    'M1150,80 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
-                    'M1195,80 LR65',
+                    'M1195,80 BUFF-L LR65',
                     'M1215,80 SWUP20 LR15 SWDN20',
+                    'M1225,80 SWDN10 LR15 BUFF-R',
                     //~ T2
-                    'M1150,120 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
-                    'M1195,120 LR65',
+                    'M1195,120 BUFF-L LR65',
                 ]
             },
             {
@@ -503,9 +504,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 },
                 trackLabels: [
                     { text: '3', pos: { x: 1228, y: 60 } },
-                    { text: '4', pos: { x: 1228, y: 80 } },
+                    // { text: '4', pos: { x: 1228, y: 80 } },
                     { text: '1', pos: { x: 1228, y: 100 } },
-                    { text: '2', pos: { x: 1228, y: 120 } },
+                    // { text: '2', pos: { x: 1228, y: 120 } },
                 ]
             },
         ]
@@ -537,7 +538,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 commands: [
                     //~ T2
                     'M1480,80 LR30',
-                    'M1745,180 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
+                    'M2090,180 LR15 BUFF-R',
                     //~ T4
                     'M1480,120 LR70',
                     // SW28
@@ -548,12 +549,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M1840,140 DOT5-5-10',
+                    'M1830,140 DOT5-5-10',
 
                     // SW2 - Myslowice
-                    'M1960,140 SWUP20 LR15 SPR10 LR120 SWDN60',
+                    'M1950,140 SWUP20 LR15 SPR10 LR130 SWDN40',
                     // T3
-                    'M1480,60 LR120 SPR10 LR195 SWDN100 LR280 UTLU20 LL100 SPL10 LL35',
+                    'M1480,60 LR120 SPR10 LR195 SWDN100 LR270 UTLU20 LL100 SPL10 LL35',
 
                     // SW21
                     'M1580,80 SWUP20'
@@ -563,7 +564,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // T4 - Myslowice
-                    'M1510,80 LR90 SPR10 LR180 SWDN100 LR335',
+                    'M1510,80 LR90 SPR10 LR180 SWDN100 LR295 SWUP20 LR35',
                     // T2
                     'M1480,100 LR120',
                     // SW23
@@ -577,8 +578,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Sk1_A',
-                signalPos: { x: '1945', y: '140' },
-                trainPos: { x: '1930', y: '140' },
+                signalPos: { x: '1935', y: '140' },
+                trainPos: { x: '1920', y: '140' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -601,15 +602,15 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY & EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'Sk1_O',
-                signalPos: { x: '1980', y: '120' },
-                trainPos: { x: '1995', y: '120' },
+                signalPos: { x: '1970', y: '120' },
+                trainPos: { x: '1985', y: '120' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Sk1_H',
-                signalPos: { x: '1980', y: '140' },
-                trainPos: { x: '1995', y: '140' },
+                signalPos: { x: '1970', y: '140' },
+                trainPos: { x: '1985', y: '140' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -653,8 +654,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 signalName: 'Sk1_B',
-                signalPos: { x: '2130', y: '180' },
-                trainPos: { x: '2145', y: '180' },
+                signalPos: { x: '2130', y: '160' },
+                trainPos: { x: '2145', y: '160' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -676,7 +677,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M2370,120 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M2370,120 LR15 BUFF-R',
                 ]
             },
             {
@@ -747,7 +748,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M2180,60 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R'
+                    'M2180,60 LR15 BUFF-R'
                 ]
             },
             {
@@ -812,7 +813,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 commands: [
                     'M2245,80 LR100',
                     'M2135,100 LR210 ',
-                    'M2140,180 LR100 SWUP60 LR100',
+                    'M2140,160 LR100 SWUP40 LR100',
                     // TO SDn
                     'M1610,100 LR140 TEND',
                     'M1610,120 LR140 TEND',
@@ -949,7 +950,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     //^ T3 - SW10/13
-                    'M192,520 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR45 SPR10 LR140 SPR10 LR35 SWUP20',
+                    'M230,520 BUFF-L LR50 SPR10 LR140 SPR10 LR35 SWUP20',
                     //^ SW35/39
                     'M240,500 SWDN20',
                     //^ SW34/36
@@ -957,23 +958,23 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     //^ SW3/13
                     'M455,520 SWDN20',
                     //^ T4 - SW17
-                    'M137,580 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR90 SPR10 LR150 SPR10 LR15 SWUP20',
+                    'M154,580 BUFF-L DOT4-2-3 SSR LR90 SPR10 LR150 SPR10 LR15 SWUP20',
                     //^ T6 LEFT
-                    'M160,620 LR15 SWUP20 LR60',
+                    'M90,600 DOT5-5-10 LR50',
                     //^ T12a
-                    'M505,620 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20',
+                    // 'M525,620 BUFF-L LR15 SWUP20',
                     //^ SW40 - T10 - T11a
-                    'M190,580 SWDN20 LR15 SWDN40 LR215 SPR10 LR55 SWUP40 LR70 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M190,580 SWDN20 LR15 SWDN40 LR215 SPR10 LR55 SWUP40', //LR65 BUFF-R
                     //^ T12
                     'M250,640 SWDN20 LR175 SPR10 LR15 SWUP20',
                     //^ T14
                     'M230,640 SWDN40 LR195 SPR10 LR35 SWUP40',
-                    //^ T16
-                    'M250,680 SWDN20 LR80 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+/*                    //^ T16
+                    'M250,680 SWDN20 LR80 BUFF-R',
                     //^ SW28
-                    'M245,720 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20',
+                    'M285,720 BUFF-L LR10 SWUP20',
                     //^ SW27 - T18
-                    'M320,700 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M320,700 SWDN20 LR10 BUFF-R',*/
 
                 ]
             },
@@ -994,6 +995,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M250,600 SWDN20 LR15 SPR10 LR150 SPR10 LR15 SWUP20',
                     //^ SW1/3
                     'M570,540 SWDN20',
+
 
                 ]
             }
@@ -1238,7 +1240,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     //^ T10
                     'M1035,420 SWDN40 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     //^ T8
-                    'M1055,420 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M1055,420 SWDN20 LR10 DERAILER LR5 SSL  DOT5-2-4',
+                    // T13 LEFT
+                    'M890,320 BUFF-L LR15',
 
                 ]
             },
@@ -1440,7 +1444,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     //~ T1a
                     'M1270,280 DOT5-5-11 LR40',
                     //~ T6
-                    'M1397,320 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR90 SPR10 LR100 SPR10 LR65',
+                    'M1411,320 DOT5-2-3 SSR LR90 SPR10 LR100 SPR10 LR65',
                     //^ T8
                     'M1510,320 SWDN20 LR15 SPR10 LR100 SPR10 LR45',
                     //^ T12
@@ -1448,7 +1452,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     //^ SW
                     'M1510,360 SWDN20',
                     // peron I left SW
-                    'M1450,260 SWUP20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R'
+                    'M1450,260 SWUP10 LR15 BUFF-R',
+                    // T4 RIGHT
+                    'M1745,300 LR15 BUFF-R',
 
                 ]
             },
@@ -1464,7 +1470,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // SW T1 - T4 - SW T1 - SW T2
                     'M1430,260 SWDN20 LR15 SWDN20 LR35 SPR10 LR200 SPR10 LR35 SWUP20 LR15 SWUP20 LR15 SWDN20',
                     // SW T4 -  playable track below T4 - SW T4
-                    'M1470,300 SWDN20 LR15 SWDN40 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR15 SWUP20'
+                    'M1470,300 SWDN20 LR15 SWDN40 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR15 SWUP20',
                 ]
             }
         ],
@@ -1672,22 +1678,23 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     //^ SW21 - T10
-                    'M1550,640 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR67 SWDN20 LR15 SPR10 LR100 SPR10 LR15 SWUP20',
+                    'M1562,640 BUFF-L SPR2 DOT4-2-3 SSR LR70 SWDN20 LR15 SPR10 LR100 SPR10 LR15 SWUP20',
                     //^ SW21 - T12 - SW59cd/59ab
-                    'M1600,640 SWDN40 LR245 SWUP40',
+                    'M1600,640 SWDN40 LR75 SSL SPR2 DOT5-2-14 SPR1 SSR LR52 SWUP40',
                     //^ T16
-                    'M1620,680 SWDN20 LR185 SWUP20',
+                    'M1620,680 SWDN20 LR55 SSL SPR2 DOT5-2-14 SPR1 SSR LR15 SWUP20',
                     //^ T18
-                    'M1640,700 SWDN20 LR185 SWUP40',
+                    'M1640,700 SWDN20 LR35 SSL SPR2 DOT5-2-14 SPR1 SSR LR31 SWUP40',
                     //^ T20
-                    'M1760,740 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20',
+                    'M1775,730 BUFF-L LR35 SWUP10',
+                    'M1785,740 BUFF-L LR10 SWUP10',
                     //^ T22
-                    'M1870,640 LR40 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M1870,640 LR40 DERAILER LR5 SSL DOT4-2-3',
                     //^ T24
                     'M1895,640 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     //^ SW66/67
                     'M1905,520 SWDN20',
-                    'M1890,520 LR30 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R'
+                    'M1850,520 DOT5-2-5 SSR LR25 BUFF-R'
                 ]
             },
             {
@@ -1705,6 +1712,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1580,540 SWDN20 LR15 SWDN40 LR15 SWDN20 LR15 SWDN20 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR15 SWUP20 LR55 SWUP40 LR15 SWUP20',
                     //^ SW62cd/61ab - SW61cd/59ab - SW59cd/59ab
                     'M1820,640 LR55 SWUP20 LR15 SWUP20',
+
+
                 ]
             }
         ],
@@ -2164,9 +2173,10 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // SW6
-                    'M780,560 SWDN20 LR40 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M780,560 SWDN20 LR50 BUFF-R',
                     // SW3/4cd
-                    'M740,600 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20 LR15 SWUP20',
+                    'M773,600 DOT4-2-3 SSR LR7 SWUP20 LR10 SWUP20',
+                    'M785,590 BUFF-L LR10 SWUP10',
                 ]
             },
             {
@@ -2259,11 +2269,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // TOR 1J - TB
                     'M990,560 DOT5-5-9 SPR10 LR50',
                     // SW28
-                    'M1185,520 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10 SWDN40',
+                    'M1225,540 BUFF-L LR15 SWDN20',
                     // SW9/10 SW15/16
                     'M1145,640 SWUP20',
                     'M1200,640 SWUP20',
-                    'M1095,640 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR70 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R'
+                    'M1133,640 BUFF-L LR80 BUFF-R'
                 ]
             },
             {
@@ -2442,26 +2452,26 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // T3 LEFT
                     'M1910,380 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
                     // T3 RIGHT
-                    'M2195,380 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M2195,380 LR15 BUFF-R',
                     // T4
-                    'M2015,400 SWDN20 LR35 SPR10 LR100 SPR10 LR140 SWUP20',
+                    'M2015,400 SWDN20 LR35 SPR10 LR100 SPR10 LR60 SWUP20',
                     // T6
-                    'M2035,420 SWDN20 LR150 SWUP20',
+                    'M2035,420 SWDN20 LR30 DERAILER LR5 SSL SPR1 DOT5-2-10 SPR1 SSR LR15 SWUP20',
                     // T8
                     'M2055,440 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // SW14
-                    'M2135,440 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M2135,440 SWDN20 LR10 DERAILER DOT4-2-4',
                     // T4a
-                    'M2315,420 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M2235,420 LR10 DERAILER DOT4-2-3 SPR2 BUFF-R',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // T1
-                    'M1920,360 LR120 SPR10 LR100 SPR10 LR175 SWDN20 LR40',
+                    'M1920,360 LR120 SPR10 LR100 SPR10 LR140 SWDN20 LR35',
                     // T2
-                    'M1920,400 LR120 SPR10 LR100 SPR10 LR220',
+                    'M1920,400 LR120 SPR10 LR100 SPR10 LR180',
                     // T3 - T2 SW near Peron on left
                     'M1960,360 SWDN20 LR75 SPR10 LR100 SPR10 LR35 SWDN20',
                     // SW on left T2 - T3 - T1
@@ -2471,7 +2481,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // SW near Peron on left
                     'M2175,380 SWUP20',
                     // SW near Peron on right
-                    'M2345,400 LR10 SWUP20',
+                    'M2320,400 SWUP20',
                 ]
             }
         ],
@@ -2507,7 +2517,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '2040', y: '360' },
                 trainPos: { x: '2055', y: '360' },
                 trainPosDistance: [
-                    { distanceToSignal: 750, x: 2250, y: 360 },
+                    { distanceToSignal: 750, x: 2210, y: 360 },
                     { distanceToSignal: 300, x: 2055, y: 360 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2518,7 +2528,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '2040', y: '380' },
                 trainPos: { x: '2055', y: '380' },
                 trainPosDistance: [
-                    { distanceToSignal: 750, x: 2250, y: 400 },
+                    { distanceToSignal: 750, x: 2210, y: 400 },
                     { distanceToSignal: 300, x: 2055, y: 400 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -2571,16 +2581,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             // DISTANCE TO MAIN SIGNAL: ~3500 m
             {
                 signalName: 'DP_A',
-                signalPos: { x: '2380', y: '380' },
-                trainPos: { x: '2395', y: '380' },
+                signalPos: { x: '2340', y: '380' },
+                trainPos: { x: '2355', y: '380' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             // DISTANCE TO MAIN SIGNAL: ~3500 m
             {
                 signalName: 'DP_L',
-                signalPos: { x: '2380', y: '400' },
-                trainPos: { x: '2395', y: '400' },
+                signalPos: { x: '2340', y: '400' },
+                trainPos: { x: '2355', y: '400' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -2595,7 +2605,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     posFlipped: { x: 2130, y: 490 }
                 },
                 platforms: [
-                    { label: 'Peron I', width: 80, height: 30, pos: { x: 2252, y: 365 } },
+                    { label: 'Peron I', width: 80, height: 30, pos: { x: 2215, y: 365 } },
                 ],
                 trackLabels: [
                     { text: '1', pos: { x: 2100, y: 360 } },
@@ -2633,8 +2643,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M2390,380 LR60 DOT5-5-4',
-                    'M2390,400 LR60 DOT5-5-4',
+                    'M2350,380 LR60 DOT5-5-4',
+                    'M2350,400 LR60 DOT5-5-4',
                 ]
             }
         ],
@@ -2642,16 +2652,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'DGHK_M',
                 invisibleSignal: true,
-                signalPos: { x: '2500', y: '380' },
-                trainPos: { x: '2485', y: '380' },
+                signalPos: { x: '2460', y: '380' },
+                trainPos: { x: '2445', y: '380' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'DGHK_L',
                 invisibleSignal: true,
-                signalPos: { x: '2500', y: '400' },
-                trainPos: { x: '2485', y: '400' },
+                signalPos: { x: '2460', y: '400' },
+                trainPos: { x: '2445', y: '400' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -2782,7 +2792,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M895,770 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M895,770 LR15 BUFF-R',
                 ]
             },
             {
@@ -3056,11 +3066,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // T8
-                    'M290,1080 SWDN20 LR15 LR120 LR15 SWUP20',
+                    'M290,1080 SWDN20 LR10 DERAILER LR5 SSL SPR2 DOT5-2-11 SPR2 SSR LR5 DERAILER LR10 SWUP20',
                     // T5
-                    'M290,1000 SWUP20 LR15 LR140 LR15 SWDN20',
+                    'M290,1000 SWUP20 LR10 DERAILER LR5 SSL SPR2 DOT5-2-14 SPR2 SSR LR5 DERAILER LR10 SWDN20',
                     // T101
-                    'M465,1080 LR10 DOT5-5-10',
+                    'M465,1080 LR10 DERAILER LR5 SSL DOT5-2-3',
                 ]
             },
             {
@@ -3275,7 +3285,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // TOR 1S - T5 - TOR 1S
                     'M960,1020 SWUP20 LR15 SWUP20 LR15 SPR10 LR120 SPR10 LR15 SWDN20 LR15 SWDN20',
                     // T3
-                    'M930,1000 LR70 SPR10 LR120 SPR10 LR90',
+                    'M867,1000 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR90 SPR10 LR120 SPR10 LR100 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // TOR 2B - T6
                     'M860,1080 LR120 SPR10 LR100 SPR10 LR20',
                     // T201
@@ -3283,7 +3293,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // T203
                     'M960,900 SWUP20 LR15 SPR10 LR140 SPR10 LR15 SWDN20',
                     // T100 SW106ab/cd
-                    'M1210,980 LR25 SWUP20 LR15 SWUP60 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M1210,980 LR25 SWUP20 LR15 SWUP60 LR15 SSL DOT4-2-3',
+                    // T4 RIGHT
+                    'M1155,1060 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+
+                    'M1235,980 LR15 BUFF-R',
+
                 ]
             },
             {
@@ -3305,6 +3320,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M950,940 LR50 SPR10 LR140 SPR10 LR20',
                     // T7
                     'M980,940 SWDN20 LR15 SPR10 LR140 SPR10 LR15 SWDN20 LR20',
+
                 ]
             }
         ],
@@ -3627,10 +3643,10 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1550,1020 SWUP20 LR35 SPR10 LR100 SPR10 LR15 SWDN20',
                     // BOTTOM TRACKS
                     'M1570,1060 SWDN20 LR210 SWUP20',
-                    'M1520,1080 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR272 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
-                    'M1675,1100 SWUP20 LR15 SWDN20 LR15 SWDN20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
-                    'M1622,1100 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR65 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
-                    'M1820,1080 SWUP20 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M1560,1080 BUFF-L LR280 BUFF-R',
+                    'M1675,1100 SWUP20 LR15 SWDN20 LR15 SWDN20 LR15 BUFF-R',
+                    'M1660,1100 BUFF-L LR75 BUFF-R',
+                    'M1820,1080 SWUP20 LR15 BUFF-R',
                 ]
             },
             {
@@ -3650,7 +3666,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // T4
                     'M1530,1020 SWDN20 LR15 SWDN20 LR35 SPR10 LR160 SPR10 LR35 SWUP20',
                     // CROSS on Right
-                    'M1830,1020 CROSS'
+                    'M1830,1020 CROSS',
+
                 ]
             }
         ],
