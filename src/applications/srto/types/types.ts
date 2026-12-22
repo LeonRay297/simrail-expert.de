@@ -25,3 +25,8 @@ export interface DebugRenderOptions {
     renderHoverTargets: boolean
 }
 
+export interface LastSignal {
+    lastSignal: string,
+    lastSignalSpeed: number
+}
+

@@ -1,7 +1,7 @@
 import { useEffect, useState, useRef } from 'react'
 import { SimRailDataTypes } from '../types/simrail-api'
 import { getAPIEndpoint, getAPIEndpointWithLastModified } from '../utilities/getAPIEndpoints';
-import { UserOptions } from '../types/types';
+import { LastSignal, UserOptions } from '../types/types';
 import { getNextSignalPredictive } from '../data/signalPrediction';
 import { serverListOnAbortOrEmpty, DEV_TRAIN } from '../data/customData';
 
@@ -13,7 +13,7 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
     const [delayData, setDelayData] = useState<SimRailDataTypes.Delays[]>([])
     const [playerCount, setPlayerCount] = useState<SimRailDataTypes.PlayerCount>({});
 
-    const lastSignalMapRef = useRef<Map<string, string>>(new Map())
+    const lastSignalMapRef = useRef<Map<string, LastSignal>>(new Map())
     const steamUserMapRef = useRef<Map<string, SimRailDataTypes.SteamUser>>(new Map());
     const [statusInformation, setStatusInformation] = useState<string>('');
 
@@ -89,7 +89,7 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
                     ControlledByXboxID: train.TrainData.ControlledByXboxID,
                     Velocity: train.TrainData.Velocity,
                     SignalInFront: train.TrainData.SignalInFront?.split('@')[0] ?? null,
-                    SignalInFrontPredictive: train.TrainData.SignalInFront ?? getNextSignalPredictive(lastSignalMapRef.current.get(train.TrainNoLocal)) ?? null,
+                    SignalInFrontPredictive: train.TrainData.SignalInFront ?? getNextSignalPredictive(lastSignalMapRef.current.get(train.TrainNoLocal)?.lastSignal, lastSignalMapRef.current.get(train.TrainNoLocal)?.lastSignalSpeed) ?? null,
                     SignalInFrontSpeed: train.TrainData.SignalInFrontSpeed,
                     DistanceToSignalInFront: train.TrainData.SignalInFront ? train.TrainData.DistanceToSignalInFront : 99999
                 },
@@ -137,7 +137,7 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
                 const signal = train.TrainData.SignalInFront ?? null
 
                 if (signal) {
-                    lastSignalMapRef.current.set(key, signal)
+                    lastSignalMapRef.current.set(key, {lastSignal: signal, lastSignalSpeed: train.TrainData.SignalInFrontSpeed})
                 }
             }
         }

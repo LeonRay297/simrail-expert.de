@@ -4,11 +4,17 @@
  * But SimRail API only provides us with SignalInFront if the Signal is less than 5 km away
  * If the signal is more than 5 km away, the SignalInFront entry is `null`
  * So we have to guess which is the next signal. It can be wrong, but better than nothing
+ *
+ * Through signal speed restrictions,
+ * it can be determined at certain positions whether the train is heading toward the normal track or the left track.
 */
 
 export interface NextSignalGroup {
-	lastSignals: string[]
+	lastSignals?: string[]
+	leftTrackSignals?: string[]
+	normalTrackSignals?: string[]
 	nextSignal: string
+	nextLeftTrackSignal?: string
 }
 
 export const NextSignalGroups: NextSignalGroup[] = [
@@ -45,11 +51,11 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	{ lastSignals: ['Str_B', 'Str_A'], nextSignal: '1830_Ko_A' },
 	//
 	//Starzyny - Sprowa - Kozlow
-	{ lastSignals: ['Str_C', 'Str_D'], nextSignal: 'Sp_D' },
-	{ lastSignals: ['Sp_B', 'Sp_A'], nextSignal: 'Str_B' },
+	{ lastSignals: ['Str_C'], leftTrackSignals: ['Str_D'], nextSignal: 'Sp_D', nextLeftTrackSignal: 'Sp_C' },
+	{ normalTrackSignals: ['Sp_B'], leftTrackSignals: ['Sp_A'], nextSignal: 'Str_B', nextLeftTrackSignal: 'Str_A' },
 
-	{ lastSignals: ['Sp_C', 'Sp_D'], nextSignal: 'Kz_C' },
-	{ lastSignals: ['Kz_F7', 'Kz_F5', 'Kz_F3', 'Kz_F1', 'Kz_G2', 'Kz_G4', 'Kz_G6'], nextSignal: 'Sp_B' },
+	{ normalTrackSignals: ['Sp_D'], leftTrackSignals: ['Sp_C'], nextSignal: 'Kz_C', nextLeftTrackSignal: 'Kz_B' },
+	{ lastSignals: ['Kz_F7', 'Kz_F5', 'Kz_F3', 'Kz_G4', 'Kz_G6'], normalTrackSignals: ['Kz_G2'], leftTrackSignals: ['Kz_F1'], nextSignal: 'Sp_B', nextLeftTrackSignal: 'Sp_A' },
 
 
 
@@ -259,14 +265,26 @@ export const NextSignalGroups: NextSignalGroup[] = [
 
 ]
 
-export const NextPredictiveSignal: Record<string, string> = Object.fromEntries(
-	NextSignalGroups.flatMap(({ lastSignals, nextSignal }) => {
-		return lastSignals.map((lastSignal) => [lastSignal, nextSignal])
+export const NextPredictiveSignal: Record<string, [string, string]> = Object.fromEntries(
+	NextSignalGroups.flatMap(({ lastSignals, leftTrackSignals, normalTrackSignals, nextSignal, nextLeftTrackSignal }) => {
+		const Signals = (lastSignals ?? []).map((lastSignal) => [lastSignal, [nextSignal, null]])
+		// For a train before the left-track signal, if there is no speed restriction, it does not need to pass through the switch and taking the left track is preferred; otherwise, it takes the normal track.
+		const leftSignals = (leftTrackSignals ?? []).map((lastSignal) => [lastSignal, [nextLeftTrackSignal, nextSignal]])
+		// For a train before the normal-track signal, if there is no speed restriction, it does not need to pass through the switch and taking the normal track is preferred; otherwise, it takes the left track.
+		const normalSignals = (normalTrackSignals ?? []).map((lastSignal) => [lastSignal, [nextSignal, nextLeftTrackSignal]])
+		return [...Signals, ...leftSignals, ...normalSignals]
 	})
 )
 
-export function getNextSignalPredictive(lastSignal: string | null | undefined): string | null {
-	if (!lastSignal) return null
+export const speedJudger = (speed: number): boolean => {
+	return  speed !== 0 && speed === 32767
+}
 
-	return NextPredictiveSignal[lastSignal] ?? null
+export function getNextSignalPredictive(lastSignal: string | null | undefined, speed: number | null | undefined): string | null {
+	if (!lastSignal) return null
+	const entry = NextPredictiveSignal[lastSignal]
+	if (!entry) return null
+	// If there is a speed restriction, the train needs to pass through the switch and select the second-priority signal; otherwise, it selects the first-priority signal.
+	if(entry[1] && speed && !speedJudger(speed)) return entry[1]
+	return entry[0]
 }
