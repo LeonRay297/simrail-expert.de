@@ -250,21 +250,25 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M495,80 SWDN20 LR15 SWDN20 LR35 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M510,80 SWDN20 LR15 SWDN20 LR35 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // TOR 1O/S
-                    'M475,80 SWUP20 LR15 SPR10 DOT5-5-10',
+                    'M490,100 SWUP20 LR15 SPR10 DOT5-5-10',
 
-                    'M350,80 DOT5-5-10',
-
-                    //~ TOR 1M - TOR 25
-                    'M455,80 LR75 SWDN20',
+                ]
+            },
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M365,100 DOT5-5-10',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
+                    //~ TOR 1M - TOR 25
+                    'M470,100 LR115',
                     //^ TOR 1S - TOR 25
-                    'M455,100 LR100',
+                    'M470,140 LR75 SWUP20 LR15 SWUP20',
                 ]
             }
         ],
@@ -272,30 +276,30 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Ssc_C',
-                signalPos: { x: '455', y: '80' },
-                trainPos: { x: '440', y: '80' },
+                signalPos: { x: '470', y: '100' },
+                trainPos: { x: '455', y: '100' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ssc_D',
-                signalPos: { x: '455', y: '100' },
-                trainPos: { x: '440', y: '100' },
+                signalPos: { x: '470', y: '140' },
+                trainPos: { x: '455', y: '140' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'Ssc_E',
-                signalPos: { x: '495', y: '60' },
-                trainPos: { x: '510', y: '60' },
+                signalPos: { x: '510', y: '80' },
+                trainPos: { x: '525', y: '80' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ssc_B',
-                signalPos: { x: '555', y: '100' },
-                trainPos: { x: '570', y: '100' },
+                signalPos: { x: '570', y: '100' },
+                trainPos: { x: '585', y: '100' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -306,8 +310,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Staszic',
                     prefix: 'Ssc',
-                    pos: { x: 500, y: 30 },
-                    posFlipped: { x: 555, y: 210 }
+                    pos: { x: 515, y: 30 },
+                    posFlipped: { x: 570, y: 210 }
                 },
             },
         ]
@@ -317,7 +321,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M225,100 LR220',
+                    'M225,100 LR115 SWDN40 LR115',
                     'M565,100 LR255',
                 ]
             }
@@ -330,19 +334,18 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M725,80 DOT5-5-10 SPR10 LR15 SWDN20',
-                    'M725,60 DOT5-5-10 SPR10 LR35 LINE905,100',
-                    'M725,60 DOT5-5-10 SPR10 LR75 ',
-                    'M865,60 LINE905,100',
+                    'M725,80 DOT5-5-10 SPR10 LR20',
+                    'M725,60 DOT5-5-10 SPR10 LR55',
+                    'M865,60 LINE885,80',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     //~ TRACK ABOVE
-                    'M865,100 LINE905,60 LR15',
+                    'M865,80 LINE885,60 LR15',
                     //~ TRACK BELOW
-                    'M830,100 LR90',
+                    'M830,100 LR15 SWUP20 LR50',
                 ]
             }
         ],
@@ -372,24 +375,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'KMB_M',
-                signalPos: { x: '920', y: '60' },
-                trainPos: { x: '935', y: '60' },
+                signalPos: { x: '900', y: '60' },
+                trainPos: { x: '915', y: '60' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
                     { distanceToSignal: 3000, x: 1090, y: 60 },
-                    { distanceToSignal: 500, x: 935, y: 60 },
+                    { distanceToSignal: 500, x: 915, y: 60 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'KMB_L',
-                signalPos: { x: '920', y: '100' },
-                trainPos: { x: '935', y: '100' },
+                signalPos: { x: '900', y: '80' },
+                trainPos: { x: '915', y: '80' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
                     { distanceToSignal: 3000, x: 1090, y: 100 },
-                    { distanceToSignal: 500, x: 935, y: 100 },
+                    { distanceToSignal: 500, x: 915, y: 80 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -412,8 +415,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M930,60 LR255',
-                    'M930,100 LR255',
+                    'M910,60 LR275',
+                    'M910,80 LR135 SWDN20 LR135',
                 ]
             }
         ],
@@ -453,7 +456,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1180', y: '60' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 3000, x: 1025, y: 60 },
+                    { distanceToSignal: 3000, x: 1005, y: 60 },
                     { distanceToSignal: 500, x: 1180, y: 60 },
                 ],
                 signalDirectionOnMap: 'right',
@@ -465,7 +468,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1180', y: '100' },
                 trainPosDistance: [
                     // DISTANCE TO MAIN SIGNAL: ~5100 m
-                    { distanceToSignal: 3000, x: 1025, y: 100 },
+                    { distanceToSignal: 3000, x: 1005, y: 80 },
                     { distanceToSignal: 500, x: 1180, y: 100 },
                 ],
                 signalDirectionOnMap: 'right',
