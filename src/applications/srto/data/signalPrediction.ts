@@ -216,8 +216,33 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	{ lastSignals: ['O1_F', 'O1_E'], nextSignal: 'Bo_B' },
 
 	//
-	// Olkusz <-> Tunel
+	// Olkusz <-> CHRZASTOWICEOLKUSZ
 	{ lastSignals: ['O_B', 'O_C', 'O_D'], nextSignal: 'JO_H' },
+	{ lastSignals: ['JO_G', 'JO_F', 'JO_E'], nextSignal: 'O_A' },
+
+	//
+	// CHRZASTOWICEOLKUSZ <-> ZARZECZE
+	{ lastSignals: ['JO1_B', 'JO1_C', 'JO1_D'], nextSignal: 'Za_D' },
+	{ lastSignals: ['Za_A'], nextSignal: 'JO1_A' },
+	{ lastSignals: ['Za_B'], nextSignal: 'JO1_SzN2' },
+
+	//
+	// ZARZECZE <-> WOLBROM
+	{ lastSignals: ['W_J', 'W_H', 'W_G', 'W_F'], nextSignal: 'Za_A' },
+	{ lastSignals: ['Za_C'], nextSignal: 'W_SzN1' },
+	{ lastSignals: ['Za_D'], nextSignal: 'W_K' },
+
+	//
+	// WOLBROM <-> GAJOWKA
+	{ lastSignals: ['W1_B', 'W1_C', 'W1_D', 'W1_E'], nextSignal: 'GA_D' },
+	{ lastSignals: ['Ga_B'], nextSignal: 'W1_A' },
+	{ lastSignals: ['Ga_A'], nextSignal: 'W1_SzN2' },
+
+	//
+	// CHARSZNICA <-> TUNEL
+	{ lastSignals: ['Tl_J', 'Tl_H', 'Tl_G'], nextSignal: 'Ch_A' },
+	{ lastSignals: ['Ch_B', 'Ch_K', 'Ch_C', 'Ch_D'], nextSignal: 'Tl_N' },
+	{ lastSignals: ['Ch_Y'], nextSignal: 'Tl_M' },
 
 	//~~~~~~~~~~~~~~~~~~~~~~~~~~\\
 	//~ S7 | KM DEBLIN - CHELM ~\\
