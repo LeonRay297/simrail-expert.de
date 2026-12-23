@@ -52,7 +52,7 @@ const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen4': { width: 2560, height: 1800 },
     'screen5': { width: 0, height: 0 },
     'screen6': { width: 2560, height: 1440 },
-    'screen7': { width: 2560, height: 2420 },
+    'screen7': { width: 2560, height: 2540 },
 }
 
 export default function Canvas({
