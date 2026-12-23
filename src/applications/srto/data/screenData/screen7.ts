@@ -78,6 +78,11 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
+                nodePos: { x: 10, y: 1590 },
+                text: 'LK67 - Lublin Tatary LTB'
+            },
+            {
+                annotationType: 'differentScreenMarker',
                 nodePos: { x: 2400, y: 1420 },
                 text: 'LW Bogdanka' //? i dont know ...
             },
@@ -5169,7 +5174,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalType: 'station_standard'
             },
             {
-                signalName: '4400_Sn_Z',
+                signalName: '4400_Sn_L',
                 signalPos: { x: '760', y: '1400' },
                 trainPos: { x: '775', y: '1400' },
                 signalDirectionOnMap: 'left',
