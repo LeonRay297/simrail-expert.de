@@ -223,12 +223,12 @@ export const NextSignalGroups: NextSignalGroup[] = [
 	//
 	// CHRZASTOWICEOLKUSZ <-> ZARZECZE
 	{ lastSignals: ['JO1_B', 'JO1_C', 'JO1_D'], nextSignal: 'Za_D' },
-	{ lastSignals: ['Za_A'], nextSignal: 'JO1_A' },
-	{ lastSignals: ['Za_B'], nextSignal: 'JO1_SzN2' },
+	{ lastSignals: ['Za_B'], nextSignal: 'JO1_A' },
+	{ lastSignals: ['Za_A'], nextSignal: 'JO1_SzN2' },
 
 	//
 	// ZARZECZE <-> WOLBROM
-	{ lastSignals: ['W_J', 'W_H', 'W_G', 'W_F'], nextSignal: 'Za_A' },
+	{ lastSignals: ['W_J', 'W_H', 'W_G', 'W_F'], nextSignal: 'Za_B' },
 	{ lastSignals: ['Za_C'], nextSignal: 'W_SzN1' },
 	{ lastSignals: ['Za_D'], nextSignal: 'W_K' },
 
