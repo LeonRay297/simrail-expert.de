@@ -203,15 +203,14 @@ export function ToolTipSignalImage(hoverTarget: ActiveTrainHoverTarget) {
                             <circle cx={50} cy={155} r={10} strokeWidth={3} stroke="black" fill="transparent" />
                         </g>
                     }
-                    {lampObject.W22 && lampObject.W18 &&
+                    {lampObject.W22 && lampObject.W18 ?
                         <g id='W22ABSSign'>
-                            <polygon points="50,175 70,195 50,215 30,195" fill="black" stroke="white" strokeWidth={2.5} strokeOpacity={0.3} filter="url(#glow)" />
+                            <polygon points="50,175 70,195 50,215 30,195" fill="black" stroke="white" strokeWidth={2.5} strokeOpacity={0.3} />
                             <path d="M 42 188 H 58 M 50 189 V 208" stroke="white" strokeWidth={3} fill="white" />
                         </g>
-                    }
-                    {lampObject.W22 && !lampObject.W18 &&
+                        :
                         <g id='W22ABSSign'>
-                            <polygon points="50,140 70,160 50,180 30,160" fill="black" stroke="white" stroke-width={2.5} stroke-opacity={0.3} filter="url(#glow)"/>
+                            <polygon points="50,140 70,160 50,180 30,160" fill="black" stroke="white" stroke-width={2.5} stroke-opacity={0.3} />
                             <path d="M 42 153 H 58 M 50 154 V 173" stroke="white" strokeWidth={3} fill="white" />
                         </g>
                     }
