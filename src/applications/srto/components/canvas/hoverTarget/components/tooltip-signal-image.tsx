@@ -34,6 +34,7 @@ export function ToolTipSignalImage(hoverTarget: ActiveTrainHoverTarget) {
 
         const isW18 = hoverTarget.signal.signalType.split('_')[1] === 'last'
         if(isW18) lamps.W18 = true
+        if(hoverTarget.signal.withW22) lamps.W22 = true
 
         switch (speed) {
             case 0:
@@ -200,6 +201,18 @@ export function ToolTipSignalImage(hoverTarget: ActiveTrainHoverTarget) {
                             <rect x={35} y={140} width={30} height={30} fill="white" />
                             <circle cx={50} cy={155} r={4} fill="black" />
                             <circle cx={50} cy={155} r={10} strokeWidth={3} stroke="black" fill="transparent" />
+                        </g>
+                    }
+                    {lampObject.W22 && lampObject.W18 &&
+                        <g id='W22ABSSign'>
+                            <polygon points="50,175 70,195 50,215 30,195" fill="black" stroke="white" strokeWidth={2.5} strokeOpacity={0.3} filter="url(#glow)" />
+                            <path d="M 42 188 H 58 M 50 189 V 208" stroke="white" strokeWidth={3} fill="white" />
+                        </g>
+                    }
+                    {lampObject.W22 && !lampObject.W18 &&
+                        <g id='W22ABSSign'>
+                            <polygon points="50,140 70,160 50,180 30,160" fill="black" stroke="white" stroke-width={2.5} stroke-opacity={0.3} filter="url(#glow)"/>
+                            <path d="M 42 153 H 58 M 50 154 V 173" stroke="white" strokeWidth={3} fill="white" />
                         </g>
                     }
                 </svg>
