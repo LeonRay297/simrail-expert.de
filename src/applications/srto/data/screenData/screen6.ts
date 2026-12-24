@@ -4493,7 +4493,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     { distanceToSignal: 500, x: 1255, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
-                signalType: 'station_standard',
+                signalType: 'apo_red-green',
             },
 
             {
@@ -4516,7 +4516,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     { distanceToSignal: 500, x: 1315, y: 1280 },
                 ],
                 signalDirectionOnMap: 'left',
-                signalType: 'station_standard',
+                signalType: 'apo_red-green',
             },
         ],
         "ANNOTATIONS": [
@@ -5665,7 +5665,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalName: 'Sd_K',
                 signalPos: { x: '1895', y: '1560' },
                 trainPos: { x: '1880', y: '1560' },
-                signalType: 'apo_red-green',
+                signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
