@@ -6682,7 +6682,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Rejowiec',
                     prefix: 'Rw',
-                    pos: { x: 1655, y: 1610 },
+                    pos: { x: 1655, y: 1630 },
                     posFlipped: { x: 1655, y: 1950 }
                 },
                 dispatchingPost: {
