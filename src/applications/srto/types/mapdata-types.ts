@@ -28,6 +28,7 @@ export namespace ScreenData {
         trainAnchor?: 'left' | 'right' | 'middle'
         signalType: 'station_standard' | 'station_sz' | 'abs_standard' | 'abs_last' | 'apo_red-green' | 'apo_red-green-white'| 'station_mechanical-2flap'
         invisibleSignal?: boolean
+        withW22?: boolean
         // a lot more to come, mainly additional signs on those signals
     }
     export type Point = { x: number, y: number }

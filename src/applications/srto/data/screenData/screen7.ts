@@ -1953,6 +1953,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1415', y: '600' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1235',
@@ -1960,6 +1961,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1415', y: '620' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1234',
@@ -1981,6 +1983,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1535', y: '600' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_last',
+                withW22: true,
             },
             {
                 signalName: 'L7_1243',
@@ -1988,6 +1991,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1535', y: '620' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_last',
+                withW22: true,
             },
             {
                 signalName: 'L7_1242',
@@ -2350,6 +2354,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '255', y: '790' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_last',
+                withW22: true,
             },
             {
                 signalName: 'L7_1331',
@@ -2357,6 +2362,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '255', y: '810' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_last',
+                withW22: true,
             },
             {
                 signalName: 'L7_1328',
@@ -3365,6 +3371,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1325', y: '980' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1589',
@@ -3372,6 +3379,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1325', y: '1000' },
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1588',
@@ -3709,14 +3717,14 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '2210', y: '980' },
                 trainPos: { x: '2225', y: '980' },
                 signalDirectionOnMap: 'left',
-                signalType: 'abs_standard',
+                signalType: 'abs_last',
             },
             {
                 signalName: 'L7_1665N',
                 signalPos: { x: '2210', y: '1000' },
                 trainPos: { x: '2225', y: '1000' },
                 signalDirectionOnMap: 'left',
-                signalType: 'abs_standard',
+                signalType: 'abs_last',
             },
             {
                 signalName: 'L7_1676N',
@@ -3738,6 +3746,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2345', y: '980' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1673N',
@@ -3745,6 +3754,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '2345', y: '1000' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1688N',
@@ -3767,6 +3777,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1160' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1685N',
@@ -3774,6 +3785,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1180' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1696N',
@@ -3809,6 +3821,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '275', y: '1160' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
             {
                 signalName: 'L7_1705N',
@@ -3816,6 +3829,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '275', y: '1180' },
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
+                withW22: true,
             },
         ],
         "ANNOTATIONS": [
