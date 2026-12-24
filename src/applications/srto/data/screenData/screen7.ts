@@ -93,7 +93,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 550, y: 2158 },
+                nodePos: { x: 550, y: 2165 },
                 text: 'LK63 - Zawadówka Naftobaza'
             },
             {
@@ -2913,6 +2913,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 trackLabels: [
                     { text: '2a', pos: { x: 1680, y: 790 } },
                     { text: '1a', pos: { x: 1680, y: 810 } },
+                    { text: '6', pos: { x: 1905, y: 750 } },
                     { text: '4', pos: { x: 1905, y: 770 } },
                     { text: '2', pos: { x: 1905, y: 790 } },
                     { text: '1', pos: { x: 1905, y: 810 } },
@@ -3091,9 +3092,9 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // SW3 - Wk1 - SW11/12
-                    'M440,960 SWUP20 LR10 DERAILER LR5 SSL DOT4-2-3 SSR LR15 SWDN20',
+                    'M435,960 SWUP20 LR10 DERAILER LR5 SSL DOT4-2-5 SSR LR15 SWDN20',
                     // 13k
-                    'M520,940 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    'M525,940 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // T4 LEFT
                     'M385,960 BUFF-L LR15',
                     // T4 RIGHT
@@ -3213,6 +3214,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     { label: 'Peron I', width: 60, height: 10, pos: { x: 450, y: 1005 } },
                 ],
                 trackLabels: [
+                    { text: '8', pos: { x: 485, y: 940 } },
                     { text: '4', pos: { x: 485, y: 960 } },
                     { text: '2', pos: { x: 485, y: 980 } },
                     { text: '1', pos: { x: 485, y: 1000 } },
@@ -4048,17 +4050,17 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // Wk23 - SW17
-                    'M740,1080 DOT5-2-10 DERAILER LR5 SWDN40',
-                    'M740,1090 DOT5-2-8 SWDN30',
-                    'M740,1100 DOT5-2-6 SWDN20',
-                    'M740,1110 DOT5-2-4 SWDN10',
+                    // 'M740,1080 DOT5-2-10 DERAILER LR5 SWDN40',
+                    // 'M740,1090 DOT5-2-8 SWDN30',
+                    // 'M740,1100 DOT5-2-6 SWDN20',
+                    // 'M740,1110 DOT5-2-4 SWDN10',
                     // Wk18 - SW15ab
-                    'M740,1120 DOT5-2-10 DERAILER LR20 UTLD20',
-                    'M740,1070 DOT5-2-6 SWDN10',
-                    'M740,1060 DOT5-2-12',
-                    'M793,1060 SWDN20',
+                    // 'M740,1120 DOT5-2-10 DERAILER LR20 UTLD20',
+                    // 'M740,1070 DOT5-2-6 SWDN10',
+                    // 'M740,1060 DOT5-2-12',
+                    // 'M793,1060 SWDN20',
                     // T4 LEFT
-                    'M755,1140 LR70',
+                    'M755,1140 BUFF-L LR70',
                     // SW7/9
                     'M780,1140 SWDN20',
                     // SW29 - T10 - SW75
@@ -4066,27 +4068,27 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW22 - Wk31 - T8 - Wk74 - SW88
                     'M855,1140 SWUP20 LR10 DERAILER LR200 DERAILER LR10 SWDN20',
                     // SW41/44cd
-                    'M1000,1260 LR45 DOT5-2-4',
+                    'M1020,1260 BUFF-L LR25 DOT5-2-4',
                     'M1040,1260 SWDN20',
                     // SW46ab/49cd
                     'M1080,1300 SWDN20',
                     // SW56ab - Wk63
                     'M1135,1300 SWDN60 LR10 DERAILER LR5 SSL DOT4-2-3',
                     // Wk55 - SW86cd
-                    'M1070,1320 LR30 DERAILER LR5 SWUP20',
+                    'M1060,1320 DOT5-2-3 SPR2 LR19 DERAILER LR5 SWUP20',
                     // SW91cd
                     'M1115,1090 LD5 SPD2 LD5 SPD2 LD5 SPD2 LD5 SPD2 LD17 LINE1117,1140',
-                    // SW99/104
-                    'M1190,1220 SWDN40',
-                    'M1180,1260 LR40',
+                    // SW99/104 - T59
+                    'M1190,1220 SWDN40 LR10 SSL DOT5-2-31 SSR LR5 SWDN20 LR10',
+                    'M1175,1260 DOT5-2-3',
+
+                    'M1360,1270 DOT5-2-3 SSR LR5 SWUP10',
                     // SW128 - Wk111
                     'M1460,1340 UTRD20 LR10 DERAILER LR5 SSL DOT4-2-3',
-                    // Wk59
-                    'M1180,1280 LR10 DERAILER LR5 SSL DOT4-2-3',
+                    // Wk59 - T99 - Wk130
+                    'M1180,1280 LR10 DERAILER LR5 SSL DOT4-2-29 SSR LR5 DERAILER LR5 SWUP20',
                     // Wk77 - SW78cd
                     'M1010,1240 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20',
-                    // Wk130
-                    'M1410,1280 DOT4-2-3 SSR LR5 DERAILER LR10',
 
                     // T13 LEFT
                     'M810,1240 BUFF-L LR15',
@@ -4592,6 +4594,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     { text: '53', pos: { x: 1330, y: 1200 } },
                     { text: '55', pos: { x: 1330, y: 1220 } },
                     { text: '57', pos: { x: 1330, y: 1240 } },
+                    { text: '59', pos: { x: 1330, y: 1260 } },
+                    { text: '99', pos: { x: 1300, y: 1280 } },
                     { text: '101', pos: { x: 1300, y: 1300 } },
                     { text: '103', pos: { x: 1300, y: 1320 } },
                     { text: '105', pos: { x: 1300, y: 1340 } },
@@ -4975,9 +4979,9 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // Wk2 - T8 - Wk3
                     'M255,1460 SWUP20 LR10 DERAILER LR5 SSL DOT4-2-16 SSR LR5 DERAILER LR10 SWDN20',
                     // T4 LEFT
-                    'M185,1480 DOT4-2-3 SSR LR10',
+                    // 'M185,1480 DOT4-2-3 SSR LR10',
                     // Wk7
-                    'M495,1540 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    // 'M495,1540 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
 
                     //
                     // NON PLAYBLE TRACKS START FROM PLAYABLE TRACKS
@@ -5001,7 +5005,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // TOR 2T - T3 - SW24ab/25
                     'M140,1540 LR150 SPR10 LR135 SPR10 LR15 SWUP20 LR15 SWUP20',
                     // TOR 1T - T5 - SW28ab/29
-                    'M140,1560 LR150 SPR10 LR135 SPR10 LR30 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15', // SWUP20
+                    'M140,1560 LR150 SPR10 LR135 SPR10 LR50 SWUP40 LR15 SWUP20', // LR15 SWUP20
 
                     // SW9/10ab - SW11
                     'M190,1560 SWUP20 LR15 SWUP20',
@@ -5206,7 +5210,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 },
                 dispatchingPost: {
                     type: 'relay',
-                    pos: { x: 490, y: 1550 },
+                    pos: { x: 510, y: 1530 },
                     rotation: 0,
                 },
                 trackLabels: [
@@ -6455,23 +6459,27 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // SW10 - T16 - SW21
-                    'M1480,1750 SWUP100 LR10 SSL DOT4-2-12 SSR LR10',
+                    // 'M1480,1750 SWUP100 LR10 SSL DOT4-2-12 SSR LR10',
                     // T14
-                    'M1590,1670 SWUP20 LR20 SSL DOT4-2-9 SSR LR10 SWDN20',
+                    // 'M1590,1670 SWUP20 LR20 SSL DOT4-2-9 SSR LR10 SWDN20',
                     // T12
-                    'M1575,1690 SWUP20 LR20 DERAILER LR5 SSL DOT4-2-9 SSR LR24 DERAILER LR10 SWDN20',
+                    'M1575,1690 SWUP20 LR15 DERAILER LR5 SSL DOT4-2-12 SSR LR5 DERAILER LR15 SWDN20',
 
                     // SW12 - T7 - SW24
-                    'M1515,1830 SWDN20 LR5 DERAILER LR75 SWDN20',
+                    'M1515,1830 SWDN20 LR5 DERAILER LR5 SSL DOT5-2-9 SSR LR5 SWUP20',
+                    // T7 RIGHT
+                    // 'M1625,1850 LR8 SSL DOT5-2-2 SPR2 BUFF-R',
                     // SW15 - T9
-                    'M1545,1850 SWDN20 LR105 SSL DOT4-2-3',
+                    // 'M1545,1850 SWDN20 LR105 SSL DOT4-2-3',
                     // SW18 - T11 - SW27/26ab
-                    'M1565,1870 SWDN20 LR55 SWUP20 LR10 SWUP40',
+                    // 'M1565,1870 SWDN20 LR55 SWUP20 LR10 SWUP40',
                     // T13
-                    'M1585,1890 SWDN20 LR20 SWUP20',
+                    // 'M1585,1890 SWDN20 LR20 SWUP20',
 
+                    // T4 LEFT
+                    'M1450,1750 BUFF-L SPR2 DOT4-2-3 SSR LR23',
                     // Wk1 - T4
-                    'M1430,1750 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR30',
+                    'M1435,1730 DOT5-2-3 SSR LR5 DERAILER LR5 SWDN20',
                     // T4 - Wk10
                     'M1810,1750 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
                     // T3 - Wk9
@@ -6679,7 +6687,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 },
                 dispatchingPost: {
                     type: 'relay',
-                    pos: { x: 1510, y: 1860 },
+                    pos: { x: 1530, y: 1865 },
                     rotation: 0,
                 },
                 platforms: [
@@ -6687,8 +6695,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     { label: 'Peron I', width: 40, height: 10, pos: { x: 1660, y: 1835 } },
                 ],
                 trackLabels: [
-                    { text: '16', pos: { x: 1540, y: 1650 } },
-                    { text: '14', pos: { x: 1655, y: 1650 } },
+                    // { text: '16', pos: { x: 1540, y: 1650 } },
+                    // { text: '14', pos: { x: 1655, y: 1650 } },
                     { text: '12', pos: { x: 1655, y: 1670 } },
                     { text: '10', pos: { x: 1655, y: 1690 } },
                     { text: '8', pos: { x: 1655, y: 1710 } },
@@ -6698,10 +6706,10 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     { text: '1', pos: { x: 1655, y: 1790 } },
                     { text: '3', pos: { x: 1655, y: 1810 } },
                     { text: '5', pos: { x: 1655, y: 1830 } },
-                    { text: '7', pos: { x: 1600, y: 1850 } },
-                    { text: '9', pos: { x: 1600, y: 1870 } },
-                    { text: '11', pos: { x: 1600, y: 1890 } },
-                    { text: '13', pos: { x: 1600, y: 1910 } },
+                    { text: '7', pos: { x: 1580, y: 1850 } },
+                    // { text: '9', pos: { x: 1600, y: 1870 } },
+                    // { text: '11', pos: { x: 1600, y: 1890 } },
+                    // { text: '13', pos: { x: 1600, y: 1910 } },
                 ]
             },
         ]
@@ -6912,11 +6920,10 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Chełm Miasto',
-                    pos: { x: 805, y: 2170 },
+                    pos: { x: 805, y: 2240 },
                     posFlipped: { x: 805, y: 2250 },
                     platforms: [
-                        { pos: { x: 780, y: 2185 }, width: 50, height: 10 },
-                        { pos: { x: 780, y: 2225 }, width: 50, height: 10 }
+                        { pos: { x: 780, y: 2205 }, width: 50, height: 10 },
                     ]
                 }
             },
@@ -6928,7 +6935,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     'M755,2120 DOT5-5-10',
-                    'M755,2140 DOT5-5-10',
+                    'M755,2180 DOT5-5-10',
                 ]
             },
         ],
@@ -6950,7 +6957,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW400/401
                     'M860,2120 LR35 SWDN80',
                     // T101 - T101b
-                    'M860,2140 LR20 SWDN120 LR35 SPR10 LR100 SPR10 LR75',
+                    'M860,2180 LR20 SWDN80 LR35 SPR10 LR100 SPR10 LR75',
                     // SW801 - T103 - SW802cd
                     'M900,2260 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20',
                 ]
@@ -6962,8 +6969,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     'M860,2200 LR60',
                     // TOR 1Z - TOR 1C
                     'M860,2220 LR60',
-
-
                 ]
             }
         ],
@@ -6978,8 +6983,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 signalName: '3923_Uh_P',
-                signalPos: { x: '860', y: '2140' },
-                trainPos: { x: '845', y: '2140' },
+                signalPos: { x: '860', y: '2180' },
+                trainPos: { x: '845', y: '2180' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
