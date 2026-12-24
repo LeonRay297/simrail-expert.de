@@ -23,6 +23,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     //? DTA Bridge
                     'M740,840 DRD5-5 LR20 DRU5-5',
                     'M740,860 DRU5-5 LR20 DRD5-5',
+                    //? LK65 TUNEL - KOZLOW Bridge
+                    'M266,1485 DRD5-5 LD40 DLD5-5',
+                    'M284,1485 DLD5-5 LD40 DRD5-5',
 
 
                 ]
@@ -30,114 +33,82 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
         ],
         "SIGNALS": [],
         "ANNOTATIONS": [
-            /*{
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 635, y: 210 },
-                text: 'LK171 - Panewnik'
-            },
+            // {
+            //     annotationType: 'differentScreenMarker',
+            //     nodePos: { x: 635, y: 45 },
+            //     text: 'LK171 - Panewnik'
+            // },
             // {
             //     annotationType: 'differentScreenMarker',
             //     nodePos: { x: 585, y: 235 },
             //     text: 'LK653 - Katowice Ochojec'
             // },
+            // {
+            //     annotationType: 'differentScreenMarker',
+            //     nodePos: { x: 565, y: 65 },
+            //     text: 'LK142 - Katowice Ligota'
+            // },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 515, y: 305 },
-                text: 'LK142 - Katowice Ligota'
-            },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 300, y: 245 },
+                nodePos: { x: 300, y: 85 },
                 text: 'LK142 - Tychy'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1450, y: 165 },
-                text: 'LK161 - Chorzów Stary'
+                nodePos: { x: 730, y: 405 },
+                text: 'LK163 - Sosnowiec Maczki'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1615, y: 35 },
-                text: 'LK161 - Chorzów Stary'
+                nodePos: { x: 920, y: 525 },
+                text: 'LK133 - Sosnowiec Maczki'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1920, y: 265 },
-                text: 'LK138 - Katowice Zawodzie'
+                nodePos: { x: 1830, y: 65 },
+                text: 'LK138 - Katowice'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1410, y: 60 },
-                text: 'LK660 - Katowice Zawodzie'
-            },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 1920, y: 185 },
+                nodePos: { x: 10, y: 485 },
                 text: 'LK62 - Sosnowiec Główny'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 2240, y: 40 },
-                text: 'LK138 - Oświęcim'
+                nodePos: { x: 1230, y: 265 },
+                text: 'LK162 - D.G. Huta Katowice'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 330, y: 760 },
-                text: 'LK133 - Jaworzno Szczakowa'
+                nodePos: { x: 2320, y: 365 },
+                text: 'LK133 - D.G. Huta Katowice'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 853, y: 815 },
-                text: 'LK665 - Sławków Euroterminal'
-            },
-            // {
-            //     annotationType: 'differentScreenMarker',
-            //     nodePos: { x: 810, y: 720 },
-            //     text: 'LK180 - Mysłowice Brzezinka'
-            // },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 2240, y: 830 },
-                text: 'LK133 - Dąbrowa Górnicza Ząbkowice'
-            },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 5, y: 930 },
-                text: 'LK154 - Dąbrowa Górnicza Towarowa'
-            },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 1020, y: 940 },
+                nodePos: { x: 1380, y: 715 },
                 text: 'LK154 - Łazy Łc'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 10, y: 1340 },
-                text: 'LK156 - Jaworzno Szczakowa'
+                nodePos: { x: 1960, y: 1325 },
+                text: 'LK8 - Miechów'
             },
             {
                 annotationType: 'differentScreenMarker',
-                nodePos: { x: 1940, y: 1265 },
-                text: 'LK62 - Tunel'
+                nodePos: { x: 760, y: 1465 },
+                text: 'LK64 - Psary'
             },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 1940, y: 1165 },
-                text: 'LK65 - Sędziszów'
-            },
-            {
-                annotationType: 'differentScreenMarker',
-                nodePos: { x: 580, y: 1100 },
-                text: 'LK65 - Sławków Południowy'
-            },*/
             {
                 annotationType: 'trackBreakMarker',
                 breakLetters: [
                     { first: { x: 1750, y: 145 }, second: { x: 20, y: 575 } },       // [A] Stawiska <-> Sosnowiec Dańdówka
-                    { first: { x: 1940, y: 240 }, second: { x: 1435, y: 510 } },       // [B] Dąbrowa Górnicza Strzemieszyce <-> Dabrowa Gornicza Wschodnia
+                    { first: { x: 1905, y: 260 }, second: { x: 1435, y: 510 } },       // [B] Dąbrowa Górnicza Strzemieszyce <-> Dabrowa Gornicza Wschodnia
                     { first: { x: 1385, y: 540 }, second: { x: 1800, y: 340 } },       // [C] Dorota <-> Dąbrowa Górnicza Południowa
                     { first: { x: 2180, y: 520 }, second: { x: 370, y: 800 } },       // [D] Dabrowa Gornicza Wschodnia <-> Kozioł
                     { first: { x: 2180, y: 650 }, second: { x: 20, y: 990 } },       // [E] Dabrowa Gornicza Wschodnia <-> Slawkow
+                    { first: { x: 2520, y: 980 }, second: { x: 20, y: 1210 } },       // [F] Chrząstowice Olkuskie <-> Zarzecze APO
+                    { first: { x: 2540, y: 1135 }, second: { x: 20, y: 1410 } },       // [G] Tunel <-> Kozłów LK65
+                    { first: { x: 2540, y: 1320 }, second: { x: 20, y: 1470 } },       // [H] Tunel <-> Kozłów
                 ]
             }
         ]
@@ -850,8 +821,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M1895,80 DOT5-5-4 LR65 SPR20 LR100',
-                    'M1895,100 DOT5-5-4 LR65 SPR20 LR100',
+                    'M1885,80 DOT5-5-3 SPR5 LR80 SPR20 LR100',
+                    'M1885,100 DOT5-5-3 SPR5 LR80 SPR20 LR100',
                 ]
             },
             {
@@ -911,8 +882,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    { text: '279', pos: { x: 1957.5, y: 80 } },
-                    { text: '272', pos: { x: 1957.5, y: 100 } },
+                    { text: '279', pos: { x: 1950, y: 80 } },
+                    { text: '272', pos: { x: 1950, y: 100 } },
                     { text: '267', pos: { x: 2065, y: 80 } },
                     { text: '282', pos: { x: 2065, y: 100 } },
                 ]
@@ -926,7 +897,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M25,500 DOT5-5-4 LR60',
+                    'M10,500 DOT5-5-3 SPR5 LR80',
                     'M10,530 TSTART LR100',
                     'M10,550 TSTART LR100',
                 ]
@@ -1219,10 +1190,10 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Sosnowiec Porąbka',
-                    pos: { x: 830, y: 270 },
+                    pos: { x: 810, y: 270 },
                     posFlipped: { x: 255, y: 770 },
                     platforms: [
-                        { pos: { x: 800, y: 285 }, width: 50, height: 10 }
+                        { pos: { x: 780, y: 285 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -2622,7 +2593,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M1270,280 DOT5-5-4 LR55',
+                    'M1250,280 DOT5-5-3 SPR5 LR80',
                 ]
             }
         ],
@@ -2643,8 +2614,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M2350,380 LR60 DOT5-5-4',
-                    'M2350,400 LR60 DOT5-5-4',
+                    'M2350,380 LR80 SPR5 DOT5-5-3',
+                    'M2350,400 LR80 SPR5 DOT5-5-3',
                 ]
             }
         ],
@@ -3033,8 +3004,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M1320,730 LR60 DOT5-5-4',
-                    'M1320,750 LR60 DOT5-5-4',
+                    'M1320,730 LR80 SPR5 DOT5-5-3',
+                    'M1320,750 LR80 SPR5 DOT5-5-3',
                 ]
             }
         ],
@@ -3933,8 +3904,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '2390', y: '1020' },
                 trainPos: { x: '2405', y: '1020' },
                 trainPosDistance: [
-                    { distanceToSignal: 4000, x: 105, y: 1300 },
-                    { distanceToSignal: 2000, x: 25, y: 1300 },
+                    { distanceToSignal: 4000, x: 105, y: 1260 },
+                    { distanceToSignal: 2000, x: 25, y: 1260 },
                     { distanceToSignal: 500, x: 2405, y: 1020 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -3945,8 +3916,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 signalPos: { x: '2390', y: '1040' },
                 trainPos: { x: '2405', y: '1040' },
                 trainPosDistance: [
-                    { distanceToSignal: 4000, x: 105, y: 1320 },
-                    { distanceToSignal: 2000, x: 25, y: 1320 },
+                    { distanceToSignal: 4000, x: 105, y: 1280 },
+                    { distanceToSignal: 2000, x: 25, y: 1280 },
                     { distanceToSignal: 500, x: 2405, y: 1040 },
                 ],
                 signalDirectionOnMap: 'left',
@@ -4107,8 +4078,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M2400,1020 LR120 TEND',
                     'M2400,1040 LR120 TEND',
 
-                    'M10,1290 TSTART LR180 SPR10 LR100 SPR10 LR300',
-                    'M10,1310 TSTART LR180 SPR10 LR100 SPR10 LR300',
+                    'M10,1250 TSTART LR180 SPR10 LR100 SPR10 LR300',
+                    'M10,1270 TSTART LR180 SPR10 LR100 SPR10 LR300',
                 ]
             },
             {
@@ -4116,10 +4087,10 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 commands: [
                     'M2400,1000 LR120 TEND',
 
-                    'M10,1270 TSTART LR100 SPR10 LR55 SPR10 LR100 SPR10 LR55 SPR10 LR260',
+                    'M10,1230 TSTART LR100 SPR10 LR55 SPR10 LR100 SPR10 LR55 SPR10 LR260',
 
-                    'M165,1260 SWUP20 LR15 SPR10 LR100 SPR10 LR15 SWDN20',
-                    'M145,1280 SWUP20 LR35 SPR10 LR100 SPR10 LR35 SWDN20',
+                    'M165,1220 SWUP20 LR15 SPR10 LR100 SPR10 LR15 SWDN20',
+                    'M145,1240 SWUP20 LR35 SPR10 LR100 SPR10 LR35 SWDN20',
 
 
                 ]
@@ -4129,31 +4100,31 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [
             {
                 signalName: 'LHS1_N',
-                signalPos: { x: '130', y: '1280' },
-                trainPos: { x: '115', y: '1280' },
+                signalPos: { x: '130', y: '1240' },
+                trainPos: { x: '115', y: '1240' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Za_C',
-                signalPos: { x: '210', y: '1300' },
-                trainPos: { x: '195', y: '1300' },
+                signalPos: { x: '210', y: '1260' },
+                trainPos: { x: '195', y: '1260' },
                 trainPosDistance: [
                     { distanceToSignal: 4000, x: 2495, y: 1020 },
-                    { distanceToSignal: 2000, x: 115, y: 1300 },
-                    { distanceToSignal: 500, x: 195, y: 1300 },
+                    { distanceToSignal: 2000, x: 115, y: 1260 },
+                    { distanceToSignal: 500, x: 195, y: 1260 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'apo_red-green',
             },
             {
                 signalName: 'Za_D',
-                signalPos: { x: '210', y: '1320' },
-                trainPos: { x: '195', y: '1320' },
+                signalPos: { x: '210', y: '1280' },
+                trainPos: { x: '195', y: '1280' },
                 trainPosDistance: [
                     { distanceToSignal: 4000, x: 2495, y: 1040 },
-                    { distanceToSignal: 2000, x: 115, y: 1320 },
-                    { distanceToSignal: 500, x: 195, y: 1320 },
+                    { distanceToSignal: 2000, x: 115, y: 1280 },
+                    { distanceToSignal: 500, x: 195, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'apo_red-green',
@@ -4162,44 +4133,44 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
 
             {
                 signalName: 'LHS1_L',
-                signalPos: { x: '185', y: '1240' },
-                trainPos: { x: '200', y: '1240' },
+                signalPos: { x: '185', y: '1200' },
+                trainPos: { x: '200', y: '1200' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'LHS1_K',
-                signalPos: { x: '185', y: '1260' },
-                trainPos: { x: '200', y: '1260' },
+                signalPos: { x: '185', y: '1220' },
+                trainPos: { x: '200', y: '1220' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'LHS1_J',
-                signalPos: { x: '185', y: '1280' },
-                trainPos: { x: '200', y: '1280' },
+                signalPos: { x: '185', y: '1240' },
+                trainPos: { x: '200', y: '1240' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
 
             {
                 signalName: 'LHS1_D',
-                signalPos: { x: '305', y: '1240' },
-                trainPos: { x: '290', y: '1240' },
+                signalPos: { x: '305', y: '1200' },
+                trainPos: { x: '290', y: '1200' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'LHS1_E',
-                signalPos: { x: '305', y: '1260' },
-                trainPos: { x: '290', y: '1260' },
+                signalPos: { x: '305', y: '1220' },
+                trainPos: { x: '290', y: '1220' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'LHS1_F',
-                signalPos: { x: '305', y: '1280' },
-                trainPos: { x: '290', y: '1280' },
+                signalPos: { x: '305', y: '1240' },
+                trainPos: { x: '290', y: '1240' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
@@ -4207,24 +4178,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
 
             {
                 signalName: 'Za_B',
-                signalPos: { x: '310', y: '1300' },
-                trainPos: { x: '325', y: '1300' },
+                signalPos: { x: '310', y: '1260' },
+                trainPos: { x: '325', y: '1260' },
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 525, y: 1300 },
-                    { distanceToSignal: 2500, x: 425, y: 1300 },
-                    { distanceToSignal: 500, x: 325, y: 1300 },
+                    { distanceToSignal: 5000, x: 525, y: 1260 },
+                    { distanceToSignal: 2500, x: 425, y: 1260 },
+                    { distanceToSignal: 500, x: 325, y: 1260 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'apo_red-green',
             },
             {
                 signalName: 'Za_A',
-                signalPos: { x: '310', y: '1320' },
-                trainPos: { x: '325', y: '1320' },
+                signalPos: { x: '310', y: '1280' },
+                trainPos: { x: '325', y: '1280' },
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 525, y: 1320 },
-                    { distanceToSignal: 2500, x: 425, y: 1320 },
-                    { distanceToSignal: 500, x: 325, y: 1320 },
+                    { distanceToSignal: 5000, x: 525, y: 1280 },
+                    { distanceToSignal: 2500, x: 425, y: 1280 },
+                    { distanceToSignal: 500, x: 325, y: 1280 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'apo_red-green',
@@ -4232,8 +4203,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
 
             {
                 signalName: 'LHS1_A',
-                signalPos: { x: '360', y: '1280' },
-                trainPos: { x: '375', y: '1280' },
+                signalPos: { x: '360', y: '1240' },
+                trainPos: { x: '375', y: '1240' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -4244,26 +4215,26 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Zarzecze APO',
                     prefix: 'Za',
-                    pos: { x: 260, y: 1210 },
-                    posFlipped: { x: 340, y: 1300 }
+                    pos: { x: 260, y: 1170 },
+                    posFlipped: { x: 340, y: 1260 }
                 },
                 trackLabels: [
-                    { text: '5', pos: { x: 245, y: 1240 } },
-                    { text: '3', pos: { x: 245, y: 1260 } },
-                    { text: '1', pos: { x: 245, y: 1280 } },
-                    { text: '1', pos: { x: 260, y: 1300 } },
-                    { text: '2', pos: { x: 260, y: 1320 } },
+                    { text: '5', pos: { x: 245, y: 1200 } },
+                    { text: '3', pos: { x: 245, y: 1220 } },
+                    { text: '1', pos: { x: 245, y: 1240 } },
+                    { text: '1', pos: { x: 260, y: 1260 } },
+                    { text: '2', pos: { x: 260, y: 1280 } },
                 ]
             },
             {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Chrząstowice Olkuskie',
-                    pos: { x: 155, y: 1345 },
-                    posFlipped: { x: 255, y: 830 },
+                    pos: { x: 155, y: 1305 },
+                    posFlipped: { x: 255, y: 790 },
                     platforms: [
-                        { pos: { x: 130, y: 1287 }, width: 50, height: 10 },
-                        { pos: { x: 130, y: 1323 }, width: 50, height: 10 }
+                        { pos: { x: 130, y: 1247 }, width: 50, height: 10 },
+                        { pos: { x: 130, y: 1283 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -4271,11 +4242,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Zarzecze',
-                    pos: { x: 380, y: 1265 },
-                    posFlipped: { x: 255, y: 830 },
+                    pos: { x: 380, y: 1225 },
+                    posFlipped: { x: 255, y: 790 },
                     platforms: [
-                        { pos: { x: 355, y: 1287 }, width: 50, height: 10 },
-                        { pos: { x: 355, y: 1323 }, width: 50, height: 10 }
+                        { pos: { x: 355, y: 1247 }, width: 50, height: 10 },
+                        { pos: { x: 355, y: 1283 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -4286,22 +4257,22 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M630,1280 LR15 SWUP40 LR290 SWDN40 LR20',
+                    'M630,1240 LR15 SWUP40 LR290 SWDN40 LR20',
 
                     // T13
                     // 'M740,1240 SWUP20 LR125 SWDN20',
                     // T11
                     // 'M720,1260 SWUP20 LR170 SWDN40',
                     // T5
-                    'M700,1280 SWUP20 LR35 SPR10 LR100 SPR10 LR15 SWDN20',
+                    'M700,1240 SWUP20 LR35 SPR10 LR100 SPR10 LR15 SWDN20',
                     // T6
-                    'M700,1340 SWDN20 LR15 SPR10 LR50 BUFF-R',
+                    'M700,1300 SWDN20 LR15 SPR10 LR50 BUFF-R',
 
-                    'M670,1280 BUFF-L LR15',
-                    'M650,1340 DOT5-2-5',
+                    'M670,1240 BUFF-L LR15',
+                    'M650,1300 DOT5-2-5',
 
                     // T4 RIGHT
-                    'M875,1340 LR15 BUFF-R',
+                    'M875,1300 LR15 BUFF-R',
                     // T4 RIGHT
                     // 'M870,1360 DOT5-2-3 SWUP20',
 
@@ -4317,19 +4288,19 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // TRACKS
 
                     // T3
-                    'M680,1300 SWUP20 LR55 SPR10 LR100 SPR10 LR55 SWDN20 LR15 SWDN20',
+                    'M680,1260 SWUP20 LR55 SPR10 LR100 SPR10 LR55 SWDN20 LR15 SWDN20',
                     // T1
-                    'M630,1300 LR110 SPR10 LR205',
+                    'M630,1260 LR110 SPR10 LR205',
                     // T2
-                    'M630,1320 LR220 SPR10 LR95',
+                    'M630,1280 LR220 SPR10 LR95',
                     // T4
-                    'M680,1320 SWDN20 LR165 SPR10 LR15 SWUP20',
+                    'M680,1280 SWDN20 LR165 SPR10 LR15 SWUP20',
 
                     // SWITCHES
 
 
                     // CROSS
-                    'M645,1300 CROSS',
+                    'M645,1260 CROSS',
 
 
                 ]
@@ -4339,24 +4310,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'W_SzN1',
-                signalPos: { x: '630', y: '1300' },
-                trainPos: { x: '615', y: '1300' },
+                signalPos: { x: '630', y: '1260' },
+                trainPos: { x: '615', y: '1260' },
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 415, y: 1300 },
-                    { distanceToSignal: 2500, x: 515, y: 1300 },
-                    { distanceToSignal: 500, x: 615, y: 1300 },
+                    { distanceToSignal: 5000, x: 415, y: 1260 },
+                    { distanceToSignal: 2500, x: 515, y: 1260 },
+                    { distanceToSignal: 500, x: 615, y: 1260 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_sz',
             },
             {
                 signalName: 'W_K',
-                signalPos: { x: '630', y: '1320' },
-                trainPos: { x: '615', y: '1320' },
+                signalPos: { x: '630', y: '1280' },
+                trainPos: { x: '615', y: '1280' },
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 415, y: 1320 },
-                    { distanceToSignal: 2500, x: 515, y: 1320 },
-                    { distanceToSignal: 500, x: 615, y: 1320 },
+                    { distanceToSignal: 5000, x: 415, y: 1280 },
+                    { distanceToSignal: 2500, x: 515, y: 1280 },
+                    { distanceToSignal: 500, x: 615, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
@@ -4364,84 +4335,84 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& EXIT SIGNALS LEFT SIDE
             {
                 signalName: 'W_J',
+                signalPos: { x: '740', y: '1220' },
+                trainPos: { x: '755', y: '1220' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: 'W_H',
+                signalPos: { x: '740', y: '1240' },
+                trainPos: { x: '755', y: '1240' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: 'W_G',
                 signalPos: { x: '740', y: '1260' },
                 trainPos: { x: '755', y: '1260' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
-                signalName: 'W_H',
-                signalPos: { x: '740', y: '1280' },
-                trainPos: { x: '755', y: '1280' },
-                signalDirectionOnMap: 'left',
-                signalType: 'station_standard',
-            },
-            {
-                signalName: 'W_G',
-                signalPos: { x: '740', y: '1300' },
-                trainPos: { x: '755', y: '1300' },
-                signalDirectionOnMap: 'left',
-                signalType: 'station_standard',
-            },
-            {
                 signalName: 'W_F',
-                signalPos: { x: '720', y: '1360' },
-                trainPos: { x: '735', y: '1360' },
+                signalPos: { x: '720', y: '1320' },
+                trainPos: { x: '735', y: '1320' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             //& EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'W1_B',
-                signalPos: { x: '860', y: '1260' },
-                trainPos: { x: '845', y: '1260' },
+                signalPos: { x: '860', y: '1220' },
+                trainPos: { x: '845', y: '1220' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'W1_C',
+                signalPos: { x: '860', y: '1240' },
+                trainPos: { x: '845', y: '1240' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: 'W1_D',
                 signalPos: { x: '860', y: '1280' },
                 trainPos: { x: '845', y: '1280' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
-                signalName: 'W1_D',
-                signalPos: { x: '860', y: '1320' },
-                trainPos: { x: '845', y: '1320' },
-                signalDirectionOnMap: 'right',
-                signalType: 'station_standard',
-            },
-            {
                 signalName: 'W1_E',
-                signalPos: { x: '860', y: '1340' },
-                trainPos: { x: '845', y: '1340' },
+                signalPos: { x: '860', y: '1300' },
+                trainPos: { x: '845', y: '1300' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'W1_A',
-                signalPos: { x: '955', y: '1300' },
-                trainPos: { x: '970', y: '1300' },
+                signalPos: { x: '955', y: '1260' },
+                trainPos: { x: '970', y: '1260' },
                 // PERON ~4350 m
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 1165, y: 1300 },
-                    { distanceToSignal: 3000, x: 1065, y: 1300 },
-                    { distanceToSignal: 500, x: 970, y: 1300 },
+                    { distanceToSignal: 5000, x: 1165, y: 1260 },
+                    { distanceToSignal: 3000, x: 1065, y: 1260 },
+                    { distanceToSignal: 500, x: 970, y: 1260 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'W1_SzN2',
-                signalPos: { x: '955', y: '1320' },
-                trainPos: { x: '970', y: '1320' },
+                signalPos: { x: '955', y: '1280' },
+                trainPos: { x: '970', y: '1280' },
                 // PERON ~4350 m
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 1165, y: 1320 },
-                    { distanceToSignal: 3000, x: 1065, y: 1320 },
-                    { distanceToSignal: 500, x: 970, y: 1320 },
+                    { distanceToSignal: 5000, x: 1165, y: 1280 },
+                    { distanceToSignal: 3000, x: 1065, y: 1280 },
+                    { distanceToSignal: 500, x: 970, y: 1280 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_sz',
@@ -4453,23 +4424,23 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Wolbrom',
                     prefix: 'W',
-                    pos: { x: 800, y: 1210 },
-                    posFlipped: { x: 1700, y: 1200 }
+                    pos: { x: 800, y: 1170 },
+                    posFlipped: { x: 1700, y: 1160 }
                 },
                 platforms: [
-                    { label: 'Peron II', width: 60, height: 10, pos: { x: 770, y: 1305 } },
-                    { label: 'Peron I', width: 60, height: 10, pos: { x: 785, y: 1345 } },
-                    { label: 'Peron I', width: 35, height: 10, pos: { x: 735, y: 1365 } },
+                    { label: 'Peron II', width: 60, height: 10, pos: { x: 770, y: 1265 } },
+                    { label: 'Peron I', width: 60, height: 10, pos: { x: 785, y: 1305 } },
+                    { label: 'Peron I', width: 35, height: 10, pos: { x: 735, y: 1325 } },
                 ],
                 trackLabels: [
                     // { text: '13', pos: { x: 800, y: 1220 } },
                     // { text: '11', pos: { x: 800, y: 1240 } },
-                    { text: '5', pos: { x: 800, y: 1260 } },
-                    { text: '3', pos: { x: 800, y: 1280 } },
-                    { text: '1', pos: { x: 800, y: 1300 } },
-                    { text: '2', pos: { x: 800, y: 1320 } },
-                    { text: '4', pos: { x: 800, y: 1340 } },
-                    { text: '6', pos: { x: 755, y: 1360 } },
+                    { text: '5', pos: { x: 800, y: 1220 } },
+                    { text: '3', pos: { x: 800, y: 1240 } },
+                    { text: '1', pos: { x: 800, y: 1260 } },
+                    { text: '2', pos: { x: 800, y: 1280 } },
+                    { text: '4', pos: { x: 800, y: 1300 } },
+                    { text: '6', pos: { x: 755, y: 1320 } },
                 ]
             },
         ]
@@ -4479,15 +4450,15 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M965,1300 LR295 SPR10 LR30 SPR10 LR240',
-                    'M965,1320 LR295 SPR10 LR30 SPR10 LR240',
+                    'M965,1260 LR295 SPR10 LR30 SPR10 LR240',
+                    'M965,1280 LR295 SPR10 LR30 SPR10 LR240',
                 ]
             },
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    // TODO
-                    'M965,1280 LR510 TEND',
+                    // LK65
+                    'M965,1240 LR550 SWUP80 LR1020 TEND',
                 ]
             },
         ],
@@ -4495,26 +4466,26 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [
             {
                 signalName: 'GA_C',
-                signalPos: { x: '1270', y: '1300' },
-                trainPos: { x: '1255', y: '1300' },
+                signalPos: { x: '1270', y: '1260' },
+                trainPos: { x: '1255', y: '1260' },
                 // PERON ~2900 m
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 1060, y: 1300 },
-                    { distanceToSignal: 2900, x: 1155, y: 1300 },
-                    { distanceToSignal: 500, x: 1255, y: 1300 },
+                    { distanceToSignal: 5000, x: 1060, y: 1260 },
+                    { distanceToSignal: 2900, x: 1155, y: 1260 },
+                    { distanceToSignal: 500, x: 1255, y: 1260 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'apo_red-green',
             },
             {
                 signalName: 'GA_D',
-                signalPos: { x: '1270', y: '1320' },
-                trainPos: { x: '1255', y: '1320' },
+                signalPos: { x: '1270', y: '1280' },
+                trainPos: { x: '1255', y: '1280' },
                 // PERON ~2900 m
                 trainPosDistance: [
-                    { distanceToSignal: 5000, x: 1060, y: 1320 },
-                    { distanceToSignal: 2900, x: 1155, y: 1320 },
-                    { distanceToSignal: 500, x: 1255, y: 1320 },
+                    { distanceToSignal: 5000, x: 1060, y: 1280 },
+                    { distanceToSignal: 2900, x: 1155, y: 1280 },
+                    { distanceToSignal: 500, x: 1255, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
@@ -4522,15 +4493,23 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
 
             {
                 signalName: 'Ga_B',
-                signalPos: { x: '1300', y: '1300' },
-                trainPos: { x: '1315', y: '1300' },
+                signalPos: { x: '1300', y: '1260' },
+                trainPos: { x: '1315', y: '1260' },
+                trainPosDistance: [
+                    { distanceToSignal: 4000, x: 1455, y: 1260 },
+                    { distanceToSignal: 500, x: 1315, y: 1260 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'apo_red-green',
             },
             {
                 signalName: 'Ga_A',
-                signalPos: { x: '1300', y: '1320' },
-                trainPos: { x: '1315', y: '1320' },
+                signalPos: { x: '1300', y: '1280' },
+                trainPos: { x: '1315', y: '1280' },
+                trainPosDistance: [
+                    { distanceToSignal: 4000, x: 1455, y: 1280 },
+                    { distanceToSignal: 500, x: 1315, y: 1280 },
+                ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
@@ -4541,26 +4520,26 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Gajówka APO',
                     prefix: 'Ga',
-                    pos: { x: 1285, y: 1240 },
-                    posFlipped: { x: 340, y: 1300 }
+                    pos: { x: 1285, y: 1200 },
+                    posFlipped: { x: 340, y: 1260 }
                 },
                 trackLabels: [
-                    { text: '5', pos: { x: 245, y: 1240 } },
-                    { text: '3', pos: { x: 245, y: 1260 } },
-                    { text: '1', pos: { x: 245, y: 1280 } },
-                    { text: '1', pos: { x: 260, y: 1300 } },
-                    { text: '2', pos: { x: 260, y: 1320 } },
+                    { text: '5', pos: { x: 245, y: 1200 } },
+                    { text: '3', pos: { x: 245, y: 1220 } },
+                    { text: '1', pos: { x: 245, y: 1240 } },
+                    { text: '1', pos: { x: 260, y: 1260 } },
+                    { text: '2', pos: { x: 260, y: 1280 } },
                 ]
             },
             {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Jeżówka',
-                    pos: { x: 1125, y: 1265 },
-                    posFlipped: { x: 255, y: 830 },
+                    pos: { x: 1125, y: 1225 },
+                    posFlipped: { x: 255, y: 790 },
                     platforms: [
-                        { pos: { x: 1100, y: 1287 }, width: 50, height: 10 },
-                        { pos: { x: 1100, y: 1323 }, width: 50, height: 10 }
+                        { pos: { x: 1100, y: 1247 }, width: 50, height: 10 },
+                        { pos: { x: 1100, y: 1283 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -4568,11 +4547,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Gajówka',
-                    pos: { x: 1375, y: 1265 },
-                    posFlipped: { x: 255, y: 830 },
+                    pos: { x: 1375, y: 1225 },
+                    posFlipped: { x: 255, y: 790 },
                     platforms: [
-                        { pos: { x: 1350, y: 1287 }, width: 50, height: 10 },
-                        { pos: { x: 1350, y: 1323 }, width: 50, height: 10 }
+                        { pos: { x: 1350, y: 1247 }, width: 50, height: 10 },
+                        { pos: { x: 1350, y: 1283 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -4586,9 +4565,9 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // T7
                     // 'M1620,1240 BUFF-L LR170 BUFF-R',
                     // T3 LEFT - T5
-                    'M1585,1280 BUFF-L LR30 SWUP20 LR170 SWDN20',
+                    'M1585,1240 BUFF-L LR30 SWUP20 LR170 SWDN20',
                     // T4 RIGHT
-                    'M1810,1340 LR15 BUFF-R',
+                    'M1810,1300 LR15 BUFF-R',
 
                     //SW
                     // 'M1635,1260 SWUP20',
@@ -4603,13 +4582,13 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // T3
-                    'M1575,1320 SWUP20 LR15 SWUP20 LR55 SPR10 LR100 SPR10 LR35 SWDN20 LR15 SWDN20',
+                    'M1575,1280 SWUP20 LR15 SWUP20 LR55 SPR10 LR100 SPR10 LR35 SWDN20 LR15 SWDN20',
                     // T1
-                    'M1560,1300 LR95 SPR10 LR100 SPR10 LR75',
+                    'M1560,1260 LR95 SPR10 LR100 SPR10 LR75',
                     // T2
-                    'M1560,1320 LR205 SPR10 LR85',
+                    'M1560,1280 LR205 SPR10 LR85',
                     // T4
-                    'M1615,1300 SWDN20 LR15 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20',
+                    'M1615,1260 SWDN20 LR15 SWDN20 LR15 SPR10 LR100 SPR10 LR35 SWUP20',
 
                 ]
             }
@@ -4618,22 +4597,22 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Ch1_SzN1',
-                signalPos: { x: '1560', y: '1300' },
-                trainPos: { x: '1545', y: '1300' },
+                signalPos: { x: '1560', y: '1260' },
+                trainPos: { x: '1545', y: '1260' },
                 trainPosDistance: [
-                    { distanceToSignal: 4000, x: 1435, y: 1300 },
-                    { distanceToSignal: 500, x: 1545, y: 1300 },
+                    { distanceToSignal: 4000, x: 1435, y: 1260 },
+                    { distanceToSignal: 500, x: 1545, y: 1260 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_sz',
             },
             {
                 signalName: 'Ch1_H',
-                signalPos: { x: '1560', y: '1320' },
-                trainPos: { x: '1545', y: '1320' },
+                signalPos: { x: '1560', y: '1280' },
+                trainPos: { x: '1545', y: '1280' },
                 trainPosDistance: [
-                    { distanceToSignal: 4000, x: 1435, y: 1320 },
-                    { distanceToSignal: 500, x: 1545, y: 1320 },
+                    { distanceToSignal: 4000, x: 1435, y: 1280 },
+                    { distanceToSignal: 500, x: 1545, y: 1280 },
                 ],
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
@@ -4641,80 +4620,80 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& EXIT SIGNALS LEFT SIDE
             {
                 signalName: 'Ch1_G',
-                signalPos: { x: '1655', y: '1280' },
-                trainPos: { x: '1670', y: '1280' },
+                signalPos: { x: '1655', y: '1240' },
+                trainPos: { x: '1670', y: '1240' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ch1_F',
-                signalPos: { x: '1655', y: '1300' },
-                trainPos: { x: '1670', y: '1300' },
+                signalPos: { x: '1655', y: '1260' },
+                trainPos: { x: '1670', y: '1260' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ch1_E',
-                signalPos: { x: '1655', y: '1340' },
-                trainPos: { x: '1670', y: '1340' },
+                signalPos: { x: '1655', y: '1300' },
+                trainPos: { x: '1670', y: '1300' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             //& EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'Ch_B',
+                signalPos: { x: '1775', y: '1240' },
+                trainPos: { x: '1760', y: '1240' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: 'Ch_K',
+                signalPos: { x: '1775', y: '1260' },
+                trainPos: { x: '1760', y: '1260' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: 'Ch_C',
                 signalPos: { x: '1775', y: '1280' },
                 trainPos: { x: '1760', y: '1280' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
-                signalName: 'Ch_K',
+                signalName: 'Ch_D',
                 signalPos: { x: '1775', y: '1300' },
                 trainPos: { x: '1760', y: '1300' },
-                signalDirectionOnMap: 'right',
-                signalType: 'station_standard',
-            },
-            {
-                signalName: 'Ch_C',
-                signalPos: { x: '1775', y: '1320' },
-                trainPos: { x: '1760', y: '1320' },
-                signalDirectionOnMap: 'right',
-                signalType: 'station_standard',
-            },
-            {
-                signalName: 'Ch_D',
-                signalPos: { x: '1775', y: '1340' },
-                trainPos: { x: '1760', y: '1340' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'Ch_Y',
-                signalPos: { x: '1860', y: '1300' },
-                trainPos: { x: '1845', y: '1300' },
+                signalPos: { x: '1860', y: '1260' },
+                trainPos: { x: '1845', y: '1260' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ch_A',
-                signalPos: { x: '1860', y: '1300' },
-                trainPos: { x: '1875', y: '1300' },
+                signalPos: { x: '1860', y: '1260' },
+                trainPos: { x: '1875', y: '1260' },
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1995, y: 1300 },
-                    { distanceToSignal: 500, x: 1875, y: 1300 },
+                    { distanceToSignal: 3000, x: 1995, y: 1260 },
+                    { distanceToSignal: 500, x: 1875, y: 1260 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
             },
             {
                 signalName: 'Ch_X',
-                signalPos: { x: '1860', y: '1320' },
-                trainPos: { x: '1875', y: '1320' },
+                signalPos: { x: '1860', y: '1280' },
+                trainPos: { x: '1875', y: '1280' },
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1995, y: 1320 },
-                    { distanceToSignal: 500, x: 1875, y: 1320 },
+                    { distanceToSignal: 3000, x: 1995, y: 1280 },
+                    { distanceToSignal: 500, x: 1875, y: 1280 },
                 ],
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard',
@@ -4726,21 +4705,21 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Charsznica',
                     prefix: 'Ch',
-                    pos: { x: 1715, y: 1230 },
-                    posFlipped: { x: 1700, y: 1200 }
+                    pos: { x: 1715, y: 1190 },
+                    posFlipped: { x: 1700, y: 1160 }
                 },
                 platforms: [
-                    { label: 'Peron III', width: 60, height: 10, pos: { x: 1685, y: 1305 } },
-                    { label: 'Peron II', width: 60, height: 10, pos: { x: 1685, y: 1325 } },
-                    { label: 'Peron I', width: 60, height: 10, pos: { x: 1685, y: 1345 } },
+                    { label: 'Peron III', width: 60, height: 10, pos: { x: 1685, y: 1265 } },
+                    { label: 'Peron II', width: 60, height: 10, pos: { x: 1685, y: 1285 } },
+                    { label: 'Peron I', width: 60, height: 10, pos: { x: 1685, y: 1305 } },
                 ],
                 trackLabels: [
-                    // { text: '7', pos: { x: 1715, y: 1240 } },
-                    { text: '5', pos: { x: 1715, y: 1260 } },
-                    { text: '3', pos: { x: 1715, y: 1280 } },
-                    { text: '1', pos: { x: 1715, y: 1300 } },
-                    { text: '2', pos: { x: 1715, y: 1320 } },
-                    { text: '4', pos: { x: 1715, y: 1340 } },
+                    // { text: '7', pos: { x: 1715, y: 1200 } },
+                    { text: '5', pos: { x: 1715, y: 1220 } },
+                    { text: '3', pos: { x: 1715, y: 1240 } },
+                    { text: '1', pos: { x: 1715, y: 1260 } },
+                    { text: '2', pos: { x: 1715, y: 1280 } },
+                    { text: '4', pos: { x: 1715, y: 1300 } },
                 ]
             },
         ]
@@ -4750,8 +4729,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M1870,1300 LR220',
-                    'M1870,1320 LR220',
+                    'M1870,1260 LR220',
+                    'M1870,1280 LR220',
                 ]
             }
         ],
@@ -4764,137 +4743,137 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // BUFFER RIGHT TRACK 4
-                    'M2195,1420 LL15 BUFF-L',
+                    'M2195,1380 LL15 BUFF-L',
                     // BUFFER LEFT TRACK 4
-                    'M2385,1420 LR15 BUFF-R',
+                    'M2385,1380 LR15 BUFF-R',
 
                     // T11
-                    'M2185,1300 LR15 DERAILER LR6 SPR2 SSL LR30 SPR2 BUFF-R',
+                    'M2185,1260 LR15 DERAILER LR6 SPR2 SSL LR30 SPR2 BUFF-R',
                     // BUFF-L SPR2 LR30 SSR SPR2 LR6 DERAILER LR15
 
                     // EOT
-                    'M2120,1320 SWDN20 LR10 SPR2 BUFF-R',
+                    'M2120,1280 SWDN20 LR10 SPR2 BUFF-R',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     //~ TOR 2K - 2a/2b - TOR 2M
-                    'M2100,1380 LR110 SPR10 LR140 SPR10 LR40',
+                    'M2100,1340 LR110 SPR10 LR140 SPR10 LR40',
                     //~ TOR 1K - 1a/1b - TOR 1M
-                    'M2100,1400 LR110 SPR10 LR140 SPR10 LR40',
+                    'M2100,1360 LR110 SPR10 LR140 SPR10 LR40',
 
                     //^ SW1/2 - 4a/4b - SW11/12 - SW14/16 - SW22/23
-                    'M2140,1400 SWUP20 LR20 SWDN20 LR20 SWDN20 LR15 SPR10 LR140 SPR10 LR15 SWUP20',
+                    'M2140,1360 SWUP20 LR20 SWDN20 LR20 SWDN20 LR15 SPR10 LR140 SPR10 LR15 SWUP20',
 
                     //~ SW13/15 - TOR 1C
-                    'M2100,1300 LR85 SWDN80',
+                    'M2100,1260 LR85 SWDN80',
                     //~ SW21 - TOR 2C
-                    'M2100,1320 LR50 SWDN60',
+                    'M2100,1280 LR50 SWDN60',
                     //? SW24/25
-                    'M2130,1300 SWDN20',
+                    'M2130,1260 SWDN20',
                 ]
             },
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M1980,1380 DOT5-5-3 SPR5 LR80' ,
-                    'M1980,1400 DOT5-5-3 SPR5 LR80',
+                    'M1980,1340 DOT5-5-3 SPR5 LR80' ,
+                    'M1980,1360 DOT5-5-3 SPR5 LR80',
                 ]
             },
         ],
         "SIGNALS": [
             {
                 signalName: 'Tl_A',
-                signalPos: { x: '2410', y: '1400' },
-                trainPos: { x: '2425', y: '1400' },
+                signalPos: { x: '2410', y: '1360' },
+                trainPos: { x: '2425', y: '1360' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Tl_B',
-                signalPos: { x: '2410', y: '1380' },
-                trainPos: { x: '2425', y: '1380' },
+                signalPos: { x: '2410', y: '1340' },
+                trainPos: { x: '2425', y: '1340' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
 
             {
                 signalName: 'Tl_E',
-                signalPos: { x: '2370', y: '1420' },
-                trainPos: { x: '2355', y: '1420' },
+                signalPos: { x: '2370', y: '1380' },
+                trainPos: { x: '2355', y: '1380' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Tl_D',
-                signalPos: { x: '2370', y: '1400' },
-                trainPos: { x: '2355', y: '1400' },
+                signalPos: { x: '2370', y: '1360' },
+                trainPos: { x: '2355', y: '1360' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Tl_C',
-                signalPos: { x: '2370', y: '1380' },
-                trainPos: { x: '2355', y: '1380' },
+                signalPos: { x: '2370', y: '1340' },
+                trainPos: { x: '2355', y: '1340' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
 
             {
                 signalName: 'Tl_G',
-                signalPos: { x: '2210', y: '1420' },
-                trainPos: { x: '2225', y: '1420' },
+                signalPos: { x: '2210', y: '1380' },
+                trainPos: { x: '2225', y: '1380' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Tl_H',
-                signalPos: { x: '2210', y: '1400' },
-                trainPos: { x: '2225', y: '1400' },
+                signalPos: { x: '2210', y: '1360' },
+                trainPos: { x: '2225', y: '1360' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Tl_J',
-                signalPos: { x: '2210', y: '1380' },
-                trainPos: { x: '2225', y: '1380' },
+                signalPos: { x: '2210', y: '1340' },
+                trainPos: { x: '2225', y: '1340' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
 
             {
                 signalName: 'Tl_S',
-                signalPos: { x: '2100', y: '1400' },
-                trainPos: { x: '2085', y: '1400' },
+                signalPos: { x: '2100', y: '1360' },
+                trainPos: { x: '2085', y: '1360' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Tl_R',
-                signalPos: { x: '2100', y: '1380' },
-                trainPos: { x: '2085', y: '1380' },
+                signalPos: { x: '2100', y: '1340' },
+                trainPos: { x: '2085', y: '1340' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Tl_N',
-                signalPos: { x: '2100', y: '1320' },
-                trainPos: { x: '2085', y: '1320' },
+                signalPos: { x: '2100', y: '1280' },
+                trainPos: { x: '2085', y: '1280' },
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1965, y: 1320 },
-                    { distanceToSignal: 500, x: 2085, y: 1320 },
+                    { distanceToSignal: 3000, x: 1965, y: 1280 },
+                    { distanceToSignal: 500, x: 2085, y: 1280 },
                 ],
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Tl_M',
-                signalPos: { x: '2100', y: '1300' },
-                trainPos: { x: '2085', y: '1300' },
+                signalPos: { x: '2100', y: '1260' },
+                trainPos: { x: '2085', y: '1260' },
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1965, y: 1300 },
-                    { distanceToSignal: 500, x: 2085, y: 1300 },
+                    { distanceToSignal: 3000, x: 1965, y: 1260 },
+                    { distanceToSignal: 500, x: 2085, y: 1260 },
                 ],
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
@@ -4904,16 +4883,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'L8_2704N',
                 invisibleSignal: true,
-                signalPos: { x: '1980', y: '1400' },
-                trainPos: { x: '1995', y: '1400' },
+                signalPos: { x: '1980', y: '1360' },
+                trainPos: { x: '1995', y: '1360' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L8_2699',
                 invisibleSignal: true,
-                signalPos: { x: '1980', y: '1380' },
-                trainPos: { x: '1995', y: '1380' },
+                signalPos: { x: '1980', y: '1340' },
+                trainPos: { x: '1995', y: '1340' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
@@ -4924,24 +4903,24 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Tunel',
                     prefix: 'Tl',
-                    pos: { x: 2245, y: 1260 },
-                    posFlipped: { x: 2245, y: 1430 }
+                    pos: { x: 2245, y: 1220 },
+                    posFlipped: { x: 2245, y: 1390 }
                 },
                 dispatchingPost: {
                     type: 'computer',
-                    pos: { x: 2240, y: 1340 },
+                    pos: { x: 2240, y: 1300 },
                     rotation: 180,
                 },
                 platforms: [
-                    { label: 'Peron I', width: 80, height: 10, pos: { x: 2278, y: 1385 } },
+                    { label: 'Peron I', width: 80, height: 10, pos: { x: 2278, y: 1345 } },
                 ],
                 trackLabels: [
-                    { text: '4a', pos: { x: 2325, y: 1420 } },
-                    { text: '2a', pos: { x: 2325, y: 1400 } },
-                    { text: '1a', pos: { x: 2325, y: 1380 } },
-                    { text: '4b', pos: { x: 2255, y: 1420 } },
-                    { text: '2b', pos: { x: 2255, y: 1400 } },
-                    { text: '1b', pos: { x: 2255, y: 1380 } },
+                    { text: '4a', pos: { x: 2325, y: 1380 } },
+                    { text: '2a', pos: { x: 2325, y: 1360 } },
+                    { text: '1a', pos: { x: 2325, y: 1340 } },
+                    { text: '4b', pos: { x: 2255, y: 1380 } },
+                    { text: '2b', pos: { x: 2255, y: 1360 } },
+                    { text: '1b', pos: { x: 2255, y: 1340 } },
                 ]
             },
         ]
@@ -4951,23 +4930,23 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M2420,1380 LR100 SPR10 LR10 TEND',
-                    'M2420,1400 LR100 SPR10 LR10 TEND',
+                    'M2420,1340 LR100 SPR10 LR10 TEND',
+                    'M2420,1360 LR100 SPR10 LR10 TEND',
                 ]
             }
         ],
         "SIGNALS": [
             {
                 signalName: 'L62_2663N',
-                signalPos: { x: '2530', y: '1380' },
-                trainPos: { x: '2515', y: '1380' },
+                signalPos: { x: '2530', y: '1340' },
+                trainPos: { x: '2515', y: '1340' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'L62_2666',
-                signalPos: { x: '2530', y: '1400' },
-                trainPos: { x: '2515', y: '1400' },
+                signalPos: { x: '2530', y: '1360' },
+                trainPos: { x: '2515', y: '1360' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -4976,8 +4955,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                         {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    { text: '2663', pos: { x: 2470, y: 1380 } },
-                    { text: '2676', pos: { x: 2470, y: 1400 } },
+                    { text: '2663', pos: { x: 2470, y: 1340 } },
+                    { text: '2676', pos: { x: 2470, y: 1360 } },
                 ]
             },
         ]
@@ -4988,80 +4967,87 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M10,1530 TSTART LR10 SPR10 ABS100-20-3',
-                    'M10,1550 TSTART LR10 SPR10 ABS100-20-3',
+                    'M10,1490 TSTART LR10 SPR10 ABS100-20-2 SPR30 LR100',
+                    'M10,1510 TSTART LR10 SPR10 ABS100-20-2 SPR30 LR100',
                 ]
-            }
+            },
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    // LK65
+                    'M10,1430 TSTART LR252.5 SWDN200 LR437.5 SWUP80 LR30',
+                ]
+            },
         ],
         "SIGNALS": [
             {
                 signalName: 'L62_2663',
-                signalPos: { x: '30', y: '1540' },
-                trainPos: { x: '45', y: '1540' },
+                signalPos: { x: '30', y: '1500' },
+                trainPos: { x: '45', y: '1500' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L62_2666N',
-                signalPos: { x: '30', y: '1560' },
-                trainPos: { x: '45', y: '1560' },
+                signalPos: { x: '30', y: '1520' },
+                trainPos: { x: '45', y: '1520' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L62_2649N',
-                signalPos: { x: '150', y: '1540' },
-                trainPos: { x: '135', y: '1540' },
+                signalPos: { x: '150', y: '1500' },
+                trainPos: { x: '135', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'L62_2656',
-                signalPos: { x: '150', y: '1560' },
-                trainPos: { x: '135', y: '1560' },
+                signalPos: { x: '150', y: '1520' },
+                trainPos: { x: '135', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
             },
 
             {
                 signalName: 'L62_2649',
-                signalPos: { x: '150', y: '1540' },
-                trainPos: { x: '165', y: '1540' },
+                signalPos: { x: '150', y: '1500' },
+                trainPos: { x: '165', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L62_2656N',
-                signalPos: { x: '150', y: '1560' },
-                trainPos: { x: '165', y: '1560' },
+                signalPos: { x: '150', y: '1520' },
+                trainPos: { x: '165', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L62_2639N',
-                signalPos: { x: '270', y: '1540' },
-                trainPos: { x: '255', y: '1540' },
+                signalPos: { x: '270', y: '1500' },
+                trainPos: { x: '255', y: '1500' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'L62_2646',
-                signalPos: { x: '270', y: '1560' },
-                trainPos: { x: '255', y: '1560' },
+                signalPos: { x: '270', y: '1520' },
+                trainPos: { x: '255', y: '1520' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'L62_2639',
-                signalPos: { x: '270', y: '1540' },
-                trainPos: { x: '285', y: '1540' },
+                signalPos: { x: '280', y: '1500' },
+                trainPos: { x: '295', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'L62_2646N',
-                signalPos: { x: '270', y: '1560' },
-                trainPos: { x: '285', y: '1560' },
+                signalPos: { x: '280', y: '1520' },
+                trainPos: { x: '295', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
             },
@@ -5070,12 +5056,12 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                         {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    { text: '2649', pos: { x: 90, y: 1540 } },
-                    { text: '2666', pos: { x: 90, y: 1560 } },
-                    { text: '2639', pos: { x: 210, y: 1540 } },
-                    { text: '2656', pos: { x: 210, y: 1560 } },
-                    { text: '2631', pos: { x: 330, y: 1540 } },
-                    { text: '2646', pos: { x: 330, y: 1560 } },
+                    { text: '2649', pos: { x: 90, y: 1500 } },
+                    { text: '2666', pos: { x: 90, y: 1520 } },
+                    { text: '2639', pos: { x: 210, y: 1500 } },
+                    { text: '2656', pos: { x: 210, y: 1520 } },
+                    { text: '2631', pos: { x: 340, y: 1500 } },
+                    { text: '2646', pos: { x: 340, y: 1520 } },
                 ]
             },
         ]
@@ -5083,43 +5069,56 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
     "1917_Kz_KOZLOW": {
         "TRACKS": [
             {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    // T5 LEFT
+                    'M410,1440 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR12',
+                    // T5 RIGHT
+                    'M655,1440 LR10 DERAILER LR5 SSL DOT4-2-3 SPR2 BUFF-R',
+                    // T3 LEFT
+                    'M410,1480 BUFF-L SPR2 DOT4-2-3 SSR LR12',
+                    // T4 LEFT
+                    'M400,1540 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
+                ]
+            },
+            {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M740,1540 LR80 SPR5 DOT5-5-3',
-                    'M740,1560 LR80 SPR5 DOT5-5-3',
+                    'M750,1500 LR80 SPR5 DOT5-5-3',
+                    'M750,1520 LR80 SPR5 DOT5-5-3',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     //~ TOR 2S - SW11/13 - T4a - SW24/28
-                    'M435,1560 SWDN20 LR10 SWDN20 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR80',
+                    'M445,1520 SWDN20 LR10 SWDN20 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR80',
                     //~ TOR 1Sp - T2a - TOR 2T
-                    'M390,1560 LR70 SWDN20 LR25 SPR10 LR100 SPR10 LR25 SWUP20 LR90',
+                    'M400,1520 LR70 SWDN20 LR25 SPR10 LR100 SPR10 LR25 SWUP20 LR90',
                     //~ TOR 2Sp - T1a - TOR 1T
-                    'M390,1540 LR100 SPR10 LR100 SPR10 LR120',
+                    'M400,1500 LR100 SPR10 LR100 SPR10 LR120',
                     //~ TOR 1S - T3 - SW26/27
-                    'M435,1540 SWUP20 LR50 SPR10 LR100 SPR10 LR120',
+                    'M445,1500 SWUP20 LR50 SPR10 LR100 SPR10 LR120',
 
                     //^ SW13 - T6a - SW24
-                    'M465,1600 SWDN40 LR20 SPR10 LR100 SPR10 LR20 SWUP40',
+                    'M475,1560 SWDN40 LR20 SPR10 LR100 SPR10 LR20 SWUP40',
 
                     //^ SW14/15 - T5 - SW22/23
-                    'M450,1520 SWUP40 LR35 SPR10 LR100 SPR10 LR35 SWDN40',
+                    'M460,1480 SWUP40 LR35 SPR10 LR100 SPR10 LR35 SWDN40',
                     //^ SW15/16 - T7 - SW12/22
-                    'M465,1480 SWUP20 LR20 SPR10 LR100 SPR10 LR20 SWDN20',
+                    'M475,1440 SWUP20 LR20 SPR10 LR100 SPR10 LR20 SWDN20',
 
                     //? SWITCHES
 
                     //? 1/3 - 9/11
-                    'M660,1580 SWUP20 LR40 SWDN20',
+                    'M670,1540 SWUP20 LR40 SWDN20',
                     //? CROSS 5/6/7/8
-                    'M675,1540 CROSS',
+                    'M685,1500 CROSS',
                     //? 2/4 - 10/12
-                    'M660,1520 SWDN20 LR40 SWUP20',
+                    'M670,1480 SWDN20 LR40 SWUP20',
 
                     //? CROSS 30/31/32/33
-                    'M405,1540 CROSS',
+                    'M415,1500 CROSS',
 
                 ]
             },
@@ -5129,65 +5128,65 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Kz_X',
-                signalPos: { x: '390', y: '1560' },
-                trainPos: { x: '375', y: '1560' },
+                signalPos: { x: '400', y: '1520' },
+                trainPos: { x: '385', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_Y',
-                signalPos: { x: '390', y: '1540' },
-                trainPos: { x: '375', y: '1540' },
+                signalPos: { x: '400', y: '1500' },
+                trainPos: { x: '385', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             //& EXIT SIGNALS LEFT SIDE
             {
                 signalName: 'Kz_R6',
-                signalPos: { x: '490', y: '1640' },
-                trainPos: { x: '505', y: '1640' },
+                signalPos: { x: '500', y: '1600' },
+                trainPos: { x: '515', y: '1600' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_R4',
-                signalPos: { x: '490', y: '1600' },
-                trainPos: { x: '505', y: '1600' },
+                signalPos: { x: '500', y: '1560' },
+                trainPos: { x: '515', y: '1560' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_R2',
-                signalPos: { x: '490', y: '1580' },
-                trainPos: { x: '505', y: '1580' },
+                signalPos: { x: '500', y: '1540' },
+                trainPos: { x: '515', y: '1540' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_S1',
-                signalPos: { x: '490', y: '1540' },
-                trainPos: { x: '505', y: '1540' },
+                signalPos: { x: '500', y: '1500' },
+                trainPos: { x: '515', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_S3',
-                signalPos: { x: '490', y: '1520' },
-                trainPos: { x: '505', y: '1520' },
+                signalPos: { x: '500', y: '1480' },
+                trainPos: { x: '515', y: '1480' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_S5',
-                signalPos: { x: '490', y: '1480' },
-                trainPos: { x: '505', y: '1480' },
+                signalPos: { x: '500', y: '1440' },
+                trainPos: { x: '515', y: '1440' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_S7',
-                signalPos: { x: '490', y: '1460' },
-                trainPos: { x: '505', y: '1460' },
+                signalPos: { x: '500', y: '1420' },
+                trainPos: { x: '515', y: '1420' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
@@ -5195,50 +5194,50 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'Kz_G6',
-                signalPos: { x: '610', y: '1640' },
-                trainPos: { x: '595', y: '1640' },
+                signalPos: { x: '620', y: '1600' },
+                trainPos: { x: '605', y: '1600' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_G4',
-                signalPos: { x: '610', y: '1600' },
-                trainPos: { x: '595', y: '1600' },
+                signalPos: { x: '620', y: '1560' },
+                trainPos: { x: '605', y: '1560' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_G2',
-                signalPos: { x: '610', y: '1580' },
-                trainPos: { x: '595', y: '1580' },
+                signalPos: { x: '620', y: '1540' },
+                trainPos: { x: '605', y: '1540' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_F1',
-                signalPos: { x: '610', y: '1540' },
-                trainPos: { x: '595', y: '1540' },
+                signalPos: { x: '620', y: '1500' },
+                trainPos: { x: '605', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_F3',
-                signalPos: { x: '610', y: '1520' },
-                trainPos: { x: '595', y: '1520' },
+                signalPos: { x: '620', y: '1480' },
+                trainPos: { x: '605', y: '1480' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_F5',
-                signalPos: { x: '610', y: '1480' },
-                trainPos: { x: '595', y: '1480' },
+                signalPos: { x: '620', y: '1440' },
+                trainPos: { x: '605', y: '1440' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kz_F7',
-                signalPos: { x: '610', y: '1460' },
-                trainPos: { x: '595', y: '1460' },
+                signalPos: { x: '620', y: '1420' },
+                trainPos: { x: '605', y: '1420' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -5246,38 +5245,38 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS RIGHT SIDE
             {
                 signalName: 'Kz_A',
-                signalPos: { x: '730', y: '1580' },
-                trainPos: { x: '745', y: '1580' },
+                signalPos: { x: '740', y: '1540' },
+                trainPos: { x: '755', y: '1540' },
                 trainPosDistance: [
                     // ~3600 m
-                    { distanceToSignal: 2000, x: 885, y: 1580 },
-                    { distanceToSignal: 500, x: 745, y: 1580 },
+                    { distanceToSignal: 2000, x: 895, y: 1540 },
+                    { distanceToSignal: 500, x: 755, y: 1540 },
                 ],
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kz_B',
-                signalPos: { x: '730', y: '1560' },
-                trainPos: { x: '745', y: '1560' },
+                signalPos: { x: '740', y: '1520' },
+                trainPos: { x: '755', y: '1520' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
                 signalName: 'Kz_C',
-                signalPos: { x: '730', y: '1540' },
-                trainPos: { x: '745', y: '1540' },
+                signalPos: { x: '740', y: '1500' },
+                trainPos: { x: '755', y: '1500' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
                 signalName: 'Kz_D',
-                signalPos: { x: '730', y: '1520' },
-                trainPos: { x: '745', y: '1520' },
+                signalPos: { x: '740', y: '1480' },
+                trainPos: { x: '755', y: '1480' },
                 trainPosDistance: [
                     // ~3600 m
-                    { distanceToSignal: 2000, x: 885, y: 1560 },
-                    { distanceToSignal: 500, x: 745, y: 1520 },
+                    { distanceToSignal: 2000, x: 895, y: 1520 },
+                    { distanceToSignal: 500, x: 755, y: 1480 },
                 ],
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
@@ -5288,16 +5287,16 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'Sp_A',
                 invisibleSignal: true,
-                signalPos: { x: '850', y: '1540' },
-                trainPos: { x: '835', y: '1540' },
+                signalPos: { x: '860', y: '1500' },
+                trainPos: { x: '845', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sp_B',
                 invisibleSignal: true,
-                signalPos: { x: '850', y: '1560' },
-                trainPos: { x: '835', y: '1560' },
+                signalPos: { x: '860', y: '1520' },
+                trainPos: { x: '845', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -5308,27 +5307,27 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Kozłów',
                     prefix: 'Kz',
-                    pos: { x: 550, y: 1430 },
-                    posFlipped: { x: 570, y: 1670 }
+                    pos: { x: 560, y: 1390 },
+                    posFlipped: { x: 580, y: 1630 }
                 },
                 dispatchingPost: {
                     type: 'relay',
-                    pos: { x: 650, y: 1610 },
+                    pos: { x: 660, y: 1570 },
                     rotation: 0,
                 },
                 platforms: [
-                    { label: 'Peron III', width: 82.5, height: 25, pos: { x: 515, y: 1487.5 } },
-                    { label: 'Peron II', width: 82.5, height: 25, pos: { x: 515, y: 1547.5 } },
-                    { label: 'Peron I', width: 82.5, height: 25, pos: { x: 515, y: 1607.5 } },
+                    { label: 'Peron III', width: 82.5, height: 25, pos: { x: 525, y: 1447.5 } },
+                    { label: 'Peron II', width: 82.5, height: 25, pos: { x: 525, y: 1507.5 } },
+                    { label: 'Peron I', width: 82.5, height: 25, pos: { x: 525, y: 1567.5 } },
                 ],
                 trackLabels: [
-                    { text: '7', pos: { x: 550, y: 1460 } },
-                    { text: '5', pos: { x: 550, y: 1480 } },
-                    { text: '3', pos: { x: 550, y: 1520 } },
-                    { text: '1a', pos: { x: 550, y: 1540 } },
-                    { text: '2a', pos: { x: 550, y: 1580 } },
-                    { text: '4a', pos: { x: 550, y: 1600 } },
-                    { text: '6a', pos: { x: 550, y: 1640 } },
+                    { text: '7', pos: { x: 560, y: 1420 } },
+                    { text: '5', pos: { x: 560, y: 1440 } },
+                    { text: '3', pos: { x: 560, y: 1480 } },
+                    { text: '1a', pos: { x: 560, y: 1500 } },
+                    { text: '2a', pos: { x: 560, y: 1540 } },
+                    { text: '4a', pos: { x: 560, y: 1560 } },
+                    { text: '6a', pos: { x: 560, y: 1600 } },
                 ]
             },
         ]
@@ -5338,14 +5337,15 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M760,1590 TSTART LR720',
+                    // LK65
+                    'M750,1560 LR750',
                 ]
             },
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    'M740,1520 LR135 SWDN40 LR100 SPR10 LR40 SPR10 LR220 SPR10 LR50 SPR10 LR150',
-                    'M740,1580 LR240 SPR10 LR40 SPR10 LR220 SPR10 LR50 SPR10 LR150',
+                    'M750,1480 LR135 SWDN40 LR100 SPR10 LR40 SPR10 LR220 SPR10 LR50 SPR10 LR150',
+                    'M750,1540 LR240 SPR10 LR40 SPR10 LR220 SPR10 LR50 SPR10 LR150',
                 ]
             }
         ],
@@ -5353,50 +5353,50 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             // KIMONTOW APO
             {
                 signalName: 'Kl_C',
-                signalPos: { x: '990', y: '1560' },
-                trainPos: { x: '975', y: '1560' },
+                signalPos: { x: '1000', y: '1520' },
+                trainPos: { x: '985', y: '1520' },
                 trainPosDistance: [
                     // ~3600 m
-                    { distanceToSignal: 2000, x: 835, y: 1520 },
-                    { distanceToSignal: 500, x: 975, y: 1560 },
+                    { distanceToSignal: 2000, x: 845, y: 1480 },
+                    { distanceToSignal: 500, x: 985, y: 1520 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kl_D',
-                signalPos: { x: '990', y: '1580' },
-                trainPos: { x: '975', y: '1580' },
+                signalPos: { x: '1000', y: '1540' },
+                trainPos: { x: '985', y: '1540' },
                 trainPosDistance: [
                     // ~3600 m
-                    { distanceToSignal: 2000, x: 835, y: 1580 },
-                    { distanceToSignal: 500, x: 975, y: 1580 },
+                    { distanceToSignal: 2000, x: 845, y: 1540 },
+                    { distanceToSignal: 500, x: 985, y: 1540 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Kl_B',
-                signalPos: { x: '1030', y: '1560' },
-                trainPos: { x: '1045', y: '1560' },
+                signalPos: { x: '1040', y: '1520' },
+                trainPos: { x: '1055', y: '1520' },
                 // ~3800 m PERON ~1800 m
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1165, y: 1560 },
-                    { distanceToSignal: 1500, x: 1145, y: 1560 },
-                    { distanceToSignal: 500, x: 1045, y: 1560 },
+                    { distanceToSignal: 3000, x: 1175, y: 1520 },
+                    { distanceToSignal: 1500, x: 1155, y: 1520 },
+                    { distanceToSignal: 500, x: 1055, y: 1520 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Kl_A',
-                signalPos: { x: '1030', y: '1580' },
-                trainPos: { x: '1045', y: '1580' },
+                signalPos: { x: '1040', y: '1540' },
+                trainPos: { x: '1055', y: '1540' },
                 // ~3800 m PERON ~1800 m
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1165, y: 1580 },
-                    { distanceToSignal: 1500, x: 1145, y: 1580 },
-                    { distanceToSignal: 500, x: 1045, y: 1580 },
+                    { distanceToSignal: 3000, x: 1175, y: 1540 },
+                    { distanceToSignal: 1500, x: 1155, y: 1540 },
+                    { distanceToSignal: 500, x: 1055, y: 1540 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'left',
@@ -5404,41 +5404,41 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             // GNIEWIECIN APO
             {
                 signalName: 'Gn_C',
-                signalPos: { x: '1270', y: '1560' },
-                trainPos: { x: '1255', y: '1560' },
+                signalPos: { x: '1280', y: '1520' },
+                trainPos: { x: '1265', y: '1520' },
                 // ~3800 m PERON ~1700 m
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1135, y: 1560 },
-                    { distanceToSignal: 1500, x: 1205, y: 1560 },
-                    { distanceToSignal: 500, x: 1255, y: 1560 },
+                    { distanceToSignal: 3000, x: 1145, y: 1520 },
+                    { distanceToSignal: 1500, x: 1215, y: 1520 },
+                    { distanceToSignal: 500, x: 1265, y: 1520 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Gn_D',
-                signalPos: { x: '1270', y: '1580' },
-                trainPos: { x: '1255', y: '1580' },
+                signalPos: { x: '1280', y: '1540' },
+                trainPos: { x: '1265', y: '1540' },
                 // ~3800 m PERON ~1700 m
                 trainPosDistance: [
-                    { distanceToSignal: 3000, x: 1135, y: 1580 },
-                    { distanceToSignal: 1500, x: 1205, y: 1580 },
-                    { distanceToSignal: 500, x: 1255, y: 1580 },
+                    { distanceToSignal: 3000, x: 1145, y: 1540 },
+                    { distanceToSignal: 1500, x: 1215, y: 1540 },
+                    { distanceToSignal: 500, x: 1265, y: 1540 },
                 ],
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Gn_B',
-                signalPos: { x: '1320', y: '1560' },
-                trainPos: { x: '1335', y: '1560' },
+                signalPos: { x: '1330', y: '1520' },
+                trainPos: { x: '1345', y: '1520' },
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Gn_A',
-                signalPos: { x: '1320', y: '1580' },
-                trainPos: { x: '1335', y: '1580' },
+                signalPos: { x: '1330', y: '1540' },
+                trainPos: { x: '1345', y: '1540' },
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'left',
             },
@@ -5448,11 +5448,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 annotationType: 'poStop',
                 poPlatforms: {
                     poName: 'Klimontów',
-                    pos: { x: 1175, y: 1530 },
-                    posFlipped: { x: 255, y: 770 },
+                    pos: { x: 1185, y: 1490 },
+                    posFlipped: { x: 255, y: 730 },
                     platforms: [
-                        { pos: { x: 1150, y: 1547 }, width: 50, height: 10 },
-                        { pos: { x: 1150, y: 1583 }, width: 50, height: 10 }
+                        { pos: { x: 1160, y: 1507 }, width: 50, height: 10 },
+                        { pos: { x: 1160, y: 1543 }, width: 50, height: 10 }
                     ]
                 }
             },
@@ -5462,8 +5462,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Klimontów APO',
                     prefix: 'Kl',
                     lcsControlledBy: 'Kozłów',
-                    pos: { x: 1010, y: 1510 },
-                    posFlipped: { x: 570, y: 1670 }
+                    pos: { x: 1020, y: 1470 },
+                    posFlipped: { x: 570, y: 1630 }
                 },
             },
             {
@@ -5472,8 +5472,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Gniewięcin APO',
                     prefix: 'Gn',
                     lcsControlledBy: 'Kozłów',
-                    pos: { x: 1295, y: 1510 },
-                    posFlipped: { x: 570, y: 1670 }
+                    pos: { x: 1305, y: 1470 },
+                    posFlipped: { x: 570, y: 1630 }
                 },
             },
         ]
@@ -5484,69 +5484,69 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
                     // T4 LEFT
-                    'M1515,1600 BUFF-L LR15 DERAILER LR10',
+                    'M1525,1560 BUFF-L LR15 DERAILER LR10',
                     // T4 RIGHT
-                    'M1705,1600 LR15 BUFF-R',
-                    'M1685,1610 BUFF-L LR45 BUFF-R',
-                    'M1695,1600 SWDN10 LR10 SWDN10 LR25 BUFF-R',
-                    'M1725,1620 SWDN10 LR20 BUFF-R',
+                    'M1715,1560 LR15 BUFF-R',
+                    'M1695,1570 BUFF-L LR45 BUFF-R',
+                    'M1705,1560 SWDN10 LR10 SWDN10 LR25 BUFF-R',
+                    'M1735,1580 SWDN10 LR20 BUFF-R',
                     // T206 LEFT
-                    'M1755,1600 LL15 BUFF-L',
+                    'M1765,1560 LL15 BUFF-L',
                     // T3 LEFT
-                    'M1525,1540 LL40 BUFF-L',
+                    'M1535,1500 LL40 BUFF-L',
                     // T3 BUTTOM
-                    'M1678,1550 BUFF-L LR25 SWUP10',
+                    'M1688,1510 BUFF-L LR25 SWUP10',
                     // SW115 - T13
-                    'M1470,1520 DOT5-2-3 LR10 SWDN20 LR10 SWUP20 LR10 SWUP40 LR25 SWUP40 LR30 SSL LR105 SWDN20',
+                    'M1480,1480 DOT5-2-3 LR10 SWDN20 LR10 SWUP20 LR10 SWUP40 LR25 SWUP40 LR30 SSL LR105 SWDN20',
                     // T19
-                    'M1580,1440 SWUP20 LR105 SWDN20',
+                    'M1590,1400 SWUP20 LR105 SWDN20',
                     // T1S
-                    'M1490,1600 SWDN40 LR200 SWDN20 LR350 SWUP40 LR15 DOT5-5-4',
+                    'M1500,1560 SWDN40 LR200 SWDN20 LR350 SWUP40 LR15 DOT5-5-4',
                 ]
             },
             {
                 color: STATION_TRACK_COLOR,
                 commands: [
                     // T11
-                    'M1580,1480 SWUP20 LR10 SPR10 LR120 SWDN20',
+                    'M1590,1440 SWUP20 LR10 SPR10 LR120 SWDN20',
                     // T9 - SW33
-                    'M1565,1500 SWUP20 LR25 SPR10 LR135 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20',
+                    'M1575,1460 SWUP20 LR25 SPR10 LR135 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20',
                     // T7
-                    'M1550,1520 SWUP20 LR20 SPR10 LR100 SPR10 LR50',
+                    'M1560,1480 SWUP20 LR20 SPR10 LR100 SPR10 LR50',
                     // T5
-                    'M1535,1540 SWUP20 LR145 SPR10 LR70',
+                    'M1545,1500 SWUP20 LR145 SPR10 LR70',
                     // T3 - SW36
-                    'M1520,1560 SWUP20 LR50 SPR10 LR100 SPR10 LR20 SWUP20 LR30 SWDN40',
+                    'M1530,1520 SWUP20 LR50 SPR10 LR100 SPR10 LR20 SWUP20 LR30 SWDN40',
                     // T1
-                    'M1490,1560 LR85 SPR10 LR300 SPR10 LR175 SPR10 DOT5-5-3',
+                    'M1500,1520 LR85 SPR10 LR300 SPR10 LR175 SPR10 DOT5-5-3',
                     // T2
-                    'M1490,1580 LR195 SPR10 LR375 SPR10 DOT5-5-3',
+                    'M1500,1540 LR195 SPR10 LR375 SPR10 DOT5-5-3',
                     // T4
-                    'M1505,1560 SWDN20 LR35 SWDN20 LR15 SPR10 LR100 SPR10 LR20 SWUP20',
+                    'M1515,1520 SWDN20 LR35 SWDN20 LR15 SPR10 LR100 SPR10 LR20 SWUP20',
                     // SW47 - T57
-                    'M1800,1540 LR80 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
+                    'M1810,1500 LR80 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
                     // T55
-                    'M1920,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
+                    'M1930,1440 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
                     // T53
-                    'M1900,1480 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
+                    'M1910,1440 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
                     // T51
-                    'M1920,1520 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
+                    'M1930,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
                     // T204
-                    'M1935,1600 SWDN20 LR10 SSL LR50 SSR LR10 SWUP20',
+                    'M1945,1560 SWDN20 LR10 SSL LR50 SSR LR10 SWUP20',
                     // T206
-                    'M1750,1580 SWDN20 LR40 SSL LR70 SPR10 LR10 SWDN20',
+                    'M1760,1540 SWDN20 LR40 SSL LR70 SPR10 LR10 SWDN20',
                     // T208 - T202
-                    'M1765,1600 SWDN20 LR25 SPR10 LR70 SSR LR35 SWUP20 LR25 SSL LR50 SSR LR25 SSL LR15 SPR10 DOT5-5-3',
+                    'M1775,1560 SWDN20 LR25 SPR10 LR70 SSR LR35 SWUP20 LR25 SSL LR50 SSR LR25 SSL LR15 SPR10 DOT5-5-3',
                     // T210
-                    'M1780,1620 SWDN20 LR10 SSL LR70 SSR LR20 SWUP20',
+                    'M1790,1580 SWDN20 LR10 SSL LR70 SSR LR20 SWUP20',
 
                     // SW34 - SW30
-                    'M1835,1540 SWDN20 LR15 SWUP20',
+                    'M1845,1500 SWDN20 LR15 SWUP20',
                     // SW84 - SW71
-                    'M1530,1580 SWUP20 LR10 SWUP20 LR10 SWUP20 LR30 SWUP20 ',
+                    'M1540,1540 SWUP20 LR10 SWUP20 LR10 SWUP20 LR30 SWUP20 ',
 
                     // CROSS T1 - T2
-                    'M1720,1560 CROSS',
+                    'M1730,1520 CROSS',
                 ]
             },
 
@@ -5555,58 +5555,58 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& ENTRY SIGNALS LEFT SIDE
             {
                 signalName: 'Sd3_J1',
-                signalPos: { x: '1490', y: '1560' },
-                trainPos: { x: '1475', y: '1560' },
+                signalPos: { x: '1500', y: '1520' },
+                trainPos: { x: '1485', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_J2',
-                signalPos: { x: '1490', y: '1580' },
-                trainPos: { x: '1475', y: '1580' },
+                signalPos: { x: '1500', y: '1540' },
+                trainPos: { x: '1485', y: '1540' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             //& EXIT SIGNALS LEFT SIDE
             {
                 signalName: 'Sd3_H11',
-                signalPos: { x: '1595', y: '1460' },
-                trainPos: { x: '1610', y: '1460' },
+                signalPos: { x: '1605', y: '1420' },
+                trainPos: { x: '1620', y: '1420' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd3_H9',
-                signalPos: { x: '1595', y: '1480' },
-                trainPos: { x: '1610', y: '1480' },
+                signalPos: { x: '1605', y: '1440' },
+                trainPos: { x: '1620', y: '1440' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd3_H7',
-                signalPos: { x: '1575', y: '1500' },
-                trainPos: { x: '1590', y: '1500' },
+                signalPos: { x: '1585', y: '1460' },
+                trainPos: { x: '1600', y: '1460' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd3_H3',
-                signalPos: { x: '1575', y: '1540' },
-                trainPos: { x: '1590', y: '1540' },
+                signalPos: { x: '1585', y: '1500' },
+                trainPos: { x: '1600', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd3_H1',
-                signalPos: { x: '1575', y: '1560' },
-                trainPos: { x: '1590', y: '1560' },
+                signalPos: { x: '1585', y: '1520' },
+                trainPos: { x: '1600', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd3_H4',
-                signalPos: { x: '1565', y: '1600' },
-                trainPos: { x: '1580', y: '1600' },
+                signalPos: { x: '1575', y: '1560' },
+                trainPos: { x: '1590', y: '1560' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
@@ -5614,36 +5614,36 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& EXIT SIGNALS TO RIGHT
             {
                 signalName: 'Sd_F7',
-                signalPos: { x: '1695', y: '1500' },
-                trainPos: { x: '1680', y: '1500' },
+                signalPos: { x: '1705', y: '1460' },
+                trainPos: { x: '1690', y: '1460' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd_F5',
-                signalPos: { x: '1695', y: '1520' },
-                trainPos: { x: '1680', y: '1520' },
+                signalPos: { x: '1705', y: '1480' },
+                trainPos: { x: '1690', y: '1480' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd_F3',
-                signalPos: { x: '1695', y: '1540' },
-                trainPos: { x: '1680', y: '1540' },
+                signalPos: { x: '1705', y: '1500' },
+                trainPos: { x: '1690', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd_G2',
-                signalPos: { x: '1695', y: '1580' },
-                trainPos: { x: '1680', y: '1580' },
+                signalPos: { x: '1705', y: '1540' },
+                trainPos: { x: '1690', y: '1540' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd_G4',
-                signalPos: { x: '1685', y: '1600' },
-                trainPos: { x: '1670', y: '1600' },
+                signalPos: { x: '1695', y: '1560' },
+                trainPos: { x: '1680', y: '1560' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -5651,72 +5651,72 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             //& SIGNALS CENTER RIGHT SIDE
             {
                 signalName: 'Sd_E',
-                signalPos: { x: '1885', y: '1560' },
-                trainPos: { x: '1900', y: '1560' },
+                signalPos: { x: '1895', y: '1520' },
+                trainPos: { x: '1910', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             {
                 signalName: 'Sd_K',
-                signalPos: { x: '1885', y: '1600' },
-                trainPos: { x: '1870', y: '1600' },
+                signalPos: { x: '1895', y: '1560' },
+                trainPos: { x: '1880', y: '1560' },
                 signalType: 'apo_red-green',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd_L',
-                signalPos: { x: '1795', y: '1620' },
-                trainPos: { x: '1810', y: '1620' },
+                signalPos: { x: '1805', y: '1580' },
+                trainPos: { x: '1820', y: '1580' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'left',
             },
             // EXIT SIGNALS RIGHT SIDE
             {
                 signalName: 'Sd1_C57',
-                signalPos: { x: '2080', y: '1480' },
-                trainPos: { x: '2065', y: '1480' },
+                signalPos: { x: '2090', y: '1440' },
+                trainPos: { x: '2075', y: '1440' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_C55',
-                signalPos: { x: '2080', y: '1500' },
-                trainPos: { x: '2065', y: '1500' },
+                signalPos: { x: '2090', y: '1460' },
+                trainPos: { x: '2075', y: '1460' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_C53',
-                signalPos: { x: '2080', y: '1520' },
-                trainPos: { x: '2065', y: '1520' },
+                signalPos: { x: '2090', y: '1480' },
+                trainPos: { x: '2075', y: '1480' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_C51',
-                signalPos: { x: '2080', y: '1540' },
-                trainPos: { x: '2065', y: '1540' },
+                signalPos: { x: '2090', y: '1500' },
+                trainPos: { x: '2075', y: '1500' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_B1',
-                signalPos: { x: '2080', y: '1560' },
-                trainPos: { x: '2065', y: '1560' },
+                signalPos: { x: '2090', y: '1520' },
+                trainPos: { x: '2075', y: '1520' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_B2',
-                signalPos: { x: '2080', y: '1580' },
-                trainPos: { x: '2065', y: '1580' },
+                signalPos: { x: '2090', y: '1540' },
+                trainPos: { x: '2075', y: '1540' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd1_C200',
-                signalPos: { x: '2080', y: '1600' },
-                trainPos: { x: '2065', y: '1600' },
+                signalPos: { x: '2090', y: '1560' },
+                trainPos: { x: '2075', y: '1560' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -5728,40 +5728,40 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Sędziszów',
                     prefix: 'Sd',
-                    pos: { x: 1840, y: 1430 },
-                    posFlipped: { x: 570, y: 1670 }
+                    pos: { x: 1850, y: 1390 },
+                    posFlipped: { x: 570, y: 1630 }
                 },
                 platforms: [
-                    { label: 'Peron II', width: 80, height: 10, pos: { x: 1590, y: 1565 } },
-                    { label: 'Peron I', width: 70, height: 30, pos: { x: 1600, y: 1605} },
+                    { label: 'Peron II', width: 80, height: 10, pos: { x: 1600, y: 1525 } },
+                    { label: 'Peron I', width: 70, height: 30, pos: { x: 1610, y: 1565} },
                 ],
                 trackLabels: [
-                    { text: '19', pos: { x: 1635, y: 1420 } },
-                    { text: '13', pos: { x: 1635, y: 1440 } },
-                    { text: '11', pos: { x: 1635, y: 1460 } },
-                    { text: '9', pos: { x: 1635, y: 1480 } },
-                    { text: '7', pos: { x: 1635, y: 1500 } },
-                    { text: '5', pos: { x: 1635, y: 1520 } },
-                    { text: '3', pos: { x: 1635, y: 1540 } },
-                    { text: '1', pos: { x: 1635, y: 1560 } },
-                    { text: '2', pos: { x: 1635, y: 1580 } },
-                    { text: '4', pos: { x: 1635, y: 1600 } },
-                    { text: '1s', pos: { x: 1635, y: 1640 } },
+                    { text: '19', pos: { x: 1645, y: 1380 } },
+                    { text: '13', pos: { x: 1645, y: 1400 } },
+                    { text: '11', pos: { x: 1645, y: 1420 } },
+                    { text: '9', pos: { x: 1645, y: 1440 } },
+                    { text: '7', pos: { x: 1645, y: 1460 } },
+                    { text: '5', pos: { x: 1645, y: 1480 } },
+                    { text: '3', pos: { x: 1645, y: 1500 } },
+                    { text: '1', pos: { x: 1645, y: 1520 } },
+                    { text: '2', pos: { x: 1645, y: 1540 } },
+                    { text: '4', pos: { x: 1645, y: 1560 } },
+                    { text: '1s', pos: { x: 1645, y: 1600 } },
 
-                    { text: '57', pos: { x: 2010, y: 1480 } },
-                    { text: '55', pos: { x: 2010, y: 1500 } },
-                    { text: '53', pos: { x: 2010, y: 1520 } },
-                    { text: '51', pos: { x: 2010, y: 1540 } },
-                    { text: '1', pos: { x: 2010, y: 1560 } },
-                    { text: '2', pos: { x: 2010, y: 1580 } },
-                    { text: '1s', pos: { x: 2010, y: 1660 } },
+                    { text: '57', pos: { x: 2020, y: 1440 } },
+                    { text: '55', pos: { x: 2020, y: 1460 } },
+                    { text: '53', pos: { x: 2020, y: 1480 } },
+                    { text: '51', pos: { x: 2020, y: 1500 } },
+                    { text: '1', pos: { x: 2020, y: 1520 } },
+                    { text: '2', pos: { x: 2020, y: 1540 } },
+                    { text: '1s', pos: { x: 2020, y: 1620 } },
 
-                    { text: '206', pos: { x: 1840, y: 1600 } },
-                    { text: '208', pos: { x: 1840, y: 1620 } },
-                    { text: '210', pos: { x: 1840, y: 1640 } },
+                    { text: '206', pos: { x: 1850, y: 1560 } },
+                    { text: '208', pos: { x: 1850, y: 1580 } },
+                    { text: '210', pos: { x: 1850, y: 1600 } },
 
-                    { text: '202', pos: { x: 1985, y: 1600 } },
-                    { text: '204', pos: { x: 1985, y: 1620 } },
+                    { text: '202', pos: { x: 1995, y: 1560 } },
+                    { text: '204', pos: { x: 1995, y: 1580 } },
 
                 ]
             },
