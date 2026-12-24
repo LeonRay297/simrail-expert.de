@@ -7,7 +7,7 @@ export function SignalHoverTarget(hoverTarget: ActiveSignalHoverTarget) {
         const baseType = hoverTarget.signal.signalType.split('_')[0]
         const isStationOnlySz = hoverTarget.signal.signalType === 'station_sz'
         const isW18 = hoverTarget.signal.signalType === 'abs_last'
-        const isW22 = hoverTarget.signal.signalType.includes('W22')
+        const isW22 = hoverTarget.signal.withW22
 
         if (baseType === 'station') {
             return {
