@@ -5947,11 +5947,12 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
         ],
         "SIGNALS": [
             {
-                signalName: 'L62_2646N',
+                signalName: 'L62_2640N',
                 signalPos: { x: '1760', y: '1640' },
                 trainPos: { x: '1745', y: '1640' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2639',
@@ -5959,6 +5960,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1745', y: '1660' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2646',
@@ -5968,7 +5970,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'left',
             },
             {
-                signalName: 'L62_2639N',
+                signalName: 'L62_2645N',
                 signalPos: { x: '1760', y: '1660' },
                 trainPos: { x: '1775', y: '1660' },
                 signalType: 'abs_last',
@@ -5976,11 +5978,12 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
             },
 
             {
-                signalName: 'L62_2656N',
+                signalName: 'L62_2650N',
                 signalPos: { x: '1880', y: '1640' },
                 trainPos: { x: '1865', y: '1640' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2649',
@@ -5988,6 +5991,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1865', y: '1660' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2656',
@@ -5997,7 +6001,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'left',
             },
             {
-                signalName: 'L62_2649N',
+                signalName: 'L62_2655N',
                 signalPos: { x: '1880', y: '1660' },
                 trainPos: { x: '1895', y: '1660' },
                 signalType: 'abs_standard',
@@ -6005,11 +6009,12 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
             },
 
             {
-                signalName: 'L62_2666N',
+                signalName: 'L62_2664N',
                 signalPos: { x: '2000', y: '1640' },
                 trainPos: { x: '1985', y: '1640' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2663',
@@ -6017,6 +6022,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1985', y: '1660' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
+                withW22: true,
             },
             {
                 signalName: 'L62_2666',
@@ -6026,7 +6032,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'left',
             },
             {
-                signalName: 'L62_2663N',
+                signalName: 'L62_2665N',
                 signalPos: { x: '2000', y: '1660' },
                 trainPos: { x: '2015', y: '1660' },
                 signalType: 'abs_standard',
