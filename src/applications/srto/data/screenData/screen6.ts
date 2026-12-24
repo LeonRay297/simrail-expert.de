@@ -90,6 +90,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
             {
                 annotationType: 'differentScreenMarker',
+                nodePos: { x: 620, y: 1105 },
+                text: 'LK156 - Borowa Górka'
+            },
+            {
+                annotationType: 'differentScreenMarker',
                 nodePos: { x: 1960, y: 1325 },
                 text: 'LK8 - Miechów'
             },
@@ -284,7 +289,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Staszic',
                     prefix: 'Ssc',
                     pos: { x: 515, y: 50 },
-                    posFlipped: { x: 570, y: 210 }
+                    posFlipped: { x: 515, y: 180 }
                 },
             },
         ]
@@ -772,7 +777,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Szabelnia',
                     prefix: 'Szb',
                     pos: { x: 2180, y: 30 },
-                    posFlipped: { x: 2180, y: 130 }
+                    posFlipped: { x: 2180, y: 125 }
                 },
             },
         ]
@@ -1150,7 +1155,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sosnowiec Dańdówka',
                     prefix: 'SDn',
                     pos: { x: 350, y: 460 },
-                    posFlipped: { x: 350, y: 740 }
+                    posFlipped: { x: 350, y: 705 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 80, height: 10, pos: { x: 295, y: 485 } },
@@ -1191,7 +1196,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Sosnowiec Porąbka',
                     pos: { x: 810, y: 270 },
-                    posFlipped: { x: 255, y: 770 },
+                    posFlipped: { x: 810, y: 315 },
                     platforms: [
                         { pos: { x: 780, y: 285 }, width: 50, height: 10 }
                     ]
@@ -1371,7 +1376,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sosnowiec Kazimierz',
                     prefix: 'SKz',
                     pos: { x: 1050, y: 220 },
-                    posFlipped: { x: 910, y: 445 }
+                    posFlipped: { x: 1050, y: 455 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -1608,7 +1613,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dąbrowa Górnicza Strzemieszyce',
                     prefix: 'DS',
                     pos: { x: 1555, y: 230 },
-                    posFlipped: { x: 1555, y: 430 }
+                    posFlipped: { x: 1555, y: 410 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 80, height: 10, pos: { x: 1485, y: 265 } },
@@ -1879,7 +1884,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dąbrowa Górnicza Wschodnia',
                     prefix: 'DW',
                     pos: { x: 1765, y: 490 },
-                    posFlipped: { x: 1765, y: 780 }
+                    posFlipped: { x: 1765, y: 760 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -2375,7 +2380,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dorota',
                     prefix: 'Dra',
                     pos: { x: 1175, y: 490 },
-                    posFlipped: { x: 1175, y: 695 }
+                    posFlipped: { x: 1175, y: 680 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -2573,7 +2578,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Dąbrowa Górnicza Południowa',
                     prefix: 'DP',
                     pos: { x: 2130, y: 320 },
-                    posFlipped: { x: 2130, y: 490 }
+                    posFlipped: { x: 2130, y: 485 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 80, height: 30, pos: { x: 2215, y: 365 } },
@@ -3197,7 +3202,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sławków',
                     prefix: 'Sł',
                     pos: { x: 340, y: 910 },
-                    posFlipped: { x: 340, y: 1120 }
+                    posFlipped: { x: 340, y: 1130 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -3749,8 +3754,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 stationLabel: {
                     name: 'Olkusz',
                     prefix: 'O',
-                    pos: { x: 1700, y: 950 },
-                    posFlipped: { x: 1700, y: 1140 }
+                    pos: { x: 1680, y: 950 },
+                    posFlipped: { x: 1680, y: 1090 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 80, height: 10, pos: { x: 1610, y: 985 } },
@@ -3931,7 +3936,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Chrząstowice Olkuskie',
                     prefix: 'JO',
                     pos: { x: 2255, y: 920 },
-                    posFlipped: { x: 1700, y: 1140 }
+                    posFlipped: { x: 2255, y: 1090 }
                 },
                 platforms: [
                     { label: 'Peron I', width: 60, height: 10, pos: { x: 2225, y: 1025 } },
@@ -4216,7 +4221,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Zarzecze APO',
                     prefix: 'Za',
                     pos: { x: 260, y: 1170 },
-                    posFlipped: { x: 340, y: 1260 }
+                    posFlipped: { x: 260, y: 1320 }
                 },
                 trackLabels: [
                     { text: '5', pos: { x: 245, y: 1200 } },
@@ -4231,7 +4236,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Chrząstowice Olkuskie',
                     pos: { x: 155, y: 1305 },
-                    posFlipped: { x: 255, y: 790 },
+                    posFlipped: { x: 155, y: 1305 },
                     platforms: [
                         { pos: { x: 130, y: 1247 }, width: 50, height: 10 },
                         { pos: { x: 130, y: 1283 }, width: 50, height: 10 }
@@ -4243,7 +4248,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Zarzecze',
                     pos: { x: 380, y: 1225 },
-                    posFlipped: { x: 255, y: 790 },
+                    posFlipped: { x: 380, y: 1305 },
                     platforms: [
                         { pos: { x: 355, y: 1247 }, width: 50, height: 10 },
                         { pos: { x: 355, y: 1283 }, width: 50, height: 10 }
@@ -4425,7 +4430,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Wolbrom',
                     prefix: 'W',
                     pos: { x: 800, y: 1170 },
-                    posFlipped: { x: 1700, y: 1160 }
+                    posFlipped: { x: 800, y: 1360 }
                 },
                 platforms: [
                     { label: 'Peron II', width: 60, height: 10, pos: { x: 770, y: 1265 } },
@@ -4521,7 +4526,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Gajówka APO',
                     prefix: 'Ga',
                     pos: { x: 1285, y: 1200 },
-                    posFlipped: { x: 340, y: 1260 }
+                    posFlipped: { x: 1285, y: 1320 }
                 },
                 trackLabels: [
                     { text: '5', pos: { x: 245, y: 1200 } },
@@ -4536,7 +4541,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Jeżówka',
                     pos: { x: 1125, y: 1225 },
-                    posFlipped: { x: 255, y: 790 },
+                    posFlipped: { x: 1125, y: 1305 },
                     platforms: [
                         { pos: { x: 1100, y: 1247 }, width: 50, height: 10 },
                         { pos: { x: 1100, y: 1283 }, width: 50, height: 10 }
@@ -4548,7 +4553,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Gajówka',
                     pos: { x: 1375, y: 1225 },
-                    posFlipped: { x: 255, y: 790 },
+                    posFlipped: { x: 1375, y: 1305 },
                     platforms: [
                         { pos: { x: 1350, y: 1247 }, width: 50, height: 10 },
                         { pos: { x: 1350, y: 1283 }, width: 50, height: 10 }
@@ -4706,7 +4711,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Charsznica',
                     prefix: 'Ch',
                     pos: { x: 1715, y: 1190 },
-                    posFlipped: { x: 1700, y: 1160 }
+                    posFlipped: { x: 1715, y: 1340 }
                 },
                 platforms: [
                     { label: 'Peron III', width: 60, height: 10, pos: { x: 1685, y: 1265 } },
@@ -4904,7 +4909,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Tunel',
                     prefix: 'Tl',
                     pos: { x: 2245, y: 1220 },
-                    posFlipped: { x: 2245, y: 1390 }
+                    posFlipped: { x: 2245, y: 1410 }
                 },
                 dispatchingPost: {
                     type: 'computer',
@@ -5308,7 +5313,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Kozłów',
                     prefix: 'Kz',
                     pos: { x: 560, y: 1390 },
-                    posFlipped: { x: 580, y: 1630 }
+                    posFlipped: { x: 560, y: 1625 }
                 },
                 dispatchingPost: {
                     type: 'relay',
@@ -5449,7 +5454,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 poPlatforms: {
                     poName: 'Klimontów',
                     pos: { x: 1185, y: 1490 },
-                    posFlipped: { x: 255, y: 730 },
+                    posFlipped: { x: 1185, y: 1575 },
                     platforms: [
                         { pos: { x: 1160, y: 1507 }, width: 50, height: 10 },
                         { pos: { x: 1160, y: 1543 }, width: 50, height: 10 }
@@ -5463,7 +5468,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Kl',
                     lcsControlledBy: 'Kozłów',
                     pos: { x: 1020, y: 1470 },
-                    posFlipped: { x: 570, y: 1630 }
+                    posFlipped: { x: 1020, y: 1600 }
                 },
             },
             {
@@ -5473,7 +5478,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     prefix: 'Gn',
                     lcsControlledBy: 'Kozłów',
                     pos: { x: 1305, y: 1470 },
-                    posFlipped: { x: 570, y: 1630 }
+                    posFlipped: { x: 1305, y: 1600 }
                 },
             },
         ]
@@ -5729,7 +5734,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     name: 'Sędziszów',
                     prefix: 'Sd',
                     pos: { x: 1850, y: 1390 },
-                    posFlipped: { x: 570, y: 1630 }
+                    posFlipped: { x: 1800, y: 1650 }
                 },
                 platforms: [
                     { label: 'Peron II', width: 80, height: 10, pos: { x: 1600, y: 1525 } },
