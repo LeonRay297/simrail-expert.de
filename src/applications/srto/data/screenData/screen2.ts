@@ -7937,4 +7937,705 @@ export const SCREEN2_DATA: ScreenData.ScreenDataProps = {
         ],
         "ANNOTATIONS": []
     },
+
+    "4824_WSD_WARSZAWSCHODNIA": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    // SW13 - T52 - SW34
+                    'M260,2140 SWUP20 LR100 SWDN20 LR15 SWDN20',
+                    'M365,2120 LR85',
+                    // T51
+                    'M230,2140 LR200',
+                    // T28 LEFT
+                    'M490,2280 LL15 BUFF-L',
+                    // T10 LEFT
+                    'M120,1980 BUFF-L SPR2 DOT5-2-3 SSR LR45',
+                    'M120,1960 BUFF-L SPR2 DOT5-2-3 SSR LR20 SSL DOT5-2-3 SPR2 BUFF-R',
+                    'M160,1960 SWDN20 LR10 LINE195,2000',
+
+                    // PERON IV RIGHT
+                    'M360,2180 BUFF-L SPR2 DOT4-2-3 SSR LR5 DERAILER LR10',
+                ]
+            },
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M745,2000 DOT5-5-11',
+                    'M745,2040 DOT5-5-11',
+                    'M745,2060 DOT5-5-11',
+                    'M745,2100 DOT5-5-11',
+                    'M745,2160 DOT5-5-11',
+                    'M745,2180 DOT5-5-11',
+                    'M745,2220 DOT5-5-11',
+                    'M745,2240 DOT5-5-11',
+                    'M745,2300 DOT5-5-11',
+                    'M745,2320 DOT5-5-11',
+                    'M745,2340 DOT5-5-11',
+                    'M745,2360 DOT5-5-11',
+                ]
+            },
+            {
+                color: STATION_TRACK_COLOR,
+                commands: [
+                    // SW12 - T12 - SW73
+                    'M210,1980 SWUP40 LR35 SPR10 LR100 SPR10 LR15 SWDN40',
+                    // SW5 - T10 - T70 - SW86
+                    'M155,2020 SWUP20 LR15 LINE195,1980 LR55 SPR10 LR100 SPR10 LR115 SPR10 LR100 SPR10 LR55 SWDN20 LR15 SWDN40 LR15 SWDN20',
+                    // T8 - T18
+                    'M100,2000 LR150 SPR10 LR100 SPR10 LR115 SPR10 LR100 SPR10 LR130',
+                    // SW11 - T6 - T16
+                    'M210,2000 SWDN40 LR35 SPR10 LR100 SPR10 LR35 SWUP20 LR75 SPR10 LR100 SPR10 LR55 SWDN20 LR70',
+                    // SW26 - T4
+                    'M230,2040 SWDN20 LR15 SPR10 LR100 SPR10 LR75 SPR10 LR280',
+                    // T2
+                    'M100,2020 LR85 SWDN80 LR60 SPR10 LR100 SPR10 LR365',
+                    // SW1 - T1
+                    'M115,2000 SWDN20 LR15 SWDN120 LR90 SWDN20 LR15 SPR10 LR100 SPR10 LR365',
+                    // SW6 - T3
+                    'M155,2140 SWDN40 LR70 SWDN20 LR15 SPR10 LR120 SPR10 LR75 SWUP40',
+                    // SW103 - T5
+                    'M135,2300 SWUP80 LR110 SPR10 LR120 SPR10 LR345',
+                    // SW104 - T24 - SW40
+                    'M150,2320 SWUP20 LR15 SWUP40 LR75 SPR10 LR120 SPR10 LR35 SWUP40',
+                    // SW109 - T22
+                    'M190,2300 SWUP20 LR55 SPR10 LR120 SPR10 LR55 SWUP40 LR285',
+                    // T20
+                    'M25,2300 LR225 SPR10 LR120 SPR10 LR55 SWDN20 LR285',
+                    // T21
+                    'M25,2320 LR100 SPR10 LR60 SPR10 LR45 SPR10 LR120 SPR10 LR35 SWDN20 LR125 SPR10 LR170',
+                    // SW110 - T23
+                    'M210,2300 SWDN20 LR15 SWDN20 LR15 SPR10 LR120 SPR10 LR15 SWDN20 LR145 SPR10 LR170',
+
+
+                    // SW73 - T14
+                    'M405,1980 SWDN20 LR35 SWDN20 LR15 SWDN20 LR15 SPR10 LR110',
+
+                    // SW34 - SW126 - T30
+                    'M405,2160 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR70 SPR10 LR100 SPR10 LR35 SWDN40',
+                    // SW121 - SW105 - T28
+                    'M445,2360 SWUP20 LR15 SWUP20 LR15 SWUP40 LR70 SPR10 LR100 SPR10 LR15 SWUP20',
+                    // SW128 - T26
+                    'M540,2280 SWDN20 LR35 SPR10 LR100 SPR10 LR35',
+
+
+
+                    // SWITCHES
+                    // SW22 - SW24
+                    'M175,2180 SWDN20 LR35 SWDN20',
+                    // SW23 - SW107
+                    'M195,2200 SWDN60',
+                    // SW62 - SW54
+                    'M385,2040 SWDN20 LR15 SWDN40',
+                    // SW64 - SW65
+                    'M425,2060 SWUP40',
+                    // SW51 - SW71
+                    'M425,2160 SWUP20 LR15 SWUP20 LR15 SWUP20 LR15 SWUP40',
+                    // SW42 - SW61
+                    'M485,2220 SWUP60',
+                    // SW56 - SW49
+                    'M520,2100 SWDN60 LR40 SWUP60',
+                    // SW81 - SW83
+                    'M600,2060 SWUP20 LR15 SWUP20 LR15 SWUP20',
+                    // SW58 - SW59
+                    'M610,2160 SWDN20 LR120',
+                    // SW59 - SW60
+                    'M630,2180 SWDN40',
+                    // SW127 - SW123
+                    'M540,2260 SWUP20',
+                    // SW130 - SW133
+                    'M560,2300 SWDN20 LR15 SWDN20 LR15 SWDN20',
+
+                    // CROSS
+                    'M505,2260 CROSS',
+
+                ]
+            },
+        ],
+        "SIGNALS": [
+            {
+                signalName: 'WSD_F',
+                signalPos: { x: '135', y: '2320' },
+                trainPos: { x: '120', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_H',
+                signalPos: { x: '205', y: '2320' },
+                trainPos: { x: '190', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            //& EXIT SIGNALS LEFT SIDE
+            {
+                signalName: 'WSD_J12',
+                signalPos: { x: '250', y: '1940' },
+                trainPos: { x: '265', y: '1940' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J10',
+                signalPos: { x: '250', y: '1980' },
+                trainPos: { x: '265', y: '1980' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J8',
+                signalPos: { x: '250', y: '2000' },
+                trainPos: { x: '265', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J6',
+                signalPos: { x: '250', y: '2040' },
+                trainPos: { x: '265', y: '2040' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J4',
+                signalPos: { x: '250', y: '2060' },
+                trainPos: { x: '265', y: '2060' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J2',
+                signalPos: { x: '250', y: '2100' },
+                trainPos: { x: '265', y: '2100' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J1',
+                signalPos: { x: '250', y: '2160' },
+                trainPos: { x: '265', y: '2160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J3',
+                signalPos: { x: '250', y: '2200' },
+                trainPos: { x: '265', y: '2200' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J5',
+                signalPos: { x: '250', y: '2220' },
+                trainPos: { x: '265', y: '2220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J24',
+                signalPos: { x: '250', y: '2260' },
+                trainPos: { x: '265', y: '2260' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J22',
+                signalPos: { x: '250', y: '2280' },
+                trainPos: { x: '265', y: '2280' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J20',
+                signalPos: { x: '250', y: '2300' },
+                trainPos: { x: '265', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J21',
+                signalPos: { x: '250', y: '2320' },
+                trainPos: { x: '265', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_J23',
+                signalPos: { x: '250', y: '2340' },
+                trainPos: { x: '265', y: '2340' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            //& EXIT SIGNALS RIGHT SIDE
+            {
+                signalName: 'WSD_K12',
+                signalPos: { x: '370', y: '1940' },
+                trainPos: { x: '355', y: '1940' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K10',
+                signalPos: { x: '370', y: '1980' },
+                trainPos: { x: '355', y: '1980' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K8',
+                signalPos: { x: '370', y: '2000' },
+                trainPos: { x: '355', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K6',
+                signalPos: { x: '370', y: '2040' },
+                trainPos: { x: '355', y: '2040' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K4',
+                signalPos: { x: '370', y: '2060' },
+                trainPos: { x: '355', y: '2060' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K2',
+                signalPos: { x: '370', y: '2100' },
+                trainPos: { x: '355', y: '2100' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K1',
+                signalPos: { x: '370', y: '2160' },
+                trainPos: { x: '355', y: '2160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K3',
+                signalPos: { x: '390', y: '2200' },
+                trainPos: { x: '375', y: '2200' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K5',
+                signalPos: { x: '390', y: '2220' },
+                trainPos: { x: '375', y: '2220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K24',
+                signalPos: { x: '390', y: '2260' },
+                trainPos: { x: '375', y: '2260' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K22',
+                signalPos: { x: '390', y: '2280' },
+                trainPos: { x: '375', y: '2280' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K20',
+                signalPos: { x: '390', y: '2300' },
+                trainPos: { x: '375', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K21',
+                signalPos: { x: '390', y: '2320' },
+                trainPos: { x: '375', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_K23',
+                signalPos: { x: '390', y: '2340' },
+                trainPos: { x: '375', y: '2340' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            // STATION RIGHT SIDE SIGNALS
+            // TO LEFT
+            {
+                signalName: 'WSD_L70',
+                signalPos: { x: '485', y: '1980' },
+                trainPos: { x: '500', y: '1980' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L18',
+                signalPos: { x: '485', y: '2000' },
+                trainPos: { x: '500', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L16',
+                signalPos: { x: '485', y: '2020' },
+                trainPos: { x: '500', y: '2020' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L14',
+                signalPos: { x: '485', y: '2040' },
+                trainPos: { x: '500', y: '2040' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L4',
+                signalPos: { x: '445', y: '2060' },
+                trainPos: { x: '460', y: '2060' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            // TO RIGHT
+            {
+                signalName: 'WSD_M70',
+                signalPos: { x: '605', y: '1980' },
+                trainPos: { x: '590', y: '1980' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_M18',
+                signalPos: { x: '605', y: '2000' },
+                trainPos: { x: '590', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_M16',
+                signalPos: { x: '605', y: '2020' },
+                trainPos: { x: '590', y: '2020' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            // TO LEFT
+            {
+                signalName: 'WSD_L30',
+                signalPos: { x: '560', y: '2260' },
+                trainPos: { x: '575', y: '2260' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L28',
+                signalPos: { x: '560', y: '2280' },
+                trainPos: { x: '575', y: '2280' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_L26',
+                signalPos: { x: '580', y: '2300' },
+                trainPos: { x: '595', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            // TO RIGHT
+            {
+                signalName: 'WSD_N30',
+                signalPos: { x: '680', y: '2260' },
+                trainPos: { x: '665', y: '2260' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_N28',
+                signalPos: { x: '680', y: '2280' },
+                trainPos: { x: '665', y: '2280' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_N26',
+                signalPos: { x: '700', y: '2300' },
+                trainPos: { x: '685', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_N21',
+                signalPos: { x: '565', y: '2340' },
+                trainPos: { x: '550', y: '2340' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WSD_N23',
+                signalPos: { x: '565', y: '2360' },
+                trainPos: { x: '550', y: '2360' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            //& ENTRY SIGNALS RIGHT SIDE
+            {
+                signalName: 'WSD_Z',
+                signalPos: { x: '735', y: '2000' },
+                trainPos: { x: '750', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_Y',
+                signalPos: { x: '735', y: '2040' },
+                trainPos: { x: '750', y: '2040' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_X',
+                signalPos: { x: '735', y: '2060' },
+                trainPos: { x: '750', y: '2060' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_W2',
+                signalPos: { x: '735', y: '2100' },
+                trainPos: { x: '750', y: '2100' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_W1',
+                signalPos: { x: '735', y: '2160' },
+                trainPos: { x: '750', y: '2160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_V',
+                signalPos: { x: '735', y: '2180' },
+                trainPos: { x: '750', y: '2180' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_U',
+                signalPos: { x: '735', y: '2220' },
+                trainPos: { x: '750', y: '2220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_T',
+                signalPos: { x: '735', y: '2240' },
+                trainPos: { x: '750', y: '2240' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_S',
+                signalPos: { x: '735', y: '2300' },
+                trainPos: { x: '750', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_R',
+                signalPos: { x: '735', y: '2320' },
+                trainPos: { x: '750', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_P',
+                signalPos: { x: '735', y: '2340' },
+                trainPos: { x: '750', y: '2340' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'WSD_O',
+                signalPos: { x: '735', y: '2360' },
+                trainPos: { x: '750', y: '2360' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            //& TO OTHER STATION SIGNALS RIGHT SIDE
+            {
+                signalName: 'WGr_A',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2000' },
+                trainPos: { x: '840', y: '2000' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPo_B',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2040' },
+                trainPos: { x: '840', y: '2040' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPo_D',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2060' },
+                trainPos: { x: '840', y: '2060' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPT_A',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2100' },
+                trainPos: { x: '840', y: '2100' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPT_B',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2160' },
+                trainPos: { x: '840', y: '2160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WGr_B',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2180' },
+                trainPos: { x: '840', y: '2180' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPo_C',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2220' },
+                trainPos: { x: '840', y: '2220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPo_E',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2240' },
+                trainPos: { x: '840', y: '2240' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WGr_C',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2300' },
+                trainPos: { x: '840', y: '2300' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WGr_D',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2320' },
+                trainPos: { x: '840', y: '2320' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WGr_E',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2340' },
+                trainPos: { x: '840', y: '2340' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'WPo_F',
+                invisibleSignal: true,
+                signalPos: { x: '855', y: '2360' },
+                trainPos: { x: '840', y: '2360' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Warszawa Wschodnia',
+                    prefix: 'WSD',
+                    pos: { x: 450, y: 1900 },
+                    posFlipped: { x: 1280, y: 1660 }
+                },
+                platforms: [
+                    { label: 'Peron I', width: 90, height: 30, pos: { x: 265, y: 1945 } },
+                    { label: 'Peron II', width: 90, height: 30, pos: { x: 265, y: 2005 } },
+                    { label: 'Peron III', width: 90, height: 30, pos: { x: 265, y: 2065 } },
+                    { label: 'Peron IV', width: 90, height: 30, pos: { x: 265, y: 2165 } },
+                    { label: 'Peron V', width: 90, height: 30, pos: { x: 265, y: 2225 } },
+                    { label: 'Peron VI', width: 80, height: 10, pos: { x: 295, y: 2285 } },
+                    { label: 'Peron VII', width: 80, height: 10, pos: { x: 295, y: 2325 } },
+                ],
+                trackLabels: [
+                    { text: '4S', pos: { x: 75, y: 2300 } },
+                    { text: '3S', pos: { x: 75, y: 2320 } },
+
+                    { text: '12', pos: { x: 310, y: 1940 } },
+                    { text: '10', pos: { x: 310, y: 1980 } },
+                    { text: '8', pos: { x: 310, y: 2000 } },
+                    { text: '6', pos: { x: 310, y: 2040 } },
+                    { text: '4', pos: { x: 310, y: 2060 } },
+                    { text: '2', pos: { x: 310, y: 2100 } },
+                    { text: '52', pos: { x: 310, y: 2120 } },
+                    { text: '51', pos: { x: 310, y: 2140 } },
+                    { text: '1', pos: { x: 310, y: 2160 } },
+                    { text: '3', pos: { x: 320, y: 2200 } },
+                    { text: '5', pos: { x: 320, y: 2220 } },
+                    { text: '24', pos: { x: 320, y: 2260 } },
+                    { text: '22', pos: { x: 320, y: 2280 } },
+                    { text: '20', pos: { x: 320, y: 2300 } },
+                    { text: '21', pos: { x: 320, y: 2320 } },
+                    { text: '23', pos: { x: 320, y: 2340 } },
+
+
+                    { text: '70', pos: { x: 545, y: 1980 } },
+                    { text: '18', pos: { x: 545, y: 2000 } },
+                    { text: '16', pos: { x: 545, y: 2020 } },
+                    { text: '14', pos: { x: 545, y: 2040 } },
+                    { text: '4b', pos: { x: 545, y: 2060 } },
+                    { text: '2b', pos: { x: 545, y: 2100 } },
+                    { text: '1b', pos: { x: 545, y: 2160 } },
+                    { text: '5b', pos: { x: 545, y: 2220 } },
+
+                    { text: '4M', pos: { x: 620, y: 2240 } },
+                    { text: '30', pos: { x: 620, y: 2260 } },
+                    { text: '28', pos: { x: 620, y: 2280 } },
+                    { text: '26', pos: { x: 640, y: 2300 } },
+
+                    { text: '20a', pos: { x: 515, y: 2320 } },
+                    { text: '21a', pos: { x: 515, y: 2340 } },
+                    { text: '23a', pos: { x: 515, y: 2360 } },
+
+                    { text: '2M', pos: { x: 650, y: 2060 } },
+                    { text: '1G', pos: { x: 650, y: 2100 } },
+                    { text: '1M', pos: { x: 680, y: 2160 } },
+                    { text: '4M', pos: { x: 680, y: 2180 } },
+                    { text: '3M', pos: { x: 680, y: 2220 } },
+                    { text: '3G', pos: { x: 680, y: 2240 } },
+
+                    { text: '2W', pos: { x: 660, y: 2320 } },
+                    { text: '1W', pos: { x: 660, y: 2340 } },
+                    { text: '3M', pos: { x: 660, y: 2360 } },
+                ]
+            },
+        ]
+    },
 }
