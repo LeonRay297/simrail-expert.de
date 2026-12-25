@@ -51,7 +51,7 @@ const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen3': { width: 2560, height: 2700 },
     'screen4': { width: 2560, height: 1800 },
     'screen5': { width: 0, height: 0 },
-    'screen6': { width: 2560, height: 1840 },
+    'screen6': { width: 2560, height: 1670 },
     'screen7': { width: 2560, height: 2420 },
 }
 
