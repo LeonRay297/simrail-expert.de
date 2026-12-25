@@ -50,7 +50,7 @@ const SCREEN_DIMENSIONS: Record<ScreenId, { width: number, height: number }> = {
     'screen2': { width: 2560, height: 1820 },
     'screen3': { width: 2560, height: 2700 },
     'screen4': { width: 2560, height: 1800 },
-    'screen5': { width: 0, height: 0 },
+    'screen5': { width: 2560, height: 2000 },
     'screen6': { width: 2560, height: 1670 },
     'screen7': { width: 2560, height: 2420 },
 }
@@ -388,7 +388,7 @@ export default function Canvas({
                 //     <div className='devInfo-statesContainer'>
                 //         <div className='devInfo-title'>States Info:</div>
                 //         <div className='devInfo-stateRef'></div>
-
+                //
                 //         <div className='devInfo-stateRef'></div>
                 //         <div className='devInfo-stateRef'></div>
                 //         <div className='devInfo-stateRef'></div>
