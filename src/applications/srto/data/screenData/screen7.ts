@@ -4093,16 +4093,16 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // SW91cd
                     'M1115,1090 LD5 SPD2 LD5 SPD2 LD5 SPD2 LD5 SPD2 LD17 LINE1117,1140',
                     // SW99/104 - T59
-                    'M1190,1220 SWDN40 LR10 SSL DOT5-2-31 SSR LR5 SWDN20 LR10',
+                    'M1190,1220 SWDN40 LR10 SSL DOT5-2-3',
                     'M1175,1260 DOT5-2-3',
-
-                    'M1360,1270 DOT5-2-3 SSR LR5 SWUP10',
                     // SW128 - Wk111
-                    'M1460,1340 UTRD20 LR10 DERAILER LR5 SSL DOT4-2-3',
+                    'M1460,1340 UTRD20 LR10 DERAILER LR5 SSL DOT5-2-3',
                     // Wk59 - T99 - Wk130
-                    'M1180,1280 LR10 DERAILER LR5 SSL DOT4-2-29 SSR LR5 DERAILER LR5 SWUP20',
+                    'M1180,1280 LR10 DERAILER LR5 SSL DOT4-2-3',
                     // Wk77 - SW78cd
                     'M1010,1240 DOT4-2-3 SSR LR5 DERAILER LR10 SWUP20',
+
+                    'M1420,1280 DOT5-2-3 SSR LR10',
 
                     // T13 LEFT
                     'M810,1240 BUFF-L LR15',
@@ -4608,8 +4608,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     { text: '53', pos: { x: 1330, y: 1200 } },
                     { text: '55', pos: { x: 1330, y: 1220 } },
                     { text: '57', pos: { x: 1330, y: 1240 } },
-                    { text: '59', pos: { x: 1330, y: 1260 } },
-                    { text: '99', pos: { x: 1300, y: 1280 } },
+                    // { text: '59', pos: { x: 1330, y: 1260 } },
+                    // { text: '99', pos: { x: 1300, y: 1280 } },
                     { text: '101', pos: { x: 1300, y: 1300 } },
                     { text: '103', pos: { x: 1300, y: 1320 } },
                     { text: '105', pos: { x: 1300, y: 1340 } },
