@@ -7111,7 +7111,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [],
         "ANNOTATIONS": []
     },
-    "745_Cm_CHELM": {
+    "754_Cm_CHELM": {
         "TRACKS": [
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
@@ -7201,21 +7201,21 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [
             //~ ENTRY SIGNALS LEFT SIDE
             {
-                signalName: '745_Cm_A',
+                signalName: '754_Cm_A',
                 signalPos: { x: '1170', y: '2200' },
                 trainPos: { x: '1155', y: '2200' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_B',
+                signalName: '754_Cm_B',
                 signalPos: { x: '1170', y: '2220' },
                 trainPos: { x: '1155', y: '2220' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_C',
+                signalName: '754_Cm_C',
                 signalPos: { x: '1295', y: '2320' },
                 trainPos: { x: '1280', y: '2320' },
                 signalDirectionOnMap: 'right',
@@ -7223,84 +7223,84 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             //~ EXIT SIGNALS TO THE LEFT
             {
-                signalName: '745_Cm_J18',
+                signalName: '754_Cm_J18',
                 signalPos: { x: '1345', y: '2040' },
                 trainPos: { x: '1360', y: '2040' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_J16',
+                signalName: '754_Cm_J16',
                 signalPos: { x: '1345', y: '2060' },
                 trainPos: { x: '1360', y: '2060' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_J14',
+                signalName: '754_Cm_J14',
                 signalPos: { x: '1345', y: '2080' },
                 trainPos: { x: '1360', y: '2080' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_J12',
+                signalName: '754_Cm_J12',
                 signalPos: { x: '1345', y: '2100' },
                 trainPos: { x: '1360', y: '2100' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_J10',
+                signalName: '754_Cm_J10',
                 signalPos: { x: '1345', y: '2120' },
                 trainPos: { x: '1360', y: '2120' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_H8',
+                signalName: '754_Cm_H8',
                 signalPos: { x: '1345', y: '2140' },
                 trainPos: { x: '1360', y: '2140' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_H4',
+                signalName: '754_Cm_H4',
                 signalPos: { x: '1345', y: '2180' },
                 trainPos: { x: '1360', y: '2180' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_G',
+                signalName: '754_Cm_G',
                 signalPos: { x: '1345', y: '2200' },
                 trainPos: { x: '1360', y: '2200' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_F1',
+                signalName: '754_Cm_F1',
                 signalPos: { x: '1345', y: '2240' },
                 trainPos: { x: '1360', y: '2240' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_F3',
+                signalName: '754_Cm_F3',
                 signalPos: { x: '1345', y: '2260' },
                 trainPos: { x: '1360', y: '2260' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_R',
+                signalName: '754_Cm_R',
                 signalPos: { x: '1330', y: '2300' },
                 trainPos: { x: '1345', y: '2300' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_E',
+                signalName: '754_Cm_E',
                 signalPos: { x: '1330', y: '2320' },
                 trainPos: { x: '1345', y: '2320' },
                 signalDirectionOnMap: 'left',
@@ -7308,91 +7308,91 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             //~ EXIT SIGNALS TO THE RIGHT
             {
-                signalName: '745_Cm_K18',
+                signalName: '754_Cm_K18',
                 signalPos: { x: '1585', y: '2040' },
                 trainPos: { x: '1570', y: '2040' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_K16',
+                signalName: '754_Cm_K16',
                 signalPos: { x: '1585', y: '2060' },
                 trainPos: { x: '1570', y: '2060' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_K14',
+                signalName: '754_Cm_K14',
                 signalPos: { x: '1585', y: '2080' },
                 trainPos: { x: '1570', y: '2080' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_L',
+                signalName: '754_Cm_L',
                 signalPos: { x: '1585', y: '2100' },
                 trainPos: { x: '1570', y: '2100' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_M10',
+                signalName: '754_Cm_M10',
                 signalPos: { x: '1565', y: '2120' },
                 trainPos: { x: '1550', y: '2120' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_M8',
+                signalName: '754_Cm_M8',
                 signalPos: { x: '1545', y: '2140' },
                 trainPos: { x: '1530', y: '2140' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_M6',
+                signalName: '754_Cm_M6',
                 signalPos: { x: '1525', y: '2160' },
                 trainPos: { x: '1510', y: '2160' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_M4',
+                signalName: '754_Cm_M4',
                 signalPos: { x: '1505', y: '2180' },
                 trainPos: { x: '1490', y: '2180' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_N',
+                signalName: '754_Cm_N',
                 signalPos: { x: '1465', y: '2200' },
                 trainPos: { x: '1450', y: '2200' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_O',
+                signalName: '754_Cm_O',
                 signalPos: { x: '1465', y: '2240' },
                 trainPos: { x: '1450', y: '2240' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_P3',
+                signalName: '754_Cm_P3',
                 signalPos: { x: '1465', y: '2260' },
                 trainPos: { x: '1450', y: '2260' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_U',
+                signalName: '754_Cm_U',
                 signalPos: { x: '1450', y: '2300' },
                 trainPos: { x: '1435', y: '2300' },
                 signalDirectionOnMap: 'right',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_S',
+                signalName: '754_Cm_S',
                 signalPos: { x: '1650', y: '2320' },
                 trainPos: { x: '1635', y: '2320' },
                 signalDirectionOnMap: 'right',
@@ -7400,35 +7400,35 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
             //~ ENTRY SIGNALS RIGHT SIDE
             {
-                signalName: '745_Cm_Z',
+                signalName: '754_Cm_Z',
                 signalPos: { x: '1735', y: '2100' },
                 trainPos: { x: '1750', y: '2100' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_X',
+                signalName: '754_Cm_X',
                 signalPos: { x: '1735', y: '2180' },
                 trainPos: { x: '1750', y: '2180' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_W',
+                signalName: '754_Cm_W',
                 signalPos: { x: '1735', y: '2200' },
                 trainPos: { x: '1750', y: '2200' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_V',
+                signalName: '754_Cm_V',
                 signalPos: { x: '1735', y: '2220' },
                 trainPos: { x: '1750', y: '2220' },
                 signalDirectionOnMap: 'left',
                 signalType: 'station_standard'
             },
             {
-                signalName: '745_Cm_T',
+                signalName: '754_Cm_T',
                 invisibleSignal: true,
                 signalPos: { x: '1735', y: '2260' },
                 trainPos: { x: '1750', y: '2260' },
