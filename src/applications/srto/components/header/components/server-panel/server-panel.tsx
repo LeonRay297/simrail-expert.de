@@ -1,7 +1,7 @@
 import styles from './server-panel.module.css'
 import panels from '../panels.module.css'
 import { SetStateAction, useState } from 'react'
-import {Screen, UserOptions, Server } from '../../../../types/types';
+import { Screen, UserOptions } from '../../../../types/types';
 import { SimRailDataTypes } from '../../../../types/simrail-api';
 import { OpenPanel } from '../../header-new'
 import {screenList, serverList} from "../../../../data/customData";

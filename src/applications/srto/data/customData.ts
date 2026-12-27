@@ -1,6 +1,6 @@
 import { ServerTimeOffset } from "../components/header/header-new";
 import { SimRailDataTypes } from "../types/simrail-api";
-import {Screen, Server} from '../types/types';
+import { Screen, Server } from '../types/types';
 
 export const DEV_TRAIN: SimRailDataTypes.FilteredTrainData[] = [
   // {
