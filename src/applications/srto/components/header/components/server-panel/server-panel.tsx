@@ -1,9 +1,10 @@
 import styles from './server-panel.module.css'
 import panels from '../panels.module.css'
 import { SetStateAction, useState } from 'react'
-import { UserOptions } from '../../../../types/types';
+import {Screen, UserOptions, Server } from '../../../../types/types';
 import { SimRailDataTypes } from '../../../../types/simrail-api';
 import { OpenPanel } from '../../header-new'
+import {screenList, serverList} from "../../../../data/customData";
 
 interface ISelfProps {
     userOptions: UserOptions,
@@ -90,8 +91,8 @@ export function ServerPanel({
                         <ServerOption code='pl1' {...ServerOptionObj} />
                         <ServerOption code='pl2' {...ServerOptionObj} />
                         <ServerOption code='pl3' extra='BEZ WYDARZEŃ' {...ServerOptionObj} />
-                        <ServerOption code='pl5' extra='Lublin Only' {...ServerOptionObj} />
-                        <ServerOption code='pl11' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='pl5' {...ServerOptionObj} />
+                        <ServerOption code='pl11' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -116,8 +117,8 @@ export function ServerPanel({
                         </div>
                         <ServerOption code='de1' extra='KEINE EVENTS' {...ServerOptionObj} />
                         <ServerOption code='de2' {...ServerOptionObj} />
-                        <ServerOption code='de3' extra='Lublin Only' {...ServerOptionObj} />
-                        <ServerOption code='de11' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='de3' {...ServerOptionObj} />
+                        <ServerOption code='de11' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -145,9 +146,9 @@ export function ServerPanel({
                         <ServerOption code='int3' {...ServerOptionObj} />
                         <ServerOption code='int4' {...ServerOptionObj} />
                         <ServerOption code='int5' {...ServerOptionObj} />
-                        <ServerOption code='int6' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='int6' {...ServerOptionObj} />
                         <ServerOption code='int9' extra='NO MODERATION' {...ServerOptionObj} />
-                        <ServerOption code='int11' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='int11' {...ServerOptionObj} />
                     </div>
                 </div>
 
@@ -171,9 +172,9 @@ export function ServerPanel({
                             <span>%</span>
                         </div>
                         <ServerOption code='cz1' {...ServerOptionObj} />
-                        <ServerOption code='cz11' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='cz11' {...ServerOptionObj} />
                         <ServerOption code='fr1' {...ServerOptionObj} />
-                        <ServerOption code='fr11' extra='Lublin Only' {...ServerOptionObj} />
+                        <ServerOption code='fr11' {...ServerOptionObj} />
                         <ServerOption code='ku1' extra='SERVER LOAD TEST' {...ServerOptionObj} />
                         <ServerOption code='xbx1' {...ServerOptionObj} />
                         <ServerOption code='xbx2' {...ServerOptionObj} />
@@ -193,7 +194,7 @@ function ServerOption({
     setUserOptions,
     serverData,
     playerCount,
-    togglePanel
+    togglePanel,
 }: {
     code: string
     extra?: string
@@ -206,11 +207,17 @@ function ServerOption({
 
     const isServerOnline = serverData.find(server => server.ServerCode === code)?.IsActive ?? false
 
+    const isLublin = serverList.find(server => server.ServerCode === code)?.isLublin ?? false
+
     const count = playerCount[code]
 
     const playerStations = isServerOnline && count ? `${count.stations.byPlayer} / ${count.stations.total}` : '0 / 0'
     const playerTrains = isServerOnline && count ? `${count.trains.byPlayer} / ${count.trains.total}` : '0 / 0'
     const percent = isServerOnline && count ? `${count.percentFilled.toFixed(0)} %` : '0 %'
+
+    function setScreen(screen: Screen) {
+        setUserOptions(prev => ({ ...prev, selectedScreen: screen }));
+    }
 
     return (
         <>
@@ -219,6 +226,11 @@ function ServerOption({
                 onClick={() => {
                     setUserOptions(prev => ({ ...prev, selectedServer: code }));
                     togglePanel('server');
+                    if ( isLublin && userOptions.selectedScreen !== screenList[6]) {
+                        setScreen(screenList[6]);
+                    } else if ( !isLublin && userOptions.selectedScreen === screenList[6]) {
+                        setScreen(screenList[0]);
+                    }
                 }}
             >
                 <div className={styles.server}>

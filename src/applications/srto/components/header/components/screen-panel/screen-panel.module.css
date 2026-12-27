@@ -18,13 +18,13 @@
     border-left: 2px solid transparent;
 }
 
-.screenOption.soonOption {
+.screenOption.nonPlayableOption {
     /* filter: opacity(0.7); */
     opacity: 0.4;
     user-select: none;
 }
 
-.screenOption.soonOption:hover {
+.screenOption.nonPlayableOption:hover {
     background-color: transparent;
     cursor: not-allowed;
 }

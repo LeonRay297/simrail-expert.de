@@ -1,6 +1,6 @@
 import { ServerTimeOffset } from "../components/header/header-new";
 import { SimRailDataTypes } from "../types/simrail-api";
-import { Screen } from '../types/types';
+import {Screen, Server} from '../types/types';
 
 export const DEV_TRAIN: SimRailDataTypes.FilteredTrainData[] = [
   // {
@@ -258,32 +258,133 @@ export const serverListOnAbortOrEmpty: SimRailDataTypes.ServerData[] = [
 export const screenList: Screen[] = [
   {
     screenid: 'screen1',
-    screenTitle: 'S1 | Katowice - Dąbrowa Górnicza - Łazy - Zawiercie - Myszków / Góra Włodowska - Psary - Włoszczowa Północ',
+    screenBadge: 'S1',
+    screenTitle: 'Katowice - Włoszczowa Północ',
+    screenText: 'Katowice - Dąbrowa Górnicza - Łazy - Zawiercie - Myszków / Góra Włodowska - Psary - Włoszczowa Północ'
   },
   {
     screenid: 'screen2',
-    screenTitle: 'S2 | Włoszczowa Północ - Opoczno Południe - Grodzisk Mazowiecki - Warszawa',
+    screenBadge: 'S2',
+    screenTitle: 'Góra Włodowska - Warszawa',
+    screenText: 'Włoszczowa Północ - Opoczno Południe - Grodzisk Mazowiecki - Warszawa'
   },
   {
     screenid: 'screen3',
-    screenTitle: 'S3 | Sędzice - Łódź Kaliska - Zgierz -> Łódź North - Łódź Widzew - Łódź Olechów - Gałkówek',
+    screenBadge: 'S3',
+    screenTitle: 'Sędzice - Gałkówek',
+    screenText: 'Sędzice - Łódź Kaliska - Zgierz -> Łódź North - Łódź Widzew - Łódź Olechów - Gałkówek'
   },
   {
     screenid: 'screen4',
-    screenTitle: 'S4 | Rozprza - Rokiciny - Koluszki - Skierniewice - Żyrardów - Pruszków',
+    screenBadge: 'S4',
+    screenTitle: 'Rozprza - Pruszków',
+    screenText: 'Rozprza - Rokiciny - Koluszki - Skierniewice - Żyrardów - Pruszków'
   },
   {
     screenid: 'screen5',
-    screenTitle: 'S5 | Sędziszów / Psary - Kozłów - Tunel - Słomniki - Niedźwiedź - Zastów - Kraków Główny',
+    screenBadge: 'S5',
+    screenTitle: 'Sędziszów - Kraków Główny',
+    screenText: 'Sędziszów / Psary - Kozłów - Tunel - Słomniki - Niedźwiedź - Zastów - Kraków Główny',
+    soonPlayable: true
   },
   {
     screenid: 'screen6',
-    screenTitle: 'S6 | Staszic - Sosn. Dańdówka - Juliusz - Dorota - Dąb. Górn. Wschodnia - Sławków - Tunel - Sędziszów',
+    screenBadge: 'S6',
+    screenTitle: 'Staszic - Sędziszów',
+    screenText: 'Staszic - Sosn. Dańdówka - Juliusz - Dorota - Dąb. Górn. Wschodnia - Sławków - Tunel - Sędziszów'
   },
   {
     screenid: 'screen7',
-    screenTitle: 'S7 | Dęblin - Puławy - Lublin Główny - Świdnik - Rejowiec - Chełm',
+    screenBadge: 'S7',
+    screenTitle: 'Dęblin - Chełm',
+    screenText: 'Dęblin - Puławy - Lublin Główny - Świdnik - Rejowiec - Chełm'
   },
+]
+
+export const serverList: Server[] = [
+    {
+      ServerCode: "cz1"
+    },
+    {
+      ServerCode: "cz11",
+      isLublin: true
+    },
+    {
+      ServerCode: "de1"
+    },
+    {
+      ServerCode: "de11",
+      isLublin: true
+    },
+    {
+      ServerCode: "de2"
+    },
+    {
+      ServerCode: "de3"
+    },
+    {
+      ServerCode: "fr1"
+    },
+    {
+      ServerCode: "fr11",
+      isLublin: true
+    },
+    {
+      ServerCode: "int1"
+    },
+    {
+      ServerCode: "int11",
+      isLublin: true
+    },
+    {
+      ServerCode: "int2"
+    },
+    {
+      ServerCode: "int3"
+    },
+    {
+      ServerCode: "int4"
+    },
+    {
+      ServerCode: "int5",
+      isLublin: true
+    },
+    {
+      ServerCode: "int6",
+      isLublin: true
+    },
+    {
+      ServerCode: "int9"
+    },
+    {
+      ServerCode: "ku1"
+    },
+    {
+      ServerCode: "pl1"
+    },
+    {
+      ServerCode: "pl11",
+      isLublin: true
+    },
+    {
+      ServerCode: "pl2"
+    },
+    {
+      ServerCode: "pl3"
+    },
+    {
+      ServerCode: "pl5",
+      isLublin: true
+    },
+    {
+      ServerCode: "xbx1"
+    },
+    {
+      ServerCode: "xbx2"
+    },
+    {
+      ServerCode: "xbx3-off"
+    }
 ]
 
 //? ONLY USE AS A FALLBACK IF API NOT AVAILABLE

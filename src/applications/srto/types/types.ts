@@ -3,6 +3,9 @@ export type ScreenId = "screen1" | "screen2" | "screen3" | "screen4" | "screen5"
 export interface Screen {
     screenid: ScreenId
     screenTitle: string
+    screenBadge: string
+    screenText: string
+    soonPlayable?:boolean
 }
 
 export interface UserOptions {
@@ -12,6 +15,11 @@ export interface UserOptions {
     allowExtendedView: boolean,
     flipScreen: boolean,
     showNonPlayableTracks: boolean,
+}
+
+export interface Server {
+    ServerCode: string
+    isLublin?: boolean
 }
 
 // ! ONLY FOR DEV

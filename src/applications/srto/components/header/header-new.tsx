@@ -146,10 +146,10 @@ export default function Header({
 
                 <section className={styles.screen}>
                     <div className={styles.badge}>
-                        {userOptions.selectedScreen.screenTitle.slice(0, 2).trim()}
+                        {userOptions.selectedScreen.screenBadge}
                     </div>
                     <div className={styles.screenName}>
-                        {userOptions.selectedScreen.screenTitle.slice(5)}
+                        {userOptions.selectedScreen.screenText}
                     </div>
                 </section>
 
