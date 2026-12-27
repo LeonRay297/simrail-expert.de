@@ -320,7 +320,8 @@ export const serverList: Server[] = [
       ServerCode: "de2"
     },
     {
-      ServerCode: "de3"
+      ServerCode: "de3",
+      isLublin: true
     },
     {
       ServerCode: "fr1"
