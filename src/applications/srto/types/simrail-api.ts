@@ -81,6 +81,7 @@ export namespace SimRailDataTypes {
             SignalInFrontPredictive?: string | null
             SignalInFrontSpeed: number
             DistanceToSignalInFront: number
+            DistancePredictive?: number
         }
         ControlledBy: 'bot' | 'user'
     }

@@ -863,11 +863,9 @@ export namespace CanvasDrawer {
             return signals
         }
 
-        function trainPosCalculator(positions: ScreenData.TrainPosDistance2, distanceToSignalInFront: number, signalDirectionOnMap: 'left' | 'right' ) {
-            if (!positions) return;
-            console.log(positions,distanceToSignalInFront)
+        function trainPosCalculator(positions: ScreenData.TrainPosDistance2, distanceToSignalInFront: number, signalDirectionOnMap: 'left' | 'right', distancePredictive?: number ) {
             if(distanceToSignalInFront === 99999) {
-                return { x: positions.lines[0].startX, y: positions.lines[0].y, dir: positions.lines[0].switchDirection }
+                distanceToSignalInFront = positions.totalDistance - (distancePredictive??0)
             }
             let totalLength = 0
             for (const line of positions.lines) {
@@ -911,8 +909,7 @@ export namespace CanvasDrawer {
                 const positions2 = signal.trainPosDistance2
 
                 if( positions2 ) {
-                    const result = trainPosCalculator(positions2, train.TrainData.DistanceToSignalInFront, signal.signalDirectionOnMap)
-                    console.log(result)
+                    const result = trainPosCalculator(positions2, train.TrainData.DistanceToSignalInFront, signal.signalDirectionOnMap, train.TrainData.DistancePredictive)
                     if ( result ) return result
                 }
 

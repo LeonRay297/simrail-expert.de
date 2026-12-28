@@ -14,6 +14,7 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
     const [playerCount, setPlayerCount] = useState<SimRailDataTypes.PlayerCount>({});
 
     const lastSignalMapRef = useRef<Map<string, string>>(new Map())
+    const trainDistanceMapRef = useRef<Map<string, { distancePredictive: number, refreshTime: number }>>(new Map())
     const steamUserMapRef = useRef<Map<string, SimRailDataTypes.SteamUser>>(new Map());
     const [statusInformation, setStatusInformation] = useState<string>('');
 
@@ -131,13 +132,24 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
             }
         }
 
-        function updateLatestSignal(trainData: SimRailDataTypes.FilteredTrainData[]) {
+
+        function updateLatestSignalAndDistance(trainData: SimRailDataTypes.FilteredTrainData[]) {
             for (const train of trainData) {
                 const key = train.TrainNoLocal
                 const signal = train.TrainData.SignalInFront ?? null
 
+
                 if (signal) {
                     lastSignalMapRef.current.set(key, signal)
+                    trainDistanceMapRef.current.delete(key)
+                }
+
+                if(!signal && lastSignalMapRef.current.get(key) !== undefined) {
+                    const timeNow = Math.floor(Date.now() / 1000)
+                    const trainValue = trainDistanceMapRef.current.get(key)
+                    const newDistance = (trainValue?.distancePredictive??0) + (timeNow - (trainValue?.refreshTime??timeNow)) * (train.TrainData.Velocity/3.6)
+                    train.TrainData.DistancePredictive = newDistance
+                    trainDistanceMapRef.current.set(key, {distancePredictive: newDistance, refreshTime: timeNow})
                 }
             }
         }
@@ -168,7 +180,7 @@ export function useSimRailDataUpdater(userOptions: UserOptions) {
 
                 if (steamUserMapRef.current.size === 0) setStatusInformation('Loading user data...');
                 await getSimRailUserData(steamIDSet, controller.signal);
-                updateLatestSignal(TRAINDATA)
+                updateLatestSignalAndDistance(TRAINDATA)
                 setStationData(STATIONDATA);
                 setTrainData(TRAINDATA);
             } catch (e) {
