@@ -44,6 +44,30 @@ function resolveTrainPlacement(
     signal: ScreenData.SIGNAL
 ) {
     const positions = signal.trainPosDistance
+    const positions2 = signal.trainPosDistance2
+
+    if (positions2) {
+        if(train.TrainData.DistanceToSignalInFront === 99999) {
+                return { x: positions2.lines[0].startX, y: positions2.lines[0].y, dir: positions2.lines[0].switchDirection }
+        }
+        let totalLength = 0
+        for (const line of positions2.lines) {
+            totalLength += Math.abs(line.endX - line.startX)
+        }
+        let remainDistance = Math.round( totalLength * (1 - ( train.TrainData.DistanceToSignalInFront/positions2.totalDistance )))
+        for (const line of positions2.lines) {
+            const lineLen = Math.abs( line.endX - line.startX )
+            if ( lineLen >= remainDistance ) {
+                if(( signal.signalDirectionOnMap === 'right' && !line.switchDirection ) || ( signal.signalDirectionOnMap === 'left' && line.switchDirection )) {
+                    return { x: line.startX + remainDistance, y: line.y, switchDirection: signal.signalDirectionOnMap !== 'right' }
+                } else {
+                    return { x: line.startX - remainDistance, y: line.y, switchDirection: signal.signalDirectionOnMap !== 'left' }
+                }
+            } else {
+                remainDistance -= lineLen
+            }
+        }
+    }
 
     if (!positions) {
         return {

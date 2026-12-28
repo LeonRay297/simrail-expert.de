@@ -1,5 +1,6 @@
 import { ScreenId } from "../types/types"
 
+
 export namespace ScreenData {
 
     export type ScreenDataProps = {
@@ -19,12 +20,17 @@ export namespace ScreenData {
         commands?: string[]
         isNPT?: boolean
     }
+    export interface TrainPosDistance2 {
+        totalDistance: number,
+        lines: { startX: number, endX: number, y: number, switchDirection?: boolean}[]
+    }
     export interface SIGNAL {
         signalName: string,
         signalPos: { x: string, y: string }
         signalDirectionOnMap: 'left' | 'right'
         trainPos: { x: string, y: string }
         trainPosDistance?: { distanceToSignal: number, x: number, y: number, switchDirection?: boolean }[]
+        trainPosDistance2?: TrainPosDistance2
         trainAnchor?: 'left' | 'right' | 'middle'
         signalType: 'station_standard' | 'station_sz' | 'abs_standard' | 'abs_last' | 'apo_red-green' | 'apo_red-green-white'| 'station_mechanical-2flap'
         invisibleSignal?: boolean

@@ -863,6 +863,31 @@ export namespace CanvasDrawer {
             return signals
         }
 
+        function trainPosCalculator(positions: ScreenData.TrainPosDistance2, distanceToSignalInFront: number, signalDirectionOnMap: 'left' | 'right' ) {
+            if (!positions) return;
+            console.log(positions,distanceToSignalInFront)
+            if(distanceToSignalInFront === 99999) {
+                return { x: positions.lines[0].startX, y: positions.lines[0].y, dir: positions.lines[0].switchDirection }
+            }
+            let totalLength = 0
+            for (const line of positions.lines) {
+                totalLength += Math.abs(line.endX - line.startX)
+            }
+            let remainDistance = Math.round( totalLength * (1 - ( distanceToSignalInFront/positions.totalDistance )))
+            for (const line of positions.lines) {
+                const lineLen = Math.abs( line.endX - line.startX )
+                if ( lineLen >= remainDistance ) {
+                    if(( signalDirectionOnMap === 'right' && !line.switchDirection ) || ( signalDirectionOnMap === 'left' && line.switchDirection )) {
+                        return { x: line.startX + remainDistance, y: line.y, dir: signalDirectionOnMap !== 'right' }
+                    } else {
+                        return { x: line.startX - remainDistance, y: line.y, dir: signalDirectionOnMap !== 'left' }
+                    }
+                } else {
+                    remainDistance -= lineLen
+                }
+            }
+        }
+
         const nearestTrainBySignal = new Map<string, SimRailDataTypes.FilteredTrainData>();
         for (const train of trainData) {
             const signalName = train.TrainData.SignalInFront ?? train.TrainData.SignalInFrontPredictive ?? null;
@@ -883,15 +908,25 @@ export namespace CanvasDrawer {
 
             const trainCoordsAndDirection = (signal: ScreenData.SIGNAL) => {
                 const positions = signal.trainPosDistance
-                // return fallback position if no distance positioning given
-                if (!positions) return { x: signal.trainPos.x, y: signal.trainPos.y, dir: false }
+                const positions2 = signal.trainPosDistance2
 
-                for (const pos of positions) {
-                    if (train.TrainData.DistanceToSignalInFront > pos.distanceToSignal) {
-                        return { x: pos.x, y: pos.y, dir: pos.switchDirection }
-                    }
-                    continue;
+                if( positions2 ) {
+                    const result = trainPosCalculator(positions2, train.TrainData.DistanceToSignalInFront, signal.signalDirectionOnMap)
+                    console.log(result)
+                    if ( result ) return result
                 }
+
+                if( positions ) {
+                    for (const pos of positions) {
+                        if (train.TrainData.DistanceToSignalInFront > pos.distanceToSignal) {
+                            return { x: pos.x, y: pos.y, dir: pos.switchDirection }
+                        }
+                        continue;
+                    }
+                    return { x: signal.trainPos.x, y: signal.trainPos.y, dir: false }
+                }
+
+                // return fallback position if no distance positioning given
                 return { x: signal.trainPos.x, y: signal.trainPos.y, dir: false }
             }
 
