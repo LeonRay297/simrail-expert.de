@@ -5558,6 +5558,14 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1500,1560 SWDN40 LR200 SWDN20 LR350 SWUP40 LR15 DOT5-5-4',
                     // T5 LEFT
                     'M1538,1480 LR10',
+                    // SW47 - T57
+                    'M1845,1500 LR45 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
+                    // T55
+                    'M1930,1440 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
+                    // T53
+                    'M1910,1440 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
+                    // T51
+                    'M1930,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
                     // T204
                     'M1945,1560 SWDN20 LR10 SSL LR50 SSR LR10 SWUP20',
                     // T206
@@ -5566,6 +5574,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1775,1560 SWDN20 LR25 SPR10 LR70 SSR LR35 SWUP20 LR25 SSL LR50 SSR LR25 SSL LR15 SPR10 DOT5-5-3',
                     // T210
                     'M1790,1580 SWDN20 LR10 SSL LR70 SSR LR20 SWUP20',
+                    // SW30
+                    'M1865,1520 SWUP20',
                 ]
             },
             {
@@ -5587,18 +5597,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1500,1540 LR195 SPR10 LR375 SPR10 DOT5-5-3',
                     // T4
                     'M1515,1520 SWDN20 LR35 SWDN20 LR15 SPR10 LR100 SPR10 LR20 SWUP20',
-                    // SW47 - T57
-                    'M1810,1500 LR80 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
-                    // T55
-                    'M1930,1440 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
-                    // T53
-                    'M1910,1440 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
-                    // T51
-                    'M1930,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
 
 
-                    // SW34 - SW30
-                    'M1845,1500 SWDN20 LR15 SWUP20',
+
+                    // SW34 - SW31
+                    'M1810,1500 LR35 SWDN20',
                     // SW84 - SW71
                     'M1540,1540 SWUP20 LR10 SWUP20 LR10 SWUP20 LR30 SWUP20 ',
 
