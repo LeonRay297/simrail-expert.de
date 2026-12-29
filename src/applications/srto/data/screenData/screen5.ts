@@ -69,7 +69,7 @@ export const SCREEN5_DATA: ScreenData.ScreenDataProps = {
                     // T19
                     'M420,280 SWDN20 LR105 SWUP20',
                     // T1S
-                    'M10,100 DOT5-5-4 LR15 SWUP40 LR350 SWDN20 LR200 SWDN40',
+                    'M10,100 DOT5-5-4 LR15 SWUP40 LR350 SWDN20 LR200 SWDN40 LR5',
                     // T5 RIGHT
                     'M575,200 LR10',
                     // SW47 - T57
@@ -237,42 +237,42 @@ export const SCREEN5_DATA: ScreenData.ScreenDataProps = {
             {
                 signalName: 'Sd3_H4',
                 signalPos: { x: '550', y: '120' },
-                trainPos: { x: '565', y: '120' },
+                trainPos: { x: '535', y: '120' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_H1',
                 signalPos: { x: '540', y: '160' },
-                trainPos: { x: '555', y: '160' },
+                trainPos: { x: '525', y: '160' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_H3',
                 signalPos: { x: '540', y: '180' },
-                trainPos: { x: '555', y: '180' },
+                trainPos: { x: '525', y: '180' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_H7',
                 signalPos: { x: '540', y: '220' },
-                trainPos: { x: '555', y: '220' },
+                trainPos: { x: '525', y: '220' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_H9',
                 signalPos: { x: '520', y: '240' },
-                trainPos: { x: '535', y: '240' },
+                trainPos: { x: '505', y: '240' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
             {
                 signalName: 'Sd3_H11',
                 signalPos: { x: '520', y: '260' },
-                trainPos: { x: '535', y: '260' },
+                trainPos: { x: '505', y: '260' },
                 signalType: 'station_standard',
                 signalDirectionOnMap: 'right',
             },
@@ -335,6 +335,153 @@ export const SCREEN5_DATA: ScreenData.ScreenDataProps = {
                     { text: '202', pos: { x: 130, y: 120 } },
                 ]
             },
+        ]
+    },
+    "SEDZISZOW_KOZLOW": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    // LK65
+                    'M630,120 DOT5-5-10',
+                ]
+            },
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M635,140 LR150 SPR10 LR50 SPR10 LR220 SPR10 LR40 SPR10 LR100 SWUP40 LR135',
+                    'M635,160 LR150 SPR10 LR50 SPR10 LR220 SPR10 LR40 SPR10 LR240',
+                ]
+            }
+        ],
+        "SIGNALS": [
+            // GNIEWIECIN APO
+            {
+                signalName: 'Gn_A',
+                signalPos: { x: '795', y: '140' },
+                trainPos: { x: '780', y: '140' },
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Gn_B',
+                signalPos: { x: '795', y: '160' },
+                trainPos: { x: '780', y: '160' },
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Gn_D',
+                signalPos: { x: '845', y: '140' },
+                trainPos: { x: '860', y: '140' },
+                // ~3800 m PERON ~1700 m
+                trainPosDistance: [
+                    { distanceToSignal: 3000, x: 980, y: 140 },
+                    { distanceToSignal: 1500, x: 910, y: 140 },
+                    { distanceToSignal: 500, x: 860, y: 140 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Gn_C',
+                signalPos: { x: '845', y: '160' },
+                trainPos: { x: '860', y: '160' },
+                // ~3800 m PERON ~1700 m
+                trainPosDistance: [
+                    { distanceToSignal: 3000, x: 980, y: 160 },
+                    { distanceToSignal: 1500, x: 910, y: 160 },
+                    { distanceToSignal: 500, x: 860, y: 160 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'left',
+            },
+            // KIMONTOW APO
+            {
+                signalName: 'Kl_A',
+                signalPos: { x: '1085', y: '140' },
+                trainPos: { x: '1070', y: '140' },
+                // ~3800 m PERON ~1800 m
+                trainPosDistance: [
+                    { distanceToSignal: 3000, x: 950, y: 140 },
+                    { distanceToSignal: 1500, x: 970, y: 140 },
+                    { distanceToSignal: 500, x: 1070, y: 140 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Kl_B',
+                signalPos: { x: '1085', y: '160' },
+                trainPos: { x: '1070', y: '160' },
+                // ~3800 m PERON ~1800 m
+                trainPosDistance: [
+                    { distanceToSignal: 3000, x: 950, y: 160 },
+                    { distanceToSignal: 1500, x: 970, y: 160 },
+                    { distanceToSignal: 500, x: 1070, y: 160 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Kl_D',
+                signalPos: { x: '1125', y: '140' },
+                trainPos: { x: '1140', y: '140' },
+                trainPosDistance: [
+                    // ~3600 m
+                    { distanceToSignal: 2000, x: 1280, y: 100 },
+                    { distanceToSignal: 500, x: 1140, y: 140 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Kl_C',
+                signalPos: { x: '1125', y: '160' },
+                trainPos: { x: '1140', y: '160' },
+                trainPosDistance: [
+                    // ~3600 m
+                    { distanceToSignal: 2000, x: 1280, y: 160 },
+                    { distanceToSignal: 500, x: 1140, y: 160 },
+                ],
+                signalType: 'apo_red-green',
+                signalDirectionOnMap: 'left',
+            },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'poStop',
+                poPlatforms: {
+                    poName: 'Klimontów',
+                    pos: { x: 940, y: 110 },
+                    posFlipped: { x: 1185, y: 115 },
+                    platforms: [
+                        { pos: { x: 915, y: 125 }, width: 50, height: 10 },
+                        { pos: { x: 915, y: 165 }, width: 50, height: 10 }
+                    ]
+                }
+            },
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Gniewięcin APO',
+                    prefix: 'Gn',
+                    lcsControlledBy: 'Kozłów',
+                    pos: { x: 820, y: 80 },
+                    posFlipped: { x: 1305, y: 1600 }
+                },
+            },
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Klimontów APO',
+                    prefix: 'Kl',
+                    lcsControlledBy: 'Kozłów',
+                    pos: { x: 1105, y: 80 },
+                    posFlipped: { x: 1020, y: 1600 }
+                },
+            },
+
         ]
     },
     /*"__": {
