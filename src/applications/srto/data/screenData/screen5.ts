@@ -44,6 +44,299 @@ export const SCREEN5_DATA: ScreenData.ScreenDataProps = {
             }
         ]
     },
+
+    "3795_Sd_SEDZISZOW": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+
+                    // T4 RIGHT
+                    'M565,120 LR10 DERAILER LR15 BUFF-R',
+                    // T4 LEFT
+                    'M395,120 BUFF-L LR15',
+                    'M385,110 BUFF-L LR45 BUFF-R',
+                    'M375,100 BUFF-L LR25 SWDN10 LR10 SWDN10',
+                    'M365,90 BUFF-L LR20 SWDN10',
+                    // T206 RIGHT
+                    'M360,120 LR15 BUFF-R',
+                    // T3 RIGHT
+                    'M590,180 LR40 BUFF-R',
+                    // T3 BUTTOM
+                    'M408,180 SWUP10 LR25 BUFF-R',
+                    // SW115 - T13
+                    'M400,260 SWDN20 LR105 SSR LR30 SWUP40 LR25 SWUP40 LR10 SWUP20 LR10 SWDN20 LR10 DOT5-2-3',
+                    // T19
+                    'M420,280 SWDN20 LR105 SWUP20',
+                    // T1S
+                    'M10,100 DOT5-5-4 LR15 SWUP40 LR350 SWDN20 LR200 SWDN40',
+                    // T5 RIGHT
+                    'M575,200 LR10',
+                    // SW47 - T57
+                    'M10,240  DOT5-5-3 SPR10 LR120 SSR LR55 SWUP60 LR45',
+                    // T55
+                    'M10,220 DOT5-5-3 SPR10 LR120 SSR LR15 SWDN20',
+                    // T53
+                    'M10,200 DOT5-5-3 SPR10 LR120 SSR LR35 SWDN40',
+                    // T51
+                    'M10,180 DOT5-5-3 SPR10 LR120 SSR LR15 SWDN20',
+                    // T204
+                    'M80,120 SWUP20 LR10 SSL LR50 SSR LR10 SWDN20',
+                    // T206
+                    'M215,100 SWDN20 LR10 SPR10 LR70 SSR LR40 SWDN20',
+                    // T208 - T202
+                    'M10,120 DOT5-5-3 SPR10 LR15 SSR LR25 SSL LR50 SSR LR25 SWUP20 LR35 SSL LR70 SPR10 LR25 SWDN20',
+                    // T210
+                    'M205,100 SWUP20 LR20 SSL LR70 SSR LR10 SWDN20',
+                    // SW30
+                    'M255,180 SWUP20',
+                ]
+            },
+            {
+                color: STATION_TRACK_COLOR,
+                commands: [
+                    // T1
+                    'M10,160 DOT5-5-3 SPR10 LR175 SPR10 LR300 SPR10 LR85',
+                    // T2
+                    'M10,140 DOT5-5-3 SPR10 LR375 SPR10 LR195',
+                    // T11
+                    'M385,240 SWDN20 LR120 SPR10 LR10 SWUP20',
+                    // T9 - SW33
+                    'M290,140 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR15 SWDN20 LR135 SPR10 LR25 SWUP20',
+                    // T7
+                    'M370,220 LR50 SPR10 LR100 SPR10 LR20 SWUP20',
+                    // T5
+                    'M350,200 LR70 SPR10 LR145 SWUP20',
+                    // T3 - SW36
+                    'M360,160 SWDN40 LR30 SWUP20 LR20 SPR10 LR100 SPR10 LR50 SWUP20',
+                    // T4
+                    'M405,140 SWUP20 LR20 SPR10 LR100 SPR10 LR15 SWDN20 LR35 SWDN20',
+
+
+                    // SW34 - SW31
+                    'M275,160 SWDN20 LR35',
+                    // SW84 - SW71
+                    'M515,220 SWUP20 LR30 SWUP20 LR10 SWUP20 LR10 SWUP20',
+
+                    // CROSS T1 - T2
+                    'M375,140 CROSS',
+                ]
+            },
+
+        ],
+        "SIGNALS": [
+            // EXIT SIGNALS LEFT SIDE
+            {
+                signalName: 'Sd1_C200',
+                signalPos: { x: '35', y: '120' },
+                trainPos: { x: '50', y: '120' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_B2',
+                signalPos: { x: '35', y: '140' },
+                trainPos: { x: '50', y: '140' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_B1',
+                signalPos: { x: '35', y: '160' },
+                trainPos: { x: '50', y: '160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_C51',
+                signalPos: { x: '35', y: '180' },
+                trainPos: { x: '50', y: '180' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_C53',
+                signalPos: { x: '35', y: '200' },
+                trainPos: { x: '50', y: '200' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_C55',
+                signalPos: { x: '35', y: '220' },
+                trainPos: { x: '50', y: '220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd1_C57',
+                signalPos: { x: '35', y: '240' },
+                trainPos: { x: '50', y: '240' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            //& SIGNALS CENTER LEFT SIDE
+            {
+                signalName: 'Sd_L',
+                signalPos: { x: '320', y: '100' },
+                trainPos: { x: '305', y: '100' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd_K',
+                signalPos: { x: '230', y: '120' },
+                trainPos: { x: '245', y: '120' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd_E',
+                signalPos: { x: '230', y: '160' },
+                trainPos: { x: '215', y: '160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            //& EXIT SIGNALS TO LEFT
+            {
+                signalName: 'Sd_G4',
+                signalPos: { x: '430', y: '120' },
+                trainPos: { x: '445', y: '120' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd_G2',
+                signalPos: { x: '420', y: '140' },
+                trainPos: { x: '435', y: '140' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd_F3',
+                signalPos: { x: '420', y: '180' },
+                trainPos: { x: '435', y: '180' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd_F5',
+                signalPos: { x: '420', y: '200' },
+                trainPos: { x: '435', y: '200' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd_F7',
+                signalPos: { x: '420', y: '220' },
+                trainPos: { x: '435', y: '220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            //& EXIT SIGNALS RIGHT SIDE
+            {
+                signalName: 'Sd3_H4',
+                signalPos: { x: '550', y: '120' },
+                trainPos: { x: '565', y: '120' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd3_H1',
+                signalPos: { x: '540', y: '160' },
+                trainPos: { x: '555', y: '160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd3_H3',
+                signalPos: { x: '540', y: '180' },
+                trainPos: { x: '555', y: '180' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd3_H7',
+                signalPos: { x: '540', y: '220' },
+                trainPos: { x: '555', y: '220' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd3_H9',
+                signalPos: { x: '520', y: '240' },
+                trainPos: { x: '535', y: '240' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            {
+                signalName: 'Sd3_H11',
+                signalPos: { x: '520', y: '260' },
+                trainPos: { x: '535', y: '260' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'right',
+            },
+            //& ENTRY SIGNALS RIGHT SIDE
+            {
+                signalName: 'Sd3_J1',
+                signalPos: { x: '625', y: '160' },
+                trainPos: { x: '640', y: '160' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+            {
+                signalName: 'Sd3_J2',
+                signalPos: { x: '625', y: '140' },
+                trainPos: { x: '640', y: '140' },
+                signalType: 'station_standard',
+                signalDirectionOnMap: 'left',
+            },
+
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Sędziszów',
+                    prefix: 'Sd',
+                    pos: { x: 360, y: 30 },
+                    posFlipped: { x: 310, y: 270 }
+                },
+                platforms: [
+                    { label: 'Peron II', width: 80, height: 10, pos: { x: 445, y: 145 } },
+                    { label: 'Peron I', width: 70, height: 30, pos: { x: 445, y: 85} },
+                ],
+                trackLabels: [
+                    { text: '1s', pos: { x: 480, y: 80 } },
+                    { text: '4', pos: { x: 480, y: 120 } },
+                    { text: '2', pos: { x: 480, y: 140 } },
+                    { text: '1', pos: { x: 480, y: 160 } },
+                    { text: '3', pos: { x: 480, y: 180 } },
+                    { text: '5', pos: { x: 480, y: 200 } },
+                    { text: '7', pos: { x: 480, y: 220 } },
+                    { text: '9', pos: { x: 480, y: 240 } },
+                    { text: '11', pos: { x: 480, y: 260 } },
+                    { text: '13', pos: { x: 480, y: 280 } },
+                    { text: '19', pos: { x: 480, y: 300 } },
+
+                    { text: '1s', pos: { x: 105, y: 60 } },
+                    { text: '2', pos: { x: 105, y: 140 } },
+                    { text: '1', pos: { x: 105, y: 160 } },
+                    { text: '51', pos: { x: 105, y: 180 } },
+                    { text: '53', pos: { x: 105, y: 200 } },
+                    { text: '55', pos: { x: 105, y: 220 } },
+                    { text: '57', pos: { x: 105, y: 240 } },
+
+                    { text: '210', pos: { x: 275, y: 80 } },
+                    { text: '208', pos: { x: 275, y: 100 } },
+                    { text: '206', pos: { x: 275, y: 120 } },
+
+                    { text: '204', pos: { x: 130, y: 100 } },
+                    { text: '202', pos: { x: 130, y: 120 } },
+                ]
+            },
+        ]
+    },
     /*"__": {
         "TRACKS": [
             {
