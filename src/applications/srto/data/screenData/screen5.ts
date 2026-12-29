@@ -2494,6 +2494,112 @@ SCREEN5_DATA = {
             },
         ]
     },
+    "ZASTOW_RACIBOROWICE": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M1715,660 LR100',
+                    'M1715,680 LR100',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+    "3475_Rc_RACIBOROWICE": {
+        "TRACKS": [
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    'M1850,640 BUFF-L LR15',
+                ]
+            },
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M1890,640 DOT5-5-11',
+                ]
+            },
+            {
+                color: STATION_TRACK_COLOR,
+                commands: [
+                    // SW3/4 - TOR1D
+                    'M1840,680 SWUP20 LR15 SWUP20 LR15',
+                    // TOR 2Z - TOR 2K
+                    'M1825,660 LR55',
+                    // TOR 1Z - TOR 1K
+                    'M1825,680 LR55',
+                ]
+            }
+        ],
+        "SIGNALS": [
+            //& ENTRY SIGNALS LEFT SIDE
+            {
+                signalName: '3475_Rc_A',
+                signalPos: { x: '1825', y: '660' },
+                trainPos: { x: '1810', y: '660' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: '3475_Rc_B',
+                signalPos: { x: '1825', y: '680' },
+                trainPos: { x: '1810', y: '680' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+            //& ENTRY SIGNALS RIGHT SIDE
+            {
+                signalName: '3475_Rc_E',
+                signalPos: { x: '1880', y: '640' },
+                trainPos: { x: '1895', y: '640' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: '3475_Rc_D',
+                signalPos: { x: '1880', y: '660' },
+                trainPos: { x: '1895', y: '660' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard',
+            },
+            {
+                signalName: '3475_Rc_C',
+                signalPos: { x: '1880', y: '680' },
+                trainPos: { x: '1895', y: '680' },
+                signalDirectionOnMap: 'left',
+                signalType: 'station_standard',
+            },
+
+            //& to Dlubnia
+            {
+                signalName: '783_Dl_C',
+                invisibleSignal: true,
+                signalPos: { x: '2000', y: '640' },
+                trainPos: { x: '1985', y: '640' },
+                signalDirectionOnMap: 'right',
+                signalType: 'station_standard',
+            },
+
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'station',
+                stationLabel: {
+                    name: 'Raciborowice',
+                    prefix: 'Rc',
+                    pos: { x: 1855, y: 605 },
+                    posFlipped: { x: 1855, y: 605 }
+                },
+                dispatchingPost: {
+                    type: 'relay',
+                    pos: { x: 1825, y: 690 },
+                    rotation: 0,
+                },
+            },
+        ]
+    },
     /*"__": {
         "TRACKS": [
             {
