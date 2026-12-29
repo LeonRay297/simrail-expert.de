@@ -1346,7 +1346,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "ZARZEKA_PULAWYAZOTY": {
+    "ZARZEKA_PULAWYAZOTY_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -1354,10 +1354,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // OUT ZARZEKA
                     'M2300,140 ABS100-20-2 SPR10 LR10 TEND',
                     'M2300,160 ABS100-20-2 SPR10 LR10 TEND',
-
-                    // OUT PULAWYAZOTY
-                    'M10,590 TSTART LR10 SPR10 ABS100-20-4',
-                    'M10,610 TSTART LR10 SPR10  ABS100-20-4',
                 ]
             }
         ],
@@ -1405,7 +1401,32 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
             },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'trackLabels',
+                trackLabels: [
+                    { text: '1114', pos: { x: 2350, y: 140 } },
+                    { text: '1101', pos: { x: 2350, y: 160 } },
+                    { text: '1124', pos: { x: 2470, y: 140 } },
+                    { text: '1115', pos: { x: 2470, y: 160 } },
+                ]
+            }
+        ]
+    },
 
+    "ZARZEKA_PULAWYAZOTY_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    // OUT PULAWYAZOTY
+                    'M10,590 TSTART LR10 SPR10 ABS100-20-4',
+                    'M10,610 TSTART LR10 SPR10  ABS100-20-4',
+                ]
+            }
+        ],
+        "SIGNALS": [
             // OUT PULAWYAZOTY
             {
                 signalName: 'L7_1124',
@@ -1522,10 +1543,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    { text: '1114', pos: { x: 2350, y: 140 } },
-                    { text: '1101', pos: { x: 2350, y: 160 } },
-                    { text: '1124', pos: { x: 2470, y: 140 } },
-                    { text: '1115', pos: { x: 2470, y: 160 } },
                     { text: '1132', pos: { x: 90, y: 600 } },
                     { text: '1125', pos: { x: 90, y: 620 } },
                     { text: '1142', pos: { x: 210, y: 600 } },
@@ -1538,8 +1555,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             }
         ]
     },
-
-
     "3452_PA_PULAWYAZOTY": {
         "TRACKS": [
             {
@@ -1856,7 +1871,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
-                    // OUT ZARZEKA
                     'M960,600 ABS100-20-6',
                     'M960,620 ABS100-20-6',
                 ]
@@ -2231,7 +2245,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "PULAWY_KLEMENTOWICE": {
+    "PULAWY_KLEMENTOWICE_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -2239,10 +2253,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // OUT PULAWY
                     'M2100,600 LR100 SPR10 ABS100-20-2 SPR10 LR10 TEND',
                     'M2100,620 LR100 SPR10 ABS100-20-2 SPR10 LR10 TEND',
-
-                    // OUT KLEMENTOWICE
-                    'M10,780 TSTART LR10 SPR10 ABS100-20-3 SPR10 LR100',
-                    'M10,800 TSTART LR10 SPR10 ABS100-20-3 SPR10 LR100',
                 ]
             }
         ],
@@ -2304,6 +2314,47 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
             },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'poStop',
+                poPlatforms: {
+                    poName: 'Końskowola',
+                    pos: { x: 2275, y: 570 },
+                    posFlipped: { x: 2275, y: 650 },
+                    platforms: [
+                        { pos: { x: 2250, y: 585 }, width: 50, height: 10 },
+                        { pos: { x: 2250, y: 625 }, width: 50, height: 10 }
+                    ]
+                }
+            },
+            {
+                annotationType: 'trackLabels',
+                trackLabels: [
+                    { text: '1298b', pos: { x: 2150, y: 600 } },
+                    { text: '1287', pos: { x: 2150, y: 620 } },
+                    { text: '1298a', pos: { x: 2260, y: 600 } },
+                    { text: '1289', pos: { x: 2260, y: 620 } },
+                    { text: '1308', pos: { x: 2380, y: 600 } },
+                    { text: '1301', pos: { x: 2380, y: 620 } },
+                ]
+            }
+        ]
+    },
+
+
+    "PULAWY_KLEMENTOWICE_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    // OUT KLEMENTOWICE
+                    'M10,780 TSTART LR10 SPR10 ABS100-20-3 SPR10 LR100',
+                    'M10,800 TSTART LR10 SPR10 ABS100-20-3 SPR10 LR100',
+                ]
+            }
+        ],
+        "SIGNALS": [
             // OUT KLEMENTOWICE
             {
                 signalName: 'L7_1308',
@@ -2395,26 +2446,8 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         ],
         "ANNOTATIONS": [
             {
-                annotationType: 'poStop',
-                poPlatforms: {
-                    poName: 'Końskowola',
-                    pos: { x: 2275, y: 570 },
-                    posFlipped: { x: 2275, y: 650 },
-                    platforms: [
-                        { pos: { x: 2250, y: 585 }, width: 50, height: 10 },
-                        { pos: { x: 2250, y: 625 }, width: 50, height: 10 }
-                    ]
-                }
-            },
-            {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    { text: '1298b', pos: { x: 2150, y: 600 } },
-                    { text: '1287', pos: { x: 2150, y: 620 } },
-                    { text: '1298a', pos: { x: 2260, y: 600 } },
-                    { text: '1289', pos: { x: 2260, y: 620 } },
-                    { text: '1308', pos: { x: 2380, y: 600 } },
-                    { text: '1301', pos: { x: 2380, y: 620 } },
                     { text: '1318', pos: { x: 90, y: 790 } },
                     { text: '1311', pos: { x: 90, y: 810 } },
                     { text: '1328', pos: { x: 210, y: 790 } },
@@ -2427,8 +2460,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             }
         ]
     },
-
-
     "1734_Kl_KLEMENTOWICE": {
         "TRACKS": [
             {
@@ -2928,7 +2959,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "NALECZOW_SADURKI": {
+    "NALECZOW_SADURKI_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -2936,10 +2967,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // OUT NALECZOW
                     'M2070,790 LR100 SPR10 ABS100-20-2 SPR10 LR10 TEND',
                     'M2070,810 LR100 SPR10 ABS100-20-2 SPR10 LR10 TEND',
-
-                    // OUT SADURKI
-                    'M10,970 TSTART LR10 SPR10 LR100 SPR20 LR100 SPR10 LR100',
-                    'M10,990 TSTART LR10 SPR10 LR100 SPR20 LR100 SPR10 LR100',
                 ]
             }
         ],
@@ -3001,6 +3028,35 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 signalDirectionOnMap: 'right',
                 signalType: 'abs_standard',
             },
+        ],
+        "ANNOTATIONS": [
+            {
+                annotationType: 'trackLabels',
+                trackLabels: [
+                    {text: '1476b', pos: {x: 2120, y: 790}},
+                    {text: '1453', pos: {x: 2120, y: 810}},
+                    {text: '1476a', pos: {x: 2230, y: 790}},
+                    {text: '1467', pos: {x: 2230, y: 810}},
+                    {text: '1484', pos: {x: 2350, y: 790}},
+                    {text: '1477', pos: {x: 2350, y: 810}},
+                ]
+            }
+        ]
+    },
+
+
+    "NALECZOW_SADURKI_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    // OUT SADURKI
+                    'M10,970 TSTART LR10 SPR10 LR100 SPR20 LR100 SPR10 LR100',
+                    'M10,990 TSTART LR10 SPR10 LR100 SPR20 LR100 SPR10 LR100',
+                ]
+            }
+        ],
+        "SIGNALS": [
             // OUT SADURKI
             {
                 signalName: 'L7_1484',
@@ -3075,12 +3131,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             {
                 annotationType: 'trackLabels',
                 trackLabels: [
-                    {text: '1476b', pos: {x: 2120, y: 790}},
-                    {text: '1453', pos: {x: 2120, y: 810}},
-                    {text: '1476a', pos: {x: 2230, y: 790}},
-                    {text: '1467', pos: {x: 2230, y: 810}},
-                    {text: '1484', pos: {x: 2350, y: 790}},
-                    {text: '1477', pos: {x: 2350, y: 810}},
                     {text: '1494', pos: {x: 90, y: 980}},
                     {text: '1487', pos: {x: 90, y: 1000}},
                     {text: '1502', pos: {x: 210, y: 980}},
@@ -3091,7 +3141,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             }
         ]
     },
-
     "3770_Sa_SADURKI": {
         "TRACKS": [
             {
@@ -4936,16 +4985,13 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         ],
         "ANNOTATIONS": []
     },
-    "ADAMPOL_SWIDNIK": {
+    "ADAMPOL_SWIDNIK_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     'M2130,1160 LR130 TEND',
                     'M2130,1180 LR130 TEND',
-
-                    'M10,1490 TSTART LR10 LR100',
-                    'M10,1510 TSTART LR10 LR100',
                 ]
             },
         ],
@@ -4954,6 +5000,19 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
     },
 
 
+    "ADAMPOL_SWIDNIK_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M10,1490 TSTART LR10 LR100',
+                    'M10,1510 TSTART LR10 LR100',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
     "LUBLINTATARY_SWIDNIK": {
         "TRACKS": [
             {
@@ -5878,7 +5937,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [],
         "ANNOTATIONS": []
     },
-    "JASZCZOW_TRAWNIKI": {
+    "JASZCZOW_TRAWNIKI_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -5886,10 +5945,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // OUT JASZCZOW
                     'M2200,1500 LR340 TEND',
                     'M2200,1520 LR340 TEND',
-
-                    // OUT TRAWNIKI
-                    'M10,1760 TSTART LR100',
-                    'M10,1780 TSTART LR100',
 
                 ]
             },
@@ -5911,6 +5966,22 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         ]
     },
 
+
+    "JASZCZOW_TRAWNIKI_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    // OUT TRAWNIKI
+                    'M10,1760 TSTART LR100',
+                    'M10,1780 TSTART LR100',
+
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
     "4551_T_TRAWNIKI": {
         "TRACKS": [
             {
@@ -6728,7 +6799,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "REJOWIEC_ZAWADOWKA": {
+    "REJOWIEC_ZAWADOWKA_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -6736,7 +6807,19 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                     // OUT REJOWIEC
                     'M1880,1770 LR250 TEND',
                     'M1880,1790 LR250 TEND',
+                ]
+            },
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
 
+
+    "REJOWIEC_ZAWADOWKA_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
                     //OUT ZAWADOWKA
                     'M10,2190 TSTART LR110',
                     'M10,2210 TSTART LR110',
@@ -6746,8 +6829,6 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
         "SIGNALS": [],
         "ANNOTATIONS": []
     },
-
-
     "5256_Z_ZAWADOWKA": {
         "TRACKS": [
             {
