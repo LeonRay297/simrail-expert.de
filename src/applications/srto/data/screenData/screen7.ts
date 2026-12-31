@@ -5505,7 +5505,7 @@ export const SCREEN7_DATA: ScreenData.ScreenDataProps = {
                 },
                 platforms: [
                     { label: 'Peron I', width: 35, height: 10, pos: { x: 1005, y: 1465 } },
-                    { label: 'Peron II', width: 80, height: 10, pos: { x: 1005, y: 1485 } },
+                    { label: 'Peron II', width: 80, height: 10, pos: { x: 1005, y: 1505 } },
                 ],
                 trackLabels: [
                     { text: '4', pos: { x: 1045, y: 1480 } },
