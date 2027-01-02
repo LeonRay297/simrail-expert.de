@@ -92,15 +92,15 @@ export function ScreenPanel({
                             </div>
                     </div>
                     <div
-                        className={`${styles.screenOption} ${styles.soonOption} ${userOptions.selectedScreen.screenid === screenList[4].screenid ? styles.active : ''}`}
-                        // onClick={() => {
-                        //     setScreen(screenList[4]);
-                        //     togglePanel('screen');
-                        // }}
+                        className={`${styles.screenOption} ${userOptions.selectedScreen.screenid === screenList[4].screenid ? styles.active : ''}`}
+                        onClick={() => {
+                            setScreen(screenList[4]);
+                            togglePanel('screen');
+                        }}
                     >
                         <div className={styles.screenBadge}>{`S5`}</div>
                         <div className={styles.screenTitle}>
-                            <strong>{`Sędziszów - Kraków Główny`} <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Soon</span></strong>
+                            <strong>{`Sędziszów - Kraków Główny`}</strong>
                             <span>{`Sędziszów / Psary - Kozłów - Tunel - Słomniki - Niedźwiedź - Zastów - Kraków Główny`}</span>
                             </div>
                     </div>

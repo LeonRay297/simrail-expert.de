@@ -1633,7 +1633,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "DABROWAGORNICZASTRZEMIESZYCE_DABROWAGORNICZAWSCHODNIA": {
+    "DABROWAGORNICZASTRZEMIESZYCE_DABROWAGORNICZAWSCHODNIA_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -1641,6 +1641,18 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // END
                     'M1785,280 LR120 TEND',
                     'M1785,300 LR120 TEND',
+
+                ]
+            }
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+    "DABROWAGORNICZASTRZEMIESZYCE_DABROWAGORNICZAWSCHODNIA_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
                     // START
                     'M1430,530 TSTART LR110',
                     'M1430,550 TSTART LR110',
@@ -2399,7 +2411,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             },
         ]
     },
-    "DOROTA_DABROWAGORNICZAPOLUDNIOWA": {
+    "DOROTA_DABROWAGORNICZAPOLUDNIOWA_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
@@ -2407,9 +2419,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     // START
                     'M1275,580 LR110 LINE1395,570',
                     'M1275,600 LR110 LINE1395,590',
-                    // END
-                    'M1790,370 LINE1800,360 LR110',
-                    'M1790,410 LINE1800,400 LR110',
                 ]
             }
         ],
@@ -2423,6 +2432,20 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 commands: [
                     'M1275,560 LR135 SWDN40 LR135',
                     'M1275,620 LR275 ',
+                ]
+            }
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+    "DOROTA_DABROWAGORNICZAPOLUDNIOWA_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    // END
+                    'M1790,370 LINE1800,360 LR110',
+                    'M1790,410 LINE1800,400 LR110',
                 ]
             }
         ],
@@ -2654,16 +2677,13 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
         "ANNOTATIONS": []
     },
 
-    "DABROWAGORNICZAWSCHODNIA_KOZIOL_SLAWKOW_2": {
+    "DABROWAGORNICZAWSCHODNIA_KOZIOL_2": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     'M360,820 TSTART LR120',
                     'M360,840 TSTART LR120',
-
-                    'M10,1010 TSTART LR120',
-                    'M10,1030 TSTART LR120',
                 ]
             }
         ],
@@ -3045,6 +3065,19 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
     },
 
 
+    "DABROWAGORNICZAWSCHODNIA_SLAWKOW_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
+                    'M10,1010 TSTART LR120',
+                    'M10,1030 TSTART LR120',
+                ]
+            }
+        ],
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
     "3916_Sl_SLAWKOW": {
         "TRACKS": [
             {
@@ -4099,16 +4132,33 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
         ],
         "ANNOTATIONS": []
     },
-
-
-    "JAROSZOWIECOLKUSKI_WOLBROM": {
+    "JAROSZOWIECOLKUSKI_WOLBROM_1": {
         "TRACKS": [
             {
                 color: OUT_OF_STATION_TRACK_COLOR,
                 commands: [
                     'M2400,1020 LR120 TEND',
                     'M2400,1040 LR120 TEND',
+                ]
+            },
+            {
+                color: NON_PLAYABLE_TRACKS_COLOR,
+                commands: [
+                    'M2400,1000 LR120 TEND',
+                ]
+            },
+        ],
 
+        "SIGNALS": [],
+        "ANNOTATIONS": []
+    },
+
+
+    "JAROSZOWIECOLKUSKI_WOLBROM_2": {
+        "TRACKS": [
+            {
+                color: OUT_OF_STATION_TRACK_COLOR,
+                commands: [
                     'M10,1250 TSTART LR180 SPR10 LR100 SPR10 LR300',
                     'M10,1270 TSTART LR180 SPR10 LR100 SPR10 LR300',
                 ]
@@ -4116,8 +4166,6 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
             {
                 color: NON_PLAYABLE_TRACKS_COLOR,
                 commands: [
-                    'M2400,1000 LR120 TEND',
-
                     'M10,1230 TSTART LR100 SPR10 LR55 SPR10 LR100 SPR10 LR55 SPR10 LR260',
 
                     'M165,1220 SWUP20 LR15 SPR10 LR100 SPR10 LR15 SWDN20',
@@ -5017,7 +5065,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1500' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2664N',
@@ -5025,7 +5073,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1520' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2655N',
@@ -5048,7 +5096,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '165', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2650N',
@@ -5056,7 +5104,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '165', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2645N',
@@ -5078,7 +5126,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '295', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2640N',
@@ -5086,7 +5134,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '295', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
         ],
         "ANNOTATIONS": [
@@ -5541,6 +5589,14 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1500,1560 SWDN40 LR200 SWDN20 LR350 SWUP40 LR15 DOT5-5-4',
                     // T5 LEFT
                     'M1538,1480 LR10',
+                    // SW47 - T57
+                    'M1845,1500 LR45 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
+                    // T55
+                    'M1930,1440 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
+                    // T53
+                    'M1910,1440 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
+                    // T51
+                    'M1930,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
                     // T204
                     'M1945,1560 SWDN20 LR10 SSL LR50 SSR LR10 SWUP20',
                     // T206
@@ -5549,6 +5605,8 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1775,1560 SWDN20 LR25 SPR10 LR70 SSR LR35 SWUP20 LR25 SSL LR50 SSR LR25 SSL LR15 SPR10 DOT5-5-3',
                     // T210
                     'M1790,1580 SWDN20 LR10 SSL LR70 SSR LR20 SWUP20',
+                    // SW30
+                    'M1865,1520 SWUP20',
                 ]
             },
             {
@@ -5570,18 +5628,11 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                     'M1500,1540 LR195 SPR10 LR375 SPR10 DOT5-5-3',
                     // T4
                     'M1515,1520 SWDN20 LR35 SWDN20 LR15 SPR10 LR100 SPR10 LR20 SWUP20',
-                    // SW47 - T57
-                    'M1810,1500 LR80 SWUP60 LR55 SSL LR120 SPR10 DOT5-5-3',
-                    // T55
-                    'M1930,1440 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
-                    // T53
-                    'M1910,1440 SWDN40 LR35 SSL LR120 SPR10 DOT5-5-3',
-                    // T51
-                    'M1930,1480 SWDN20 LR15 SSL LR120 SPR10 DOT5-5-3',
 
 
-                    // SW34 - SW30
-                    'M1845,1500 SWDN20 LR15 SWUP20',
+
+                    // SW34 - SW31
+                    'M1810,1500 LR35 SWDN20',
                     // SW84 - SW71
                     'M1540,1540 SWUP20 LR10 SWUP20 LR10 SWUP20 LR30 SWUP20 ',
 
