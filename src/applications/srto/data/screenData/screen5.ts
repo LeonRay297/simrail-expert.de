@@ -772,7 +772,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1730', y: '140'},
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2639',
@@ -780,7 +780,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1730', y: '160'},
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2646',
@@ -803,7 +803,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1850', y: '140'},
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2649',
@@ -811,7 +811,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1850', y: '160'},
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2656',
@@ -834,7 +834,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1970', y: '140'},
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2663',
@@ -842,7 +842,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '1970', y: '160'},
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2666',
@@ -1109,7 +1109,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '45', y: '460'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_last',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L8_2703N',
@@ -1117,7 +1117,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '45', y: '480'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_last',
-                withW22: true,
+//                withW22: true,
             },
 
             {
@@ -1140,7 +1140,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '165', y: '460'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L8_2721N',
@@ -1148,7 +1148,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '165', y: '480'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
 
             {
@@ -1171,7 +1171,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '285', y: '460'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L8_2733N',
@@ -1179,7 +1179,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '285', y: '480'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
 
             {
@@ -1202,7 +1202,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '405', y: '460'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L8_2745N',
@@ -1210,7 +1210,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '405', y: '480'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
 
             {
@@ -1233,7 +1233,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '525', y: '460'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L8_2757N',
@@ -1241,7 +1241,7 @@ SCREEN5_DATA = {
                 trainPos: {x: '525', y: '480'},
                 signalDirectionOnMap: 'left',
                 signalType: 'abs_standard',
-                withW22: true,
+//                withW22: true,
             },
         ],
         "ANNOTATIONS": [

@@ -5952,7 +5952,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1745', y: '1640' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2639',
@@ -5960,7 +5960,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1745', y: '1660' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2646',
@@ -5983,7 +5983,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1865', y: '1640' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2649',
@@ -5991,7 +5991,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1865', y: '1660' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2656',
@@ -6014,7 +6014,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1985', y: '1640' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2663',
@@ -6022,7 +6022,7 @@ export const SCREEN1_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '1985', y: '1660' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'right',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2666',

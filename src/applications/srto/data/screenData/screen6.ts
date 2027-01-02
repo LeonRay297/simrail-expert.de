@@ -5034,7 +5034,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1500' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2664N',
@@ -5042,7 +5042,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '45', y: '1520' },
                 signalType: 'abs_last',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2655N',
@@ -5065,7 +5065,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '165', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2650N',
@@ -5073,7 +5073,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '165', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2645N',
@@ -5095,7 +5095,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '295', y: '1500' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
             {
                 signalName: 'L62_2640N',
@@ -5103,7 +5103,7 @@ export const SCREEN6_DATA: ScreenData.ScreenDataProps = {
                 trainPos: { x: '295', y: '1520' },
                 signalType: 'abs_standard',
                 signalDirectionOnMap: 'left',
-                withW22: true,
+//                withW22: true,
             },
         ],
         "ANNOTATIONS": [
